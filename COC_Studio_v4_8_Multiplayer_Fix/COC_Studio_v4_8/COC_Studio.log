@@ -1,0 +1,3117 @@
+﻿2026-11-10 13:20:53 | Profil dibuka: C:\Users\HP\Downloads\Default.ini
+2026-11-10 13:21:20 | Dalam 3 detik, klik jendela game untuk dipilih
+2026-11-10 13:21:23 | Game dipilih. Pastikan layar game tidak memiliki letterbox
+2026-11-10 13:21:27 | Berjalan
+2026-11-10 13:21:27 | STATE VILLAGE
+2026-11-10 13:21:27 | Desa -> Battle
+2026-11-10 13:21:29 | STATE MATCH
+2026-11-10 13:21:29 | MATCH CONFIRMED: visual=1
+2026-11-10 13:21:29 | Multiplayer -> Find a Match
+2026-11-10 13:21:30 | STATE ARMY
+2026-11-10 13:21:30 | My Army -> Attack
+2026-11-10 13:21:33 | STATE UNKNOWN
+2026-11-10 13:21:34 | STATE PREVIEW
+2026-11-10 13:21:34 | LOOT OCR gold raw=792 568 parsed=792568
+2026-11-10 13:21:34 | LOOT OCR gold raw=792 568 parsed=792568
+2026-11-10 13:21:34 | LOOT OCR elixir raw=1 256 673 parsed=1256673
+2026-11-10 13:21:34 | LOOT OCR elixir raw=1 256 673 parsed=1256673
+2026-11-10 13:21:34 | LOOT DECISION MATCH elixir OR: 1256673 >= 800000
+2026-11-10 13:21:34 | Loot sesuai -> jalankan profil
+2026-11-10 13:21:35 | Langkah 1/24: 1 [deploy]
+2026-11-10 13:21:36 | Langkah 2/24: 1 [deploy]
+2026-11-10 13:21:38 | Langkah 3/24: 1 [deploy]
+2026-11-10 13:21:40 | Langkah 4/24: 1 [deploy]
+2026-11-10 13:21:42 | Langkah 5/24: 1 [deploy]
+2026-11-10 13:21:44 | Langkah 6/24: 2 [deploy]
+2026-11-10 13:21:45 | Langkah 7/24: 2 [deploy]
+2026-11-10 13:21:47 | Langkah 8/24: 2 [deploy]
+2026-11-10 13:21:49 | Langkah 9/24: 2 [deploy]
+2026-11-10 13:21:51 | Langkah 10/24: q [deploy]
+2026-11-10 13:21:51 | Langkah 11/24: w [deploy]
+2026-11-10 13:21:52 | Langkah 12/24: e [deploy]
+2026-11-10 13:21:53 | Langkah 13/24: r [deploy]
+2026-11-10 13:21:53 | Langkah 14/24: a [deploy]
+2026-11-10 13:21:54 | Langkah 15/24: a [deploy]
+2026-11-10 13:21:55 | Langkah 16/24: a [deploy]
+2026-11-10 13:21:55 | Langkah 17/24: a [deploy]
+2026-11-10 13:21:56 | Langkah 18/24: a [deploy]
+2026-11-10 13:21:56 | Langkah 19/24: a [deploy]
+2026-11-10 13:21:57 | Langkah 20/24: a [deploy]
+2026-11-10 13:21:58 | Langkah 21/24: a [deploy]
+2026-11-10 13:21:58 | Langkah 22/24: a [deploy]
+2026-11-10 13:21:59 | Langkah 23/24: a [deploy]
+2026-11-10 13:22:00 | Langkah 24/24: a [deploy]
+2026-11-10 13:22:00 | Menunggu hasil; tidak deploy lagi saat ACTIVE
+2026-11-10 13:22:11 | RESULT WAIT: green=0 timer=-Babble 2M 255
+2026-11-10 13:22:21 | RESULT WAIT: green=0 timer=Babble
+2026-11-10 13:22:23 | RESULT DETECTED OCR / GREEN BUTTON
+2026-11-10 13:22:23 | Hasil terdeteksi: Return Home
+2026-11-10 13:22:27 | RESULT -> VILLAGE confirmed (2 checks)
+2026-11-10 13:22:27 | STATE VILLAGE
+2026-11-10 13:22:27 | Desa -> Battle
+2026-11-10 13:22:29 | STATE MATCH
+2026-11-10 13:22:29 | MATCH CONFIRMED: visual=1
+2026-11-10 13:22:29 | Multiplayer -> Find a Match
+2026-11-10 13:22:31 | STATE ARMY
+2026-11-10 13:22:31 | My Army -> Attack
+2026-11-10 13:22:33 | STATE UNKNOWN
+2026-11-10 13:22:34 | STATE PREVIEW
+2026-11-10 13:22:34 | LOOT OCR gold raw=2 344 480 parsed=2344480
+2026-11-10 13:22:34 | LOOT OCR gold raw=2 344 480 parsed=2344480
+2026-11-10 13:22:34 | LOOT DECISION MATCH gold OR: 2344480 >= 800000
+2026-11-10 13:22:34 | Loot sesuai -> jalankan profil
+2026-11-10 13:22:34 | Langkah 1/24: 1 [deploy]
+2026-11-10 13:22:36 | Langkah 2/24: 1 [deploy]
+2026-11-10 13:22:38 | Langkah 3/24: 1 [deploy]
+2026-11-10 13:22:40 | Langkah 4/24: 1 [deploy]
+2026-11-10 13:22:42 | Langkah 5/24: 1 [deploy]
+2026-11-10 13:22:43 | Langkah 6/24: 2 [deploy]
+2026-11-10 13:22:45 | Langkah 7/24: 2 [deploy]
+2026-11-10 13:22:47 | Langkah 8/24: 2 [deploy]
+2026-11-10 13:22:49 | Langkah 9/24: 2 [deploy]
+2026-11-10 13:22:50 | Langkah 10/24: q [deploy]
+2026-11-10 13:22:51 | Langkah 11/24: w [deploy]
+2026-11-10 13:22:52 | Langkah 12/24: e [deploy]
+2026-11-10 13:22:52 | Langkah 13/24: r [deploy]
+2026-11-10 13:22:53 | Langkah 14/24: a [deploy]
+2026-11-10 13:22:54 | Langkah 15/24: a [deploy]
+2026-11-10 13:22:54 | Langkah 16/24: a [deploy]
+2026-11-10 13:22:55 | Langkah 17/24: a [deploy]
+2026-11-10 13:22:56 | Langkah 18/24: a [deploy]
+2026-11-10 13:22:56 | Langkah 19/24: a [deploy]
+2026-11-10 13:22:57 | Langkah 20/24: a [deploy]
+2026-11-10 13:22:57 | Langkah 21/24: a [deploy]
+2026-11-10 13:22:58 | Langkah 22/24: a [deploy]
+2026-11-10 13:22:59 | Langkah 23/24: a [deploy]
+2026-11-10 13:22:59 | Langkah 24/24: a [deploy]
+2026-11-10 13:23:00 | Menunggu hasil; tidak deploy lagi saat ACTIVE
+2026-11-10 13:23:10 | RESULT WAIT: green=0 timer=6Batble ends in:' 9 » , 02M 255:
+2026-11-10 13:23:20 | RESULT DETECTED OCR / GREEN BUTTON
+2026-11-10 13:23:20 | Hasil terdeteksi: Return Home
+2026-11-10 13:23:24 | RESULT -> VILLAGE confirmed (2 checks)
+2026-11-10 13:23:24 | STATE VILLAGE
+2026-11-10 13:23:24 | Desa -> Battle
+2026-11-10 13:23:26 | STATE MATCH
+2026-11-10 13:23:26 | MATCH CONFIRMED: visual=1
+2026-11-10 13:23:26 | Multiplayer -> Find a Match
+2026-11-10 13:23:28 | STATE ARMY
+2026-11-10 13:23:28 | My Army -> Attack
+2026-11-10 13:23:30 | STATE UNKNOWN
+2026-11-10 13:23:31 | STATE PREVIEW
+2026-11-10 13:23:31 | LOOT OCR gold raw=sss 907 parsed=907
+2026-11-10 13:23:31 | LOOT OCR gold raw=sss 907 parsed=907
+2026-11-10 13:23:32 | LOOT OCR elixir raw=391 i94 parsed=39194
+2026-11-10 13:23:32 | LOOT OCR elixir raw=391 i94 parsed=39194
+2026-11-10 13:23:32 | LOOT DECISION SKIP OR: tidak ada resource yang memenuhi batas
+2026-11-10 13:23:32 | Loot tidak sesuai -> Next
+2026-11-10 13:23:34 | STATE UNKNOWN
+2026-11-10 13:23:36 | UNKNOWN CHECK 3 timer=QBabblétsbaöbSin: right=0 '700 e
+2026-11-10 13:23:42 | STATE PREVIEW
+2026-11-10 13:23:42 | LOOT OCR gold raw=474 385 parsed=474385
+2026-11-10 13:23:43 | LOOT OCR gold raw=474 385 parsed=474385
+2026-11-10 13:23:43 | LOOT OCR elixir raw=687653 parsed=687653
+2026-11-10 13:23:43 | LOOT OCR elixir raw=687653 parsed=687653
+2026-11-10 13:23:43 | LOOT DECISION SKIP OR: tidak ada resource yang memenuhi batas
+2026-11-10 13:23:43 | Loot tidak sesuai -> Next
+2026-11-10 13:23:45 | STATE UNKNOWN
+2026-11-10 13:23:47 | UNKNOWN CHECK 3 timer= right=1700
+2026-11-10 13:23:54 | UNKNOWN CHECK 10 timer=Babble sbarbs in: 21s right=1700
+2026-11-10 13:23:55 | STATE UNKNOWN
+2026-11-10 13:23:59 | Berhenti
+2026-11-10 13:24:00 | Berjalan
+2026-11-10 13:24:00 | STATE UNKNOWN
+2026-11-10 13:24:02 | UNKNOWN CHECK 3 timer=Babble sbarbs in: 14s right=1700
+2026-11-10 13:24:03 | STATE PREVIEW
+2026-11-10 13:24:03 | LOOT OCR gold raw=2 309 928 parsed=2309928
+2026-11-10 13:24:03 | LOOT OCR gold raw=2 309 928 parsed=2309928
+2026-11-10 13:24:03 | LOOT DECISION MATCH gold OR: 2309928 >= 800000
+2026-11-10 13:24:04 | Loot sesuai -> jalankan profil
+2026-11-10 13:24:04 | Langkah 1/24: 1 [deploy]
+2026-11-10 13:24:05 | Langkah 2/24: 1 [deploy]
+2026-11-10 13:24:07 | Langkah 3/24: 1 [deploy]
+2026-11-10 13:24:09 | Langkah 4/24: 1 [deploy]
+2026-11-10 13:24:11 | Langkah 5/24: 1 [deploy]
+2026-11-10 13:24:13 | Langkah 6/24: 2 [deploy]
+2026-11-10 13:24:14 | Langkah 7/24: 2 [deploy]
+2026-11-10 13:24:16 | Langkah 8/24: 2 [deploy]
+2026-11-10 13:24:18 | Langkah 9/24: 2 [deploy]
+2026-11-10 13:24:20 | Langkah 10/24: q [deploy]
+2026-11-10 13:24:20 | Langkah 11/24: w [deploy]
+2026-11-10 13:24:21 | Langkah 12/24: e [deploy]
+2026-11-10 13:24:22 | Langkah 13/24: r [deploy]
+2026-11-10 13:24:22 | Langkah 14/24: a [deploy]
+2026-11-10 13:24:23 | Langkah 15/24: a [deploy]
+2026-11-10 13:24:24 | Langkah 16/24: a [deploy]
+2026-11-10 13:24:24 | Langkah 17/24: a [deploy]
+2026-11-10 13:24:25 | Langkah 18/24: a [deploy]
+2026-11-10 13:24:25 | Langkah 19/24: a [deploy]
+2026-11-10 13:24:26 | Langkah 20/24: a [deploy]
+2026-11-10 13:24:27 | Langkah 21/24: a [deploy]
+2026-11-10 13:24:27 | Langkah 22/24: a [deploy]
+2026-11-10 13:24:28 | Langkah 23/24: a [deploy]
+2026-11-10 13:24:29 | Langkah 24/24: a [deploy]
+2026-11-10 13:24:29 | Menunggu hasil; tidak deploy lagi saat ACTIVE
+2026-11-10 13:24:40 | RESULT WAIT: green=0 timer=Babble ends in: 2M 255
+2026-11-10 13:24:50 | RESULT WAIT: green=0 timer=Babble ends in: 2M
+2026-11-10 13:24:57 | RESULT DETECTED OCR / GREEN BUTTON
+2026-11-10 13:24:57 | Hasil terdeteksi: Return Home
+2026-11-10 13:25:01 | RESULT -> VILLAGE confirmed (2 checks)
+2026-11-10 13:25:02 | STATE VILLAGE
+2026-11-10 13:25:02 | Desa -> Battle
+2026-11-10 13:25:04 | STATE MATCH
+2026-11-10 13:25:04 | MATCH CONFIRMED: visual=1
+2026-11-10 13:25:04 | Multiplayer -> Find a Match
+2026-11-10 13:25:05 | STATE ARMY
+2026-11-10 13:25:05 | My Army -> Attack
+2026-11-10 13:25:08 | STATE UNKNOWN
+2026-11-10 13:25:10 | UNKNOWN CHECK 3 timer= right=
+2026-11-10 13:25:11 | STATE PREVIEW
+2026-11-10 13:25:11 | LOOT OCR gold raw=) 423 oS2 parsed=42302
+2026-11-10 13:25:11 | LOOT OCR gold raw=) 423 oS2 parsed=42302
+2026-11-10 13:25:11 | LOOT OCR elixir raw=14379%246 fallback= parsed=-1
+2026-11-10 13:25:11 | LOOT OCR elixir raw=14379%246 fallback= parsed=-1
+2026-11-10 13:25:11 | LOOT UNSTABLE elixir first=-1 second=-1
+2026-11-10 13:25:11 | LOOT DECISION INVALID/UNCERTAIN OR gold=42302 elixir=-1 dark=-1
+2026-11-10 13:25:11 | LOOT INVALID: baca ulang, tidak berhenti
+2026-11-10 13:25:12 | LOOT OCR gold raw=) 423 oS2 parsed=42302
+2026-11-10 13:25:12 | LOOT OCR gold raw=) 423 oS2 parsed=42302
+2026-11-10 13:25:12 | LOOT OCR elixir raw=14379%246 fallback= parsed=-1
+2026-11-10 13:25:12 | LOOT OCR elixir raw=14379%246 fallback= parsed=-1
+2026-11-10 13:25:12 | LOOT UNSTABLE elixir first=-1 second=-1
+2026-11-10 13:25:12 | LOOT DECISION INVALID/UNCERTAIN OR gold=42302 elixir=-1 dark=-1
+2026-11-10 13:25:13 | LOOT INVALID 2x: PREVIEW terverifikasi, Next
+2026-11-10 13:25:13 | Loot tidak terbaca 2x; melewati lawan
+2026-11-10 13:25:14 | STATE UNKNOWN
+2026-11-10 13:25:16 | UNKNOWN CHECK 3 timer=z' Babble sbåßbs in: 30s right=
+2026-11-10 13:25:17 | STATE PREVIEW
+2026-11-10 13:25:17 | LOOT OCR gold raw=762 711 parsed=762711
+2026-11-10 13:25:18 | LOOT OCR gold raw=762 711 parsed=762711
+2026-11-10 13:25:18 | LOOT OCR elixir raw=434 158 parsed=434158
+2026-11-10 13:25:18 | LOOT OCR elixir raw=434 158 parsed=434158
+2026-11-10 13:25:18 | LOOT DECISION SKIP OR: tidak ada resource yang memenuhi batas
+2026-11-10 13:25:18 | Loot tidak sesuai -> Next
+2026-11-10 13:25:20 | STATE UNKNOWN
+2026-11-10 13:25:22 | UNKNOWN CHECK 3 timer= right=
+2026-11-10 13:25:23 | STATE PREVIEW
+2026-11-10 13:25:23 | LOOT OCR gold raw=453 504 parsed=453504
+2026-11-10 13:25:23 | LOOT OCR gold raw=453 504' parsed=453504
+2026-11-10 13:25:23 | LOOT OCR elixir raw=672 885 parsed=672885
+2026-11-10 13:25:24 | LOOT OCR elixir raw=672 885 parsed=672885
+2026-11-10 13:25:24 | LOOT DECISION SKIP OR: tidak ada resource yang memenuhi batas
+2026-11-10 13:25:24 | Loot tidak sesuai -> Next
+2026-11-10 13:25:26 | STATE UNKNOWN
+2026-11-10 13:25:28 | UNKNOWN CHECK 3 timer= right=
+2026-11-10 13:25:32 | STATE PREVIEW
+2026-11-10 13:25:32 | LOOT OCR gold raw=158 443 parsed=158443
+2026-11-10 13:25:32 | LOOT OCR gold raw=158 443 parsed=158443
+2026-11-10 13:25:32 | LOOT OCR elixir raw=180 381 parsed=180381
+2026-11-10 13:25:32 | LOOT OCR elixir raw=180 381 parsed=180381
+2026-11-10 13:25:32 | LOOT DECISION SKIP OR: tidak ada resource yang memenuhi batas
+2026-11-10 13:25:32 | Loot tidak sesuai -> Next
+2026-11-10 13:25:34 | STATE UNKNOWN
+2026-11-10 13:25:36 | UNKNOWN CHECK 3 timer= right=
+2026-11-10 13:25:37 | STATE PREVIEW
+2026-11-10 13:25:37 | LOOT OCR gold raw=4*30 391 parsed=430391
+2026-11-10 13:25:38 | LOOT OCR gold raw=4*30 391 parsed=430391
+2026-11-10 13:25:38 | LOOT OCR elixir raw=437 820 parsed=437820
+2026-11-10 13:25:38 | LOOT OCR elixir raw=437 820 parsed=437820
+2026-11-10 13:25:38 | LOOT DECISION SKIP OR: tidak ada resource yang memenuhi batas
+2026-11-10 13:25:38 | Loot tidak sesuai -> Next
+2026-11-10 13:25:40 | STATE UNKNOWN
+2026-11-10 13:25:42 | UNKNOWN CHECK 3 timer= right=
+2026-11-10 13:25:43 | STATE PREVIEW
+2026-11-10 13:25:43 | LOOT OCR gold raw=1 019 976 parsed=1019976
+2026-11-10 13:25:43 | LOOT OCR gold raw=1 019 976 parsed=1019976
+2026-11-10 13:25:43 | LOOT DECISION MATCH gold OR: 1019976 >= 800000
+2026-11-10 13:25:43 | Loot sesuai -> jalankan profil
+2026-11-10 13:25:43 | Langkah 1/24: 1 [deploy]
+2026-11-10 13:25:45 | Langkah 2/24: 1 [deploy]
+2026-11-10 13:25:47 | Langkah 3/24: 1 [deploy]
+2026-11-10 13:25:49 | Langkah 4/24: 1 [deploy]
+2026-11-10 13:25:51 | Langkah 5/24: 1 [deploy]
+2026-11-10 13:25:52 | Langkah 6/24: 2 [deploy]
+2026-11-10 13:25:54 | Langkah 7/24: 2 [deploy]
+2026-11-10 13:25:56 | Langkah 8/24: 2 [deploy]
+2026-11-10 13:25:58 | Langkah 9/24: 2 [deploy]
+2026-11-10 13:25:59 | Langkah 10/24: q [deploy]
+2026-11-10 13:26:00 | Langkah 11/24: w [deploy]
+2026-11-10 13:26:01 | Langkah 12/24: e [deploy]
+2026-11-10 13:26:01 | Langkah 13/24: r [deploy]
+2026-11-10 13:26:02 | Langkah 14/24: a [deploy]
+2026-11-10 13:26:03 | Langkah 15/24: a [deploy]
+2026-11-10 13:26:03 | Langkah 16/24: a [deploy]
+2026-11-10 13:26:04 | Langkah 17/24: a [deploy]
+2026-11-10 13:26:05 | Langkah 18/24: a [deploy]
+2026-11-10 13:26:05 | Langkah 19/24: a [deploy]
+2026-11-10 13:26:06 | Langkah 20/24: a [deploy]
+2026-11-10 13:26:07 | Langkah 21/24: a [deploy]
+2026-11-10 13:26:07 | Langkah 22/24: a [deploy]
+2026-11-10 13:26:08 | Langkah 23/24: a [deploy]
+2026-11-10 13:26:08 | Langkah 24/24: a [deploy]
+2026-11-10 13:26:09 | Menunggu hasil; tidak deploy lagi saat ACTIVE
+2026-11-10 13:26:19 | RESULT WAIT: green=0 timer=Babble ends in: 2M 255
+2026-11-10 13:26:30 | RESULT WAIT: green=0 timer=Babble ends in: 2M
+2026-11-10 13:26:40 | RESULT WAIT: green=0 timer=Batblåends in: 2M SS
+2026-11-10 13:26:50 | RESULT WAIT: green=0 timer=Babble ends in: 1M 545
+2026-11-10 13:27:00 | RESULT WAIT: green=0 timer=Babble ends in: 1M 445
+2026-11-10 13:27:10 | RESULT WAIT: green=0 timer=Babble ends in: 1M 345
+2026-11-10 13:27:21 | RESULT WAIT: green=0 timer=Babble ends in: 1M 24S
+2026-11-10 13:27:30 | RESULT DETECTED OCR / GREEN BUTTON
+2026-11-10 13:27:30 | Hasil terdeteksi: Return Home
+2026-11-10 13:27:34 | RESULT -> VILLAGE confirmed (2 checks)
+2026-11-10 13:27:34 | STATE VILLAGE
+2026-11-10 13:27:34 | Desa -> Battle
+2026-11-10 13:27:36 | STATE MATCH
+2026-11-10 13:27:36 | MATCH CONFIRMED: visual=1
+2026-11-10 13:27:36 | Multiplayer -> Find a Match
+2026-11-10 13:27:38 | STATE ARMY
+2026-11-10 13:27:38 | My Army -> Attack
+2026-11-10 13:27:40 | STATE PREVIEW
+2026-11-10 13:27:40 | LOOT OCR gold raw=1 77,7 861 parsed=1777861
+2026-11-10 13:27:40 | LOOT OCR gold raw=1 77,7 861 parsed=1777861
+2026-11-10 13:27:40 | LOOT DECISION MATCH gold OR: 1777861 >= 800000
+2026-11-10 13:27:40 | Loot sesuai -> jalankan profil
+2026-11-10 13:27:40 | Langkah 1/24: 1 [deploy]
+2026-11-10 13:27:42 | Langkah 2/24: 1 [deploy]
+2026-11-10 13:27:44 | Langkah 3/24: 1 [deploy]
+2026-11-10 13:27:46 | Langkah 4/24: 1 [deploy]
+2026-11-10 13:27:48 | Langkah 5/24: 1 [deploy]
+2026-11-10 13:27:50 | Langkah 6/24: 2 [deploy]
+2026-11-10 13:27:51 | Langkah 7/24: 2 [deploy]
+2026-11-10 13:27:53 | Langkah 8/24: 2 [deploy]
+2026-11-10 13:27:55 | Langkah 9/24: 2 [deploy]
+2026-11-10 13:27:57 | Langkah 10/24: q [deploy]
+2026-11-10 13:27:57 | Langkah 11/24: w [deploy]
+2026-11-10 13:27:58 | Langkah 12/24: e [deploy]
+2026-11-10 13:27:59 | Langkah 13/24: r [deploy]
+2026-11-10 13:27:59 | Langkah 14/24: a [deploy]
+2026-11-10 13:28:00 | Langkah 15/24: a [deploy]
+2026-11-10 13:28:00 | Langkah 16/24: a [deploy]
+2026-11-10 13:28:01 | Langkah 17/24: a [deploy]
+2026-11-10 13:28:02 | Langkah 18/24: a [deploy]
+2026-11-10 13:28:02 | Langkah 19/24: a [deploy]
+2026-11-10 13:28:03 | Langkah 20/24: a [deploy]
+2026-11-10 13:28:04 | Langkah 21/24: a [deploy]
+2026-11-10 13:28:04 | Langkah 22/24: a [deploy]
+2026-11-10 13:28:05 | Langkah 23/24: a [deploy]
+2026-11-10 13:28:06 | Langkah 24/24: a [deploy]
+2026-11-10 13:28:06 | Menunggu hasil; tidak deploy lagi saat ACTIVE
+2026-11-10 13:28:16 | RESULT WAIT: green=0 timer=Babble ends;in: 2M 255
+2026-11-10 13:28:27 | RESULT WAIT: green=0 timer=Babble ends in: 2M 155
+2026-11-10 13:28:37 | RESULT WAIT: green=0 timer=Tobal'daniage:
+2026-11-10 13:28:38 | RESULT DETECTED OCR / GREEN BUTTON
+2026-11-10 13:28:38 | Hasil terdeteksi: Return Home
+2026-11-10 13:28:41 | RESULT -> VILLAGE confirmed (2 checks)
+2026-11-10 13:28:41 | STATE VILLAGE
+2026-11-10 13:28:41 | Desa -> Battle
+2026-11-10 13:28:43 | STATE MATCH
+2026-11-10 13:28:43 | MATCH CONFIRMED: visual=1
+2026-11-10 13:28:43 | Multiplayer -> Find a Match
+2026-11-10 13:28:45 | STATE ARMY
+2026-11-10 13:28:45 | My Army -> Attack
+2026-11-10 13:28:47 | STATE UNKNOWN
+2026-11-10 13:28:48 | STATE PREVIEW
+2026-11-10 13:28:48 | LOOT OCR gold raw=3 002 007 parsed=3002007
+2026-11-10 13:28:49 | LOOT OCR gold raw=3 002 007 parsed=3002007
+2026-11-10 13:28:49 | LOOT DECISION MATCH gold OR: 3002007 >= 800000
+2026-11-10 13:28:49 | Loot sesuai -> jalankan profil
+2026-11-10 13:28:49 | Langkah 1/24: 1 [deploy]
+2026-11-10 13:28:50 | Langkah 2/24: 1 [deploy]
+2026-11-10 13:28:52 | Langkah 3/24: 1 [deploy]
+2026-11-10 13:28:54 | Langkah 4/24: 1 [deploy]
+2026-11-10 13:28:56 | Langkah 5/24: 1 [deploy]
+2026-11-10 13:28:58 | Langkah 6/24: 2 [deploy]
+2026-11-10 13:29:00 | Langkah 7/24: 2 [deploy]
+2026-11-10 13:29:01 | Langkah 8/24: 2 [deploy]
+2026-11-10 13:29:03 | Langkah 9/24: 2 [deploy]
+2026-11-10 13:29:05 | Langkah 10/24: q [deploy]
+2026-11-10 13:29:05 | Langkah 11/24: w [deploy]
+2026-11-10 13:29:06 | Langkah 12/24: e [deploy]
+2026-11-10 13:29:07 | Langkah 13/24: r [deploy]
+2026-11-10 13:29:07 | Langkah 14/24: a [deploy]
+2026-11-10 13:29:08 | Langkah 15/24: a [deploy]
+2026-11-10 13:29:09 | Langkah 16/24: a [deploy]
+2026-11-10 13:29:09 | Langkah 17/24: a [deploy]
+2026-11-10 13:29:10 | Langkah 18/24: a [deploy]
+2026-11-10 13:29:11 | Langkah 19/24: a [deploy]
+2026-11-10 13:29:11 | Langkah 20/24: a [deploy]
+2026-11-10 13:29:12 | Langkah 21/24: a [deploy]
+2026-11-10 13:29:13 | Langkah 22/24: a [deploy]
+2026-11-10 13:29:13 | Langkah 23/24: a [deploy]
+2026-11-10 13:29:14 | Langkah 24/24: a [deploy]
+2026-11-10 13:29:14 | Menunggu hasil; tidak deploy lagi saat ACTIVE
+2026-11-10 13:29:25 | RESULT WAIT: green=0 timer=Babble 2M 25'
+2026-11-10 13:29:35 | RESULT WAIT: green=0 timer=
+2026-11-10 13:29:37 | RESULT DETECTED OCR / GREEN BUTTON
+2026-11-10 13:29:37 | Hasil terdeteksi: Return Home
+2026-11-10 13:29:41 | RESULT -> VILLAGE confirmed (2 checks)
+2026-11-10 13:29:41 | STATE VILLAGE
+2026-11-10 13:29:41 | Desa -> Battle
+2026-11-10 13:29:43 | STATE MATCH
+2026-11-10 13:29:43 | MATCH CONFIRMED: visual=1
+2026-11-10 13:29:43 | Multiplayer -> Find a Match
+2026-11-10 13:29:45 | STATE ARMY
+2026-11-10 13:29:45 | My Army -> Attack
+2026-11-10 13:29:47 | STATE PREVIEW
+2026-11-10 13:29:47 | LOOT OCR gold raw=384 316 parsed=384316
+2026-11-10 13:29:47 | LOOT OCR gold raw=384 316 parsed=384316
+2026-11-10 13:29:47 | LOOT OCR elixir raw=1 778 443 parsed=1778443
+2026-11-10 13:29:48 | LOOT OCR elixir raw=1 778 443 parsed=1778443
+2026-11-10 13:29:48 | LOOT DECISION MATCH elixir OR: 1778443 >= 800000
+2026-11-10 13:29:48 | Loot sesuai -> jalankan profil
+2026-11-10 13:29:48 | Langkah 1/24: 1 [deploy]
+2026-11-10 13:29:50 | Langkah 2/24: 1 [deploy]
+2026-11-10 13:29:51 | Langkah 3/24: 1 [deploy]
+2026-11-10 13:29:53 | Langkah 4/24: 1 [deploy]
+2026-11-10 13:29:55 | Langkah 5/24: 1 [deploy]
+2026-11-10 13:29:57 | Langkah 6/24: 2 [deploy]
+2026-11-10 13:29:59 | Langkah 7/24: 2 [deploy]
+2026-11-10 13:30:01 | Langkah 8/24: 2 [deploy]
+2026-11-10 13:30:02 | Langkah 9/24: 2 [deploy]
+2026-11-10 13:30:04 | Langkah 10/24: q [deploy]
+2026-11-10 13:30:05 | Langkah 11/24: w [deploy]
+2026-11-10 13:30:05 | Langkah 12/24: e [deploy]
+2026-11-10 13:30:06 | Langkah 13/24: r [deploy]
+2026-11-10 13:30:06 | Langkah 14/24: a [deploy]
+2026-11-10 13:30:07 | Langkah 15/24: a [deploy]
+2026-11-10 13:30:08 | Langkah 16/24: a [deploy]
+2026-11-10 13:30:08 | Langkah 17/24: a [deploy]
+2026-11-10 13:30:09 | Langkah 18/24: a [deploy]
+2026-11-10 13:30:10 | Langkah 19/24: a [deploy]
+2026-11-10 13:30:10 | Langkah 20/24: a [deploy]
+2026-11-10 13:30:11 | Langkah 21/24: a [deploy]
+2026-11-10 13:30:12 | Langkah 22/24: a [deploy]
+2026-11-10 13:30:12 | Langkah 23/24: a [deploy]
+2026-11-10 13:30:13 | Langkah 24/24: a [deploy]
+2026-11-10 13:30:14 | Menunggu hasil; tidak deploy lagi saat ACTIVE
+2026-11-10 13:30:24 | RESULT WAIT: green=0 timer=O, Babble7endSiin: k.' 2M 25'
+2026-11-10 13:30:28 | RESULT DETECTED OCR / GREEN BUTTON
+2026-11-10 13:30:28 | Hasil terdeteksi: Return Home
+2026-11-10 13:30:32 | RESULT -> VILLAGE confirmed (2 checks)
+2026-11-10 13:30:33 | STATE VILLAGE
+2026-11-10 13:30:33 | Desa -> Battle
+2026-11-10 13:30:34 | STATE MATCH
+2026-11-10 13:30:34 | MATCH CONFIRMED: visual=1
+2026-11-10 13:30:34 | Multiplayer -> Find a Match
+2026-11-10 13:30:36 | STATE ARMY
+2026-11-10 13:30:36 | My Army -> Attack
+2026-11-10 13:30:38 | STATE UNKNOWN
+2026-11-10 13:30:40 | STATE PREVIEW
+2026-11-10 13:30:40 | LOOT OCR gold raw=1 234 478 parsed=1234478
+2026-11-10 13:30:41 | LOOT OCR gold raw=1 234 478 parsed=1234478
+2026-11-10 13:30:41 | LOOT DECISION MATCH gold OR: 1234478 >= 800000
+2026-11-10 13:30:41 | Loot sesuai -> jalankan profil
+2026-11-10 13:30:41 | Langkah 1/24: 1 [deploy]
+2026-11-10 13:30:43 | Langkah 2/24: 1 [deploy]
+2026-11-10 13:30:44 | Langkah 3/24: 1 [deploy]
+2026-11-10 13:30:46 | Langkah 4/24: 1 [deploy]
+2026-11-10 13:30:48 | Langkah 5/24: 1 [deploy]
+2026-11-10 13:30:50 | Langkah 6/24: 2 [deploy]
+2026-11-10 13:30:52 | Langkah 7/24: 2 [deploy]
+2026-11-10 13:30:54 | Langkah 8/24: 2 [deploy]
+2026-11-10 13:30:55 | Langkah 9/24: 2 [deploy]
+2026-11-10 13:30:57 | Langkah 10/24: q [deploy]
+2026-11-10 13:30:58 | Langkah 11/24: w [deploy]
+2026-11-10 13:30:58 | Langkah 12/24: e [deploy]
+2026-11-10 13:30:59 | Langkah 13/24: r [deploy]
+2026-11-10 13:30:59 | Langkah 14/24: a [deploy]
+2026-11-10 13:31:00 | Langkah 15/24: a [deploy]
+2026-11-10 13:31:01 | Langkah 16/24: a [deploy]
+2026-11-10 13:31:01 | Langkah 17/24: a [deploy]
+2026-11-10 13:31:02 | Langkah 18/24: a [deploy]
+2026-11-10 13:31:03 | Langkah 19/24: a [deploy]
+2026-11-10 13:31:03 | Langkah 20/24: a [deploy]
+2026-11-10 13:31:04 | Langkah 21/24: a [deploy]
+2026-11-10 13:31:05 | Langkah 22/24: a [deploy]
+2026-11-10 13:31:05 | Langkah 23/24: a [deploy]
+2026-11-10 13:31:06 | Langkah 24/24: a [deploy]
+2026-11-10 13:31:07 | Menunggu hasil; tidak deploy lagi saat ACTIVE
+2026-11-10 13:31:17 | RESULT WAIT: green=0 timer=Babble ends in: 2M 255
+2026-11-10 13:31:27 | RESULT WAIT: green=0 timer=Babble ends in: 2M
+2026-11-10 13:31:33 | RESULT DETECTED OCR / GREEN BUTTON
+2026-11-10 13:31:33 | Hasil terdeteksi: Return Home
+2026-11-10 13:31:37 | RESULT -> VILLAGE confirmed (2 checks)
+2026-11-10 13:31:37 | STATE VILLAGE
+2026-11-10 13:31:37 | Desa -> Battle
+2026-11-10 13:31:39 | STATE MATCH
+2026-11-10 13:31:39 | MATCH CONFIRMED: visual=1
+2026-11-10 13:31:39 | Multiplayer -> Find a Match
+2026-11-10 13:31:41 | STATE ARMY
+2026-11-10 13:31:41 | My Army -> Attack
+2026-11-10 13:31:43 | STATE UNKNOWN
+2026-11-10 13:31:44 | STATE PREVIEW
+2026-11-10 13:31:44 | LOOT OCR gold raw=919 464 parsed=919464
+2026-11-10 13:31:45 | LOOT OCR gold raw=919 464 parsed=919464
+2026-11-10 13:31:45 | LOOT DECISION MATCH gold OR: 919464 >= 800000
+2026-11-10 13:31:45 | Loot sesuai -> jalankan profil
+2026-11-10 13:31:45 | Langkah 1/24: 1 [deploy]
+2026-11-10 13:31:46 | Langkah 2/24: 1 [deploy]
+2026-11-10 13:31:48 | Langkah 3/24: 1 [deploy]
+2026-11-10 13:31:50 | Langkah 4/24: 1 [deploy]
+2026-11-10 13:31:52 | Langkah 5/24: 1 [deploy]
+2026-11-10 13:31:54 | Langkah 6/24: 2 [deploy]
+2026-11-10 13:31:56 | Langkah 7/24: 2 [deploy]
+2026-11-10 13:31:57 | Langkah 8/24: 2 [deploy]
+2026-11-10 13:31:59 | Langkah 9/24: 2 [deploy]
+2026-11-10 13:32:01 | Langkah 10/24: q [deploy]
+2026-11-10 13:32:01 | Langkah 11/24: w [deploy]
+2026-11-10 13:32:02 | Langkah 12/24: e [deploy]
+2026-11-10 13:32:03 | Langkah 13/24: r [deploy]
+2026-11-10 13:32:03 | Langkah 14/24: a [deploy]
+2026-11-10 13:32:04 | Langkah 15/24: a [deploy]
+2026-11-10 13:32:05 | Langkah 16/24: a [deploy]
+2026-11-10 13:32:05 | Langkah 17/24: a [deploy]
+2026-11-10 13:32:06 | Langkah 18/24: a [deploy]
+2026-11-10 13:32:06 | Langkah 19/24: a [deploy]
+2026-11-10 13:32:07 | Langkah 20/24: a [deploy]
+2026-11-10 13:32:08 | Langkah 21/24: a [deploy]
+2026-11-10 13:32:08 | Langkah 22/24: a [deploy]
+2026-11-10 13:32:09 | Langkah 23/24: a [deploy]
+2026-11-10 13:32:10 | Langkah 24/24: a [deploy]
+2026-11-10 13:32:10 | Menunggu hasil; tidak deploy lagi saat ACTIVE
+2026-11-10 13:32:21 | RESULT WAIT: green=0 timer=Babble ehds in: 2M 255
+2026-11-10 13:32:31 | RESULT WAIT: green=0 timer=Babble ehds in:
+2026-11-10 13:32:38 | RESULT DETECTED OCR / GREEN BUTTON
+2026-11-10 13:32:38 | Hasil terdeteksi: Return Home
+2026-11-10 13:32:43 | RESULT -> VILLAGE confirmed (2 checks)
+2026-11-10 13:32:43 | STATE VILLAGE
+2026-11-10 13:32:43 | Desa -> Battle
+2026-11-10 13:32:45 | STATE MATCH
+2026-11-10 13:32:45 | MATCH CONFIRMED: visual=1
+2026-11-10 13:32:45 | Multiplayer -> Find a Match
+2026-11-10 13:32:46 | STATE ARMY
+2026-11-10 13:32:46 | My Army -> Attack
+2026-11-10 13:32:49 | STATE UNKNOWN
+2026-11-10 13:32:50 | STATE PREVIEW
+2026-11-10 13:32:50 | LOOT OCR gold raw= fallback=[160,650B parsed=160650
+2026-11-10 13:32:50 | LOOT OCR gold raw= fallback=[160,650B parsed=160650
+2026-11-10 13:32:50 | LOOT OCR elixir raw= fallback= parsed=-1
+2026-11-10 13:32:50 | LOOT OCR elixir raw= fallback= parsed=-1
+2026-11-10 13:32:50 | LOOT UNSTABLE elixir first=-1 second=-1
+2026-11-10 13:32:51 | LOOT DECISION INVALID/UNCERTAIN OR gold=160650 elixir=-1 dark=-1
+2026-11-10 13:32:51 | LOOT INVALID: baca ulang, tidak berhenti
+2026-11-10 13:32:51 | LOOT OCR gold raw= fallback=[160,650B parsed=160650
+2026-11-10 13:32:51 | LOOT OCR gold raw= fallback=[160,650B parsed=160650
+2026-11-10 13:32:51 | LOOT OCR elixir raw= fallback= parsed=-1
+2026-11-10 13:32:52 | LOOT OCR elixir raw= fallback= parsed=-1
+2026-11-10 13:32:52 | LOOT UNSTABLE elixir first=-1 second=-1
+2026-11-10 13:32:52 | LOOT DECISION INVALID/UNCERTAIN OR gold=160650 elixir=-1 dark=-1
+2026-11-10 13:32:52 | LOOT INVALID 2x: PREVIEW terverifikasi, Next
+2026-11-10 13:32:52 | Loot tidak terbaca 2x; melewati lawan
+2026-11-10 13:32:54 | STATE UNKNOWN
+2026-11-10 13:32:56 | UNKNOWN CHECK 3 timer=Båtble'Sbaöbs ih:o 285 right=Next 1700
+2026-11-10 13:33:03 | UNKNOWN CHECK 10 timer=Båtble'Sbaöbs ih:- right=Next 1700
+2026-11-10 13:33:04 | STATE UNKNOWN
+2026-11-10 13:33:14 | RECOVERY PASSIVE: UNKNOWN 20 kali; tidak klik, lanjut deteksi
+2026-11-10 13:33:14 | Mencari ulang tampilan game (UNKNOWN 20); F2 untuk stop
+2026-11-10 13:33:16 | STATE UNKNOWN
+2026-11-10 13:33:25 | STATE ACTIVE
+2026-11-10 13:33:25 | Serangan sedang berlangsung, tunggu hasil
+2026-11-10 13:33:36 | RESULT WAIT: green=0 timer=Bäbblé endSin:t 2M
+2026-11-10 13:33:46 | RESULT WAIT: green=0 timer=Babble ends*in:" 2M'3YS»
+2026-11-10 13:33:56 | RESULT WAIT: green=0 timer=Bäbblé endSin:t 2M 27S»
+2026-11-10 13:34:07 | RESULT WAIT: green=0 timer=Bäbblé endSin:'
+2026-11-10 13:34:17 | RESULT WAIT: green=0 timer=Babble endSin:t
+2026-11-10 13:34:27 | RESULT WAIT: green=0 timer=Babble ends'in:t 1M S7s»
+2026-11-10 13:34:37 | RESULT WAIT: green=0 timer=Bäbblé endSin:t
+2026-11-10 13:34:47 | RESULT WAIT: green=0 timer=Bäbblé endSin:'
+2026-11-10 13:34:58 | RESULT WAIT: green=0 timer=Bäbblé endSin:t
+2026-11-10 13:35:08 | RESULT WAIT: green=0 timer=Bäbblé ehdSin:8
+2026-11-10 13:35:18 | RESULT WAIT: green=0 timer=Bäbblé endSin:t LIM Sse
+2026-11-10 13:35:28 | RESULT WAIT: green=0 timer=BäbbléjehdSin: sss
+2026-11-10 13:35:39 | RESULT WAIT: green=0 timer=BäbbJéjeådSin:t 455
+2026-11-10 13:35:49 | RESULT WAIT: green=0 timer=BäbblejeridSin:
+2026-11-10 13:36:00 | RESULT WAIT: green=0 timer=-Babble ends in: 24is
+2026-11-10 13:36:11 | RESULT WAIT: green=0 timer=BäbblejeridSin:
+2026-11-10 13:36:23 | RESULT WAIT: green=0 timer=Babble eridSin:t
+2026-11-10 13:36:27 | RESULT DETECTED OCR / GREEN BUTTON
+2026-11-10 13:36:27 | Hasil terdeteksi: Return Home
+2026-11-10 13:36:32 | RESULT -> VILLAGE confirmed (2 checks)
+2026-11-10 13:36:32 | STATE VILLAGE
+2026-11-10 13:36:32 | Desa -> Battle
+2026-11-10 13:36:34 | STATE MATCH
+2026-11-10 13:36:34 | MATCH CONFIRMED: visual=1
+2026-11-10 13:36:34 | Multiplayer -> Find a Match
+2026-11-10 13:36:36 | STATE ARMY
+2026-11-10 13:36:36 | My Army -> Attack
+2026-11-10 13:36:38 | STATE UNKNOWN
+2026-11-10 13:36:39 | STATE PREVIEW
+2026-11-10 13:36:39 | LOOT OCR gold raw=134 886 parsed=134886
+2026-11-10 13:36:39 | LOOT OCR gold raw=134 886 parsed=134886
+2026-11-10 13:36:39 | LOOT OCR elixir raw=258069 parsed=258069
+2026-11-10 13:36:39 | LOOT OCR elixir raw=258069 parsed=258069
+2026-11-10 13:36:39 | LOOT DECISION SKIP OR: tidak ada resource yang memenuhi batas
+2026-11-10 13:36:39 | Loot tidak sesuai -> Next
+2026-11-10 13:36:42 | STATE UNKNOWN
+2026-11-10 13:36:43 | STATE PREVIEW
+2026-11-10 13:36:43 | LOOT OCR gold raw=1 785 004 parsed=1785004
+2026-11-10 13:36:43 | LOOT OCR gold raw=1 785 004 parsed=1785004
+2026-11-10 13:36:43 | LOOT DECISION MATCH gold OR: 1785004 >= 800000
+2026-11-10 13:36:43 | Loot sesuai -> jalankan profil
+2026-11-10 13:36:43 | Langkah 1/24: 1 [deploy]
+2026-11-10 13:36:45 | Langkah 2/24: 1 [deploy]
+2026-11-10 13:36:47 | Langkah 3/24: 1 [deploy]
+2026-11-10 13:36:48 | Langkah 4/24: 1 [deploy]
+2026-11-10 13:36:50 | Langkah 5/24: 1 [deploy]
+2026-11-10 13:36:52 | Langkah 6/24: 2 [deploy]
+2026-11-10 13:36:54 | Langkah 7/24: 2 [deploy]
+2026-11-10 13:36:56 | Langkah 8/24: 2 [deploy]
+2026-11-10 13:36:57 | Langkah 9/24: 2 [deploy]
+2026-11-10 13:36:59 | Langkah 10/24: q [deploy]
+2026-11-10 13:37:00 | Langkah 11/24: w [deploy]
+2026-11-10 13:37:00 | Langkah 12/24: e [deploy]
+2026-11-10 13:37:01 | Langkah 13/24: r [deploy]
+2026-11-10 13:37:02 | Langkah 14/24: a [deploy]
+2026-11-10 13:37:02 | Langkah 15/24: a [deploy]
+2026-11-10 13:37:03 | Langkah 16/24: a [deploy]
+2026-11-10 13:37:03 | Langkah 17/24: a [deploy]
+2026-11-10 13:37:04 | Langkah 18/24: a [deploy]
+2026-11-10 13:37:05 | Langkah 19/24: a [deploy]
+2026-11-10 13:37:05 | Langkah 20/24: a [deploy]
+2026-11-10 13:37:06 | Langkah 21/24: a [deploy]
+2026-11-10 13:37:07 | Langkah 22/24: a [deploy]
+2026-11-10 13:37:07 | Langkah 23/24: a [deploy]
+2026-11-10 13:37:08 | Langkah 24/24: a [deploy]
+2026-11-10 13:37:09 | Menunggu hasil; tidak deploy lagi saat ACTIVE
+2026-11-10 13:37:19 | RESULT WAIT: green=0 timer=2M 255
+2026-11-10 13:37:29 | RESULT WAIT: green=0 timer=2M
+2026-11-10 13:37:39 | RESULT WAIT: green=0 timer=2M SS
+2026-11-10 13:37:50 | RESULT WAIT: green=0 timer=Babblé,etids in: . . S4sV
+2026-11-10 13:37:54 | RESULT DETECTED OCR / GREEN BUTTON
+2026-11-10 13:37:54 | Hasil terdeteksi: Return Home
+2026-11-10 13:37:57 | RESULT -> VILLAGE confirmed (2 checks)
+2026-11-10 13:37:57 | STATE VILLAGE
+2026-11-10 13:37:57 | Desa -> Battle
+2026-11-10 13:37:59 | STATE MATCH
+2026-11-10 13:37:59 | MATCH CONFIRMED: visual=1
+2026-11-10 13:37:59 | Multiplayer -> Find a Match
+2026-11-10 13:38:01 | STATE ARMY
+2026-11-10 13:38:01 | My Army -> Attack
+2026-11-10 13:38:03 | STATE PREVIEW
+2026-11-10 13:38:03 | LOOT OCR gold raw=579 964 parsed=579964
+2026-11-10 13:38:04 | LOOT OCR gold raw=579 964 parsed=579964
+2026-11-10 13:38:04 | LOOT OCR elixir raw=586 937 parsed=586937
+2026-11-10 13:38:04 | LOOT OCR elixir raw=586 937 parsed=586937
+2026-11-10 13:38:04 | LOOT DECISION SKIP OR: tidak ada resource yang memenuhi batas
+2026-11-10 13:38:04 | Loot tidak sesuai -> Next
+2026-11-10 13:38:06 | STATE UNKNOWN
+2026-11-10 13:38:08 | UNKNOWN CHECK 3 timer='Babble.barbs ih•.i3 -'44" right=7700
+2026-11-10 13:38:16 | UNKNOWN CHECK 10 timer=-20s right=7700
+2026-11-10 13:38:17 | STATE UNKNOWN
+2026-11-10 13:38:26 | RECOVERY PASSIVE: UNKNOWN 20 kali; tidak klik, lanjut deteksi
+2026-11-10 13:38:26 | Mencari ulang tampilan game (UNKNOWN 20); F2 untuk stop
+2026-11-10 13:38:28 | STATE UNKNOWN
+2026-11-10 13:38:46 | RECOVERY PASSIVE: UNKNOWN 30 kali; tidak klik, lanjut deteksi
+2026-11-10 13:38:46 | Mencari ulang tampilan game (UNKNOWN 30); F2 untuk stop
+2026-11-10 13:38:48 | STATE UNKNOWN
+2026-11-10 13:39:08 | STATE UNKNOWN
+2026-11-10 13:39:28 | STATE UNKNOWN
+2026-11-10 13:39:46 | RECOVERY PASSIVE: UNKNOWN 60 kali; tidak klik, lanjut deteksi
+2026-11-10 13:39:46 | Mencari ulang tampilan game (UNKNOWN 60); F2 untuk stop
+2026-11-10 13:39:48 | STATE UNKNOWN
+2026-11-10 13:40:08 | STATE UNKNOWN
+2026-11-10 13:40:28 | STATE UNKNOWN
+2026-11-10 13:40:46 | RECOVERY PASSIVE: UNKNOWN 90 kali; tidak klik, lanjut deteksi
+2026-11-10 13:40:46 | Mencari ulang tampilan game (UNKNOWN 90); F2 untuk stop
+2026-11-10 13:40:48 | STATE UNKNOWN
+2026-11-10 13:41:21 | STATE UNKNOWN
+2026-11-10 13:41:42 | STATE RESULT
+2026-11-10 13:41:42 | Return Home
+2026-11-10 13:41:45 | RESULT -> VILLAGE confirmed (2 checks)
+2026-11-10 13:41:46 | STATE VILLAGE
+2026-11-10 13:41:46 | Desa -> Battle
+2026-11-10 13:41:48 | STATE MATCH
+2026-11-10 13:41:48 | MATCH CONFIRMED: visual=1
+2026-11-10 13:41:48 | Multiplayer -> Find a Match
+2026-11-10 13:41:49 | STATE ARMY
+2026-11-10 13:41:49 | My Army -> Attack
+2026-11-10 13:41:52 | STATE UNKNOWN
+2026-11-10 13:41:53 | STATE PREVIEW
+2026-11-10 13:41:53 | LOOT OCR gold raw=768 519 parsed=768519
+2026-11-10 13:41:53 | LOOT OCR gold raw=768 519 parsed=768519
+2026-11-10 13:41:53 | LOOT OCR elixir raw=852 489 parsed=852489
+2026-11-10 13:41:53 | LOOT OCR elixir raw=852 489 parsed=852489
+2026-11-10 13:41:53 | LOOT DECISION MATCH elixir OR: 852489 >= 800000
+2026-11-10 13:41:53 | Loot sesuai -> jalankan profil
+2026-11-10 13:41:53 | Langkah 1/24: 1 [deploy]
+2026-11-10 13:41:55 | Langkah 2/24: 1 [deploy]
+2026-11-10 13:41:57 | Langkah 3/24: 1 [deploy]
+2026-11-10 13:41:59 | Langkah 4/24: 1 [deploy]
+2026-11-10 13:42:01 | Langkah 5/24: 1 [deploy]
+2026-11-10 13:42:02 | Langkah 6/24: 2 [deploy]
+2026-11-10 13:42:04 | Langkah 7/24: 2 [deploy]
+2026-11-10 13:42:06 | Langkah 8/24: 2 [deploy]
+2026-11-10 13:42:08 | Langkah 9/24: 2 [deploy]
+2026-11-10 13:42:09 | Langkah 10/24: q [deploy]
+2026-11-10 13:42:10 | Langkah 11/24: w [deploy]
+2026-11-10 13:42:11 | Langkah 12/24: e [deploy]
+2026-11-10 13:42:11 | Langkah 13/24: r [deploy]
+2026-11-10 13:42:12 | Langkah 14/24: a [deploy]
+2026-11-10 13:42:13 | Langkah 15/24: a [deploy]
+2026-11-10 13:42:13 | Langkah 16/24: a [deploy]
+2026-11-10 13:42:14 | Langkah 17/24: a [deploy]
+2026-11-10 13:42:15 | Langkah 18/24: a [deploy]
+2026-11-10 13:42:15 | Langkah 19/24: a [deploy]
+2026-11-10 13:42:16 | Langkah 20/24: a [deploy]
+2026-11-10 13:42:16 | Langkah 21/24: a [deploy]
+2026-11-10 13:42:17 | Langkah 22/24: a [deploy]
+2026-11-10 13:42:18 | Langkah 23/24: a [deploy]
+2026-11-10 13:42:18 | Langkah 24/24: a [deploy]
+2026-11-10 13:42:19 | Menunggu hasil; tidak deploy lagi saat ACTIVE
+2026-11-10 13:42:29 | RESULT WAIT: green=0 timer=Babble-ends) 2M 255
+2026-11-10 13:42:40 | RESULT WAIT: green=0 timer=Babble-ends i 2M
+2026-11-10 13:42:45 | RESULT DETECTED OCR / GREEN BUTTON
+2026-11-10 13:42:45 | Hasil terdeteksi: Return Home
+2026-11-10 13:42:48 | RESULT -> VILLAGE confirmed (2 checks)
+2026-11-10 13:42:49 | STATE VILLAGE
+2026-11-10 13:42:49 | Desa -> Battle
+2026-11-10 13:42:50 | STATE MATCH
+2026-11-10 13:42:50 | MATCH CONFIRMED: visual=1
+2026-11-10 13:42:50 | Multiplayer -> Find a Match
+2026-11-10 13:42:52 | STATE ARMY
+2026-11-10 13:42:52 | My Army -> Attack
+2026-11-10 13:42:54 | STATE UNKNOWN
+2026-11-10 13:42:55 | STATE PREVIEW
+2026-11-10 13:42:56 | LOOT OCR gold raw=111 378 parsed=111378
+2026-11-10 13:42:56 | LOOT OCR gold raw=111 378 parsed=111378
+2026-11-10 13:42:56 | LOOT OCR elixir raw=737 043 parsed=737043
+2026-11-10 13:42:56 | LOOT OCR elixir raw=737 043 parsed=737043
+2026-11-10 13:42:56 | LOOT DECISION SKIP OR: tidak ada resource yang memenuhi batas
+2026-11-10 13:42:56 | Loot tidak sesuai -> Next
+2026-11-10 13:42:58 | STATE UNKNOWN
+2026-11-10 13:43:00 | STATE PREVIEW
+2026-11-10 13:43:00 | LOOT OCR gold raw=794 621, parsed=794621
+2026-11-10 13:43:00 | LOOT OCR gold raw=794 621, parsed=794621
+2026-11-10 13:43:00 | LOOT OCR elixir raw=807 131 parsed=807131
+2026-11-10 13:43:01 | LOOT OCR elixir raw=807 131 parsed=807131
+2026-11-10 13:43:01 | LOOT DECISION MATCH elixir OR: 807131 >= 800000
+2026-11-10 13:43:01 | Loot sesuai -> jalankan profil
+2026-11-10 13:43:01 | Langkah 1/24: 1 [deploy]
+2026-11-10 13:43:03 | Langkah 2/24: 1 [deploy]
+2026-11-10 13:43:04 | Langkah 3/24: 1 [deploy]
+2026-11-10 13:43:06 | Langkah 4/24: 1 [deploy]
+2026-11-10 13:43:08 | Langkah 5/24: 1 [deploy]
+2026-11-10 13:43:10 | Langkah 6/24: 2 [deploy]
+2026-11-10 13:43:12 | Langkah 7/24: 2 [deploy]
+2026-11-10 13:43:13 | Langkah 8/24: 2 [deploy]
+2026-11-10 13:43:15 | Langkah 9/24: 2 [deploy]
+2026-11-10 13:43:17 | Langkah 10/24: q [deploy]
+2026-11-10 13:43:17 | Langkah 11/24: w [deploy]
+2026-11-10 13:43:18 | Langkah 12/24: e [deploy]
+2026-11-10 13:43:19 | Langkah 13/24: r [deploy]
+2026-11-10 13:43:19 | Langkah 14/24: a [deploy]
+2026-11-10 13:43:20 | Langkah 15/24: a [deploy]
+2026-11-10 13:43:21 | Langkah 16/24: a [deploy]
+2026-11-10 13:43:21 | Langkah 17/24: a [deploy]
+2026-11-10 13:43:22 | Langkah 18/24: a [deploy]
+2026-11-10 13:43:23 | Langkah 19/24: a [deploy]
+2026-11-10 13:43:23 | Langkah 20/24: a [deploy]
+2026-11-10 13:43:24 | Langkah 21/24: a [deploy]
+2026-11-10 13:43:25 | Langkah 22/24: a [deploy]
+2026-11-10 13:43:25 | Langkah 23/24: a [deploy]
+2026-11-10 13:43:26 | Langkah 24/24: a [deploy]
+2026-11-10 13:43:26 | Menunggu hasil; tidak deploy lagi saat ACTIVE
+2026-11-10 13:43:37 | RESULT WAIT: green=0 timer=Babbléténd$ih.••
+2026-11-10 13:43:47 | RESULT WAIT: green=0 timer=
+2026-11-10 13:43:51 | Berhenti
+2026-11-10 13:46:30 | Berjalan
+2026-11-10 13:46:30 | STATE VILLAGE
+2026-11-10 13:46:30 | Desa -> Battle
+2026-11-10 13:46:32 | STATE MATCH
+2026-11-10 13:46:32 | MATCH CONFIRMED: visual=1
+2026-11-10 13:46:32 | Multiplayer -> Find a Match
+2026-11-10 13:46:33 | STATE ARMY
+2026-11-10 13:46:33 | My Army -> Attack
+2026-11-10 13:46:36 | STATE UNKNOWN
+2026-11-10 13:46:37 | STATE PREVIEW
+2026-11-10 13:46:37 | LOOT OCR gold raw=275 530 parsed=275530
+2026-11-10 13:46:37 | LOOT OCR gold raw=275 530 parsed=275530
+2026-11-10 13:46:37 | LOOT OCR elixir raw=2631295 parsed=2631295
+2026-11-10 13:46:37 | LOOT OCR elixir raw=263'295 parsed=263295
+2026-11-10 13:46:37 | LOOT UNSTABLE elixir first=2631295 second=263295
+2026-11-10 13:46:37 | LOOT DECISION INVALID/UNCERTAIN OR gold=275530 elixir=-1 dark=-1
+2026-11-10 13:46:37 | LOOT INVALID: baca ulang, tidak berhenti
+2026-11-10 13:46:38 | LOOT OCR gold raw=275 530 parsed=275530
+2026-11-10 13:46:38 | LOOT OCR gold raw=275 530 parsed=275530
+2026-11-10 13:46:38 | LOOT OCR elixir raw=263'295 parsed=263295
+2026-11-10 13:46:38 | LOOT OCR elixir raw=263'295 parsed=263295
+2026-11-10 13:46:38 | LOOT DECISION SKIP OR: tidak ada resource yang memenuhi batas
+2026-11-10 13:46:38 | Loot tidak sesuai -> Next
+2026-11-10 13:46:41 | STATE UNKNOWN
+2026-11-10 13:46:42 | STATE PREVIEW
+2026-11-10 13:46:42 | LOOT OCR gold raw=104 354 parsed=104354
+2026-11-10 13:46:42 | LOOT OCR gold raw=104 354 parsed=104354
+2026-11-10 13:46:42 | LOOT OCR elixir raw=38 701 parsed=38701
+2026-11-10 13:46:42 | LOOT OCR elixir raw=38 701 parsed=38701
+2026-11-10 13:46:42 | LOOT DECISION SKIP OR: tidak ada resource yang memenuhi batas
+2026-11-10 13:46:42 | Loot tidak sesuai -> Next
+2026-11-10 13:46:44 | STATE PREVIEW
+2026-11-10 13:46:44 | LOOT OCR gold raw=)'307 603 parsed=307603
+2026-11-10 13:46:45 | LOOT OCR gold raw=)'307 603 parsed=307603
+2026-11-10 13:46:45 | LOOT OCR elixir raw='590 855 parsed=590855
+2026-11-10 13:46:45 | LOOT OCR elixir raw='590 855 parsed=590855
+2026-11-10 13:46:45 | LOOT DECISION SKIP OR: tidak ada resource yang memenuhi batas
+2026-11-10 13:46:45 | Loot tidak sesuai -> Next
+2026-11-10 13:46:47 | STATE PREVIEW
+2026-11-10 13:46:47 | LOOT OCR gold raw=907 096 parsed=907096
+2026-11-10 13:46:47 | LOOT OCR gold raw=907 096 parsed=907096
+2026-11-10 13:46:47 | LOOT DECISION MATCH gold OR: 907096 >= 800000
+2026-11-10 13:46:47 | Loot sesuai -> jalankan profil
+2026-11-10 13:46:47 | Langkah 1/24: 1 [deploy]
+2026-11-10 13:46:49 | Langkah 2/24: 1 [deploy]
+2026-11-10 13:46:51 | Langkah 3/24: 1 [deploy]
+2026-11-10 13:46:53 | Langkah 4/24: 1 [deploy]
+2026-11-10 13:46:55 | Langkah 5/24: 1 [deploy]
+2026-11-10 13:46:57 | Langkah 6/24: 2 [deploy]
+2026-11-10 13:46:58 | Langkah 7/24: 2 [deploy]
+2026-11-10 13:47:00 | Langkah 8/24: 2 [deploy]
+2026-11-10 13:47:02 | Langkah 9/24: 2 [deploy]
+2026-11-10 13:47:04 | Langkah 10/24: q [deploy]
+2026-11-10 13:47:04 | Langkah 11/24: w [deploy]
+2026-11-10 13:47:05 | Langkah 12/24: e [deploy]
+2026-11-10 13:47:06 | Langkah 13/24: r [deploy]
+2026-11-10 13:47:06 | Langkah 14/24: a [deploy]
+2026-11-10 13:47:07 | Langkah 15/24: a [deploy]
+2026-11-10 13:47:07 | Langkah 16/24: a [deploy]
+2026-11-10 13:47:08 | Langkah 17/24: a [deploy]
+2026-11-10 13:47:09 | Langkah 18/24: a [deploy]
+2026-11-10 13:47:09 | Langkah 19/24: a [deploy]
+2026-11-10 13:47:10 | Langkah 20/24: a [deploy]
+2026-11-10 13:47:11 | Langkah 21/24: a [deploy]
+2026-11-10 13:47:11 | Langkah 22/24: a [deploy]
+2026-11-10 13:47:12 | Langkah 23/24: a [deploy]
+2026-11-10 13:47:13 | Langkah 24/24: a [deploy]
+2026-11-10 13:47:13 | Menunggu hasil; tidak deploy lagi saat ACTIVE
+2026-11-10 13:47:24 | RESULT WAIT: green=0 timer=
+2026-11-10 13:47:34 | RESULT WAIT: green=0 timer=iBåéble endSi6::•
+2026-11-10 13:47:44 | RESULT WAIT: green=0 timer=iBåbble endS*iR:.:• 2M 4S
+2026-11-10 13:47:54 | RESULT WAIT: green=0 timer=Båbble.ends 1M S4s
+2026-11-10 13:48:05 | RESULT DETECTED OCR / GREEN BUTTON
+2026-11-10 13:48:05 | Hasil terdeteksi: Return Home
+2026-11-10 13:48:08 | RESULT -> VILLAGE confirmed (2 checks)
+2026-11-10 13:48:08 | STATE VILLAGE
+2026-11-10 13:48:08 | Desa -> Battle
+2026-11-10 13:48:10 | STATE MATCH
+2026-11-10 13:48:10 | MATCH CONFIRMED: visual=1
+2026-11-10 13:48:10 | Multiplayer -> Find a Match
+2026-11-10 13:48:12 | STATE ARMY
+2026-11-10 13:48:12 | My Army -> Attack
+2026-11-10 13:48:14 | STATE UNKNOWN
+2026-11-10 13:48:16 | STATE PREVIEW
+2026-11-10 13:48:16 | LOOT OCR gold raw=729 834 parsed=729834
+2026-11-10 13:48:17 | LOOT OCR gold raw=729 834 parsed=729834
+2026-11-10 13:48:17 | LOOT OCR elixir raw=1 B4 254 parsed=14254
+2026-11-10 13:48:17 | LOOT OCR elixir raw=1 B4 254 parsed=14254
+2026-11-10 13:48:17 | LOOT DECISION SKIP OR: tidak ada resource yang memenuhi batas
+2026-11-10 13:48:17 | Loot tidak sesuai -> Next
+2026-11-10 13:48:19 | STATE UNKNOWN
+2026-11-10 13:48:20 | STATE PREVIEW
+2026-11-10 13:48:20 | LOOT OCR gold raw=1 172 019 parsed=1172019
+2026-11-10 13:48:20 | LOOT OCR gold raw=1 172 019 parsed=1172019
+2026-11-10 13:48:20 | LOOT DECISION MATCH gold OR: 1172019 >= 800000
+2026-11-10 13:48:20 | Loot sesuai -> jalankan profil
+2026-11-10 13:48:20 | Langkah 1/24: 1 [deploy]
+2026-11-10 13:48:22 | Langkah 2/24: 1 [deploy]
+2026-11-10 13:48:24 | Langkah 3/24: 1 [deploy]
+2026-11-10 13:48:26 | Langkah 4/24: 1 [deploy]
+2026-11-10 13:48:28 | Langkah 5/24: 1 [deploy]
+2026-11-10 13:48:30 | Langkah 6/24: 2 [deploy]
+2026-11-10 13:48:31 | Langkah 7/24: 2 [deploy]
+2026-11-10 13:48:33 | Langkah 8/24: 2 [deploy]
+2026-11-10 13:48:35 | Langkah 9/24: 2 [deploy]
+2026-11-10 13:48:37 | Langkah 10/24: q [deploy]
+2026-11-10 13:48:37 | Langkah 11/24: w [deploy]
+2026-11-10 13:48:38 | Langkah 12/24: e [deploy]
+2026-11-10 13:48:39 | Langkah 13/24: r [deploy]
+2026-11-10 13:48:39 | Langkah 14/24: a [deploy]
+2026-11-10 13:48:40 | Langkah 15/24: a [deploy]
+2026-11-10 13:48:40 | Langkah 16/24: a [deploy]
+2026-11-10 13:48:41 | Langkah 17/24: a [deploy]
+2026-11-10 13:48:42 | Langkah 18/24: a [deploy]
+2026-11-10 13:48:42 | Langkah 19/24: a [deploy]
+2026-11-10 13:48:43 | Langkah 20/24: a [deploy]
+2026-11-10 13:48:44 | Langkah 21/24: a [deploy]
+2026-11-10 13:48:44 | Langkah 22/24: a [deploy]
+2026-11-10 13:48:45 | Langkah 23/24: a [deploy]
+2026-11-10 13:48:46 | Langkah 24/24: a [deploy]
+2026-11-10 13:48:46 | Menunggu hasil; tidak deploy lagi saat ACTIVE
+2026-11-10 13:48:57 | RESULT WAIT: green=0 timer=Båbblé ends 2M 255
+2026-11-10 13:49:07 | RESULT WAIT: green=0 timer=.Båbblé:éhds •ih:+ 2M
+2026-11-10 13:49:15 | Berhenti
+2026-11-10 13:49:41 | Berjalan
+2026-11-10 13:49:41 | STATE VILLAGE
+2026-11-10 13:49:41 | Desa -> Battle
+2026-11-10 13:49:43 | STATE MATCH
+2026-11-10 13:49:43 | MATCH CONFIRMED: visual=1
+2026-11-10 13:49:43 | Multiplayer -> Find a Match
+2026-11-10 13:49:45 | STATE ARMY
+2026-11-10 13:49:45 | My Army -> Attack
+2026-11-10 13:49:47 | STATE UNKNOWN
+2026-11-10 13:49:48 | STATE PREVIEW
+2026-11-10 13:49:48 | LOOT OCR gold raw=2 134 483 parsed=2134483
+2026-11-10 13:49:48 | LOOT OCR gold raw=2 134 483 parsed=2134483
+2026-11-10 13:49:48 | LOOT DECISION MATCH gold OR: 2134483 >= 800000
+2026-11-10 13:49:48 | Loot sesuai -> jalankan profil
+2026-11-10 13:49:48 | Langkah 1/24: 1 [deploy]
+2026-11-10 13:49:50 | Langkah 2/24: 1 [deploy]
+2026-11-10 13:49:52 | Langkah 3/24: 1 [deploy]
+2026-11-10 13:49:54 | Langkah 4/24: 1 [deploy]
+2026-11-10 13:49:56 | Langkah 5/24: 1 [deploy]
+2026-11-10 13:49:58 | Langkah 6/24: 2 [deploy]
+2026-11-10 13:50:00 | Langkah 7/24: 2 [deploy]
+2026-11-10 13:50:01 | Langkah 8/24: 2 [deploy]
+2026-11-10 13:50:03 | Langkah 9/24: 2 [deploy]
+2026-11-10 13:50:05 | Langkah 10/24: q [deploy]
+2026-11-10 13:50:05 | Langkah 11/24: w [deploy]
+2026-11-10 13:50:06 | Langkah 12/24: e [deploy]
+2026-11-10 13:50:07 | Langkah 13/24: r [deploy]
+2026-11-10 13:50:07 | Langkah 14/24: a [deploy]
+2026-11-10 13:50:08 | Langkah 15/24: a [deploy]
+2026-11-10 13:50:09 | Langkah 16/24: a [deploy]
+2026-11-10 13:50:09 | Langkah 17/24: a [deploy]
+2026-11-10 13:50:10 | Langkah 18/24: a [deploy]
+2026-11-10 13:50:11 | Langkah 19/24: a [deploy]
+2026-11-10 13:50:11 | Langkah 20/24: a [deploy]
+2026-11-10 13:50:12 | Langkah 21/24: a [deploy]
+2026-11-10 13:50:12 | Langkah 22/24: a [deploy]
+2026-11-10 13:50:13 | Langkah 23/24: a [deploy]
+2026-11-10 13:50:14 | Langkah 24/24: a [deploy]
+2026-11-10 13:50:14 | Menunggu hasil; tidak deploy lagi saat ACTIVE
+2026-11-10 13:50:25 | RESULT WAIT: green=0 timer=P*'Babblé eöds in: 2M 255
+2026-11-10 13:50:35 | RESULT WAIT: green=0 timer=P*'Babblé ends in:
+2026-11-10 13:50:43 | RESULT DETECTED OCR / GREEN BUTTON
+2026-11-10 13:50:43 | Hasil terdeteksi: Return Home
+2026-11-10 13:50:47 | RESULT -> VILLAGE confirmed (2 checks)
+2026-11-10 13:50:48 | STATE VILLAGE
+2026-11-10 13:50:48 | Desa -> Battle
+2026-11-10 13:50:50 | STATE MATCH
+2026-11-10 13:50:50 | MATCH CONFIRMED: visual=1
+2026-11-10 13:50:50 | Multiplayer -> Find a Match
+2026-11-10 13:50:51 | STATE ARMY
+2026-11-10 13:50:51 | My Army -> Attack
+2026-11-10 13:50:54 | STATE UNKNOWN
+2026-11-10 13:50:55 | STATE PREVIEW
+2026-11-10 13:50:55 | LOOT OCR gold raw=180 349 parsed=180349
+2026-11-10 13:50:55 | LOOT OCR gold raw=180 349 parsed=180349
+2026-11-10 13:50:55 | LOOT OCR elixir raw=424 oos parsed=42400
+2026-11-10 13:50:56 | LOOT OCR elixir raw=424 oos parsed=42400
+2026-11-10 13:50:56 | LOOT DECISION SKIP OR: tidak ada resource yang memenuhi batas
+2026-11-10 13:50:56 | Loot tidak sesuai -> Next
+2026-11-10 13:50:58 | STATE UNKNOWN
+2026-11-10 13:50:59 | STATE PREVIEW
+2026-11-10 13:50:59 | LOOT OCR gold raw=209 233), parsed=209233
+2026-11-10 13:50:59 | LOOT OCR gold raw=209 233), parsed=209233
+2026-11-10 13:50:59 | LOOT OCR elixir raw=233 391 parsed=233391
+2026-11-10 13:51:00 | LOOT OCR elixir raw=233 391 parsed=233391
+2026-11-10 13:51:00 | LOOT DECISION SKIP OR: tidak ada resource yang memenuhi batas
+2026-11-10 13:51:00 | Loot tidak sesuai -> Next
+2026-11-10 13:51:02 | STATE UNKNOWN
+2026-11-10 13:51:03 | STATE PREVIEW
+2026-11-10 13:51:03 | LOOT OCR gold raw=417 423 parsed=417423
+2026-11-10 13:51:03 | LOOT OCR gold raw=417 423 parsed=417423
+2026-11-10 13:51:03 | LOOT OCR elixir raw= fallback= parsed=-1
+2026-11-10 13:51:04 | LOOT OCR elixir raw= fallback= parsed=-1
+2026-11-10 13:51:04 | LOOT UNSTABLE elixir first=-1 second=-1
+2026-11-10 13:51:04 | LOOT DECISION INVALID/UNCERTAIN OR gold=417423 elixir=-1 dark=-1
+2026-11-10 13:51:04 | LOOT INVALID: baca ulang, tidak berhenti
+2026-11-10 13:51:04 | LOOT OCR gold raw=417 423 parsed=417423
+2026-11-10 13:51:04 | LOOT OCR gold raw=417 423 parsed=417423
+2026-11-10 13:51:04 | LOOT OCR elixir raw= fallback= parsed=-1
+2026-11-10 13:51:05 | LOOT OCR elixir raw= fallback= parsed=-1
+2026-11-10 13:51:05 | LOOT UNSTABLE elixir first=-1 second=-1
+2026-11-10 13:51:05 | LOOT DECISION INVALID/UNCERTAIN OR gold=417423 elixir=-1 dark=-1
+2026-11-10 13:51:05 | LOOT INVALID 2x: PREVIEW terverifikasi, Next
+2026-11-10 13:51:05 | Loot tidak terbaca 2x; melewati lawan
+2026-11-10 13:51:07 | STATE UNKNOWN
+2026-11-10 13:51:09 | STATE PREVIEW
+2026-11-10 13:51:09 | LOOT OCR gold raw=) 174320 parsed=174320
+2026-11-10 13:51:09 | LOOT OCR gold raw=) 174320 parsed=174320
+2026-11-10 13:51:09 | LOOT OCR elixir raw=.14'&547 parsed=14547
+2026-11-10 13:51:10 | LOOT OCR elixir raw=.14'&547 parsed=14547
+2026-11-10 13:51:10 | LOOT DECISION SKIP OR: tidak ada resource yang memenuhi batas
+2026-11-10 13:51:10 | Loot tidak sesuai -> Next
+2026-11-10 13:51:12 | STATE UNKNOWN
+2026-11-10 13:51:13 | STATE PREVIEW
+2026-11-10 13:51:13 | LOOT OCR gold raw=1 376 885 parsed=1376885
+2026-11-10 13:51:13 | LOOT OCR gold raw=1 376 885 parsed=1376885
+2026-11-10 13:51:13 | LOOT DECISION MATCH gold OR: 1376885 >= 800000
+2026-11-10 13:51:13 | Loot sesuai -> jalankan profil
+2026-11-10 13:51:13 | Langkah 1/24: 1 [deploy]
+2026-11-10 13:51:15 | Langkah 2/24: 1 [deploy]
+2026-11-10 13:51:17 | Langkah 3/24: 1 [deploy]
+2026-11-10 13:51:19 | Langkah 4/24: 1 [deploy]
+2026-11-10 13:51:21 | Langkah 5/24: 1 [deploy]
+2026-11-10 13:51:22 | Langkah 6/24: 2 [deploy]
+2026-11-10 13:51:24 | Langkah 7/24: 2 [deploy]
+2026-11-10 13:51:26 | Langkah 8/24: 2 [deploy]
+2026-11-10 13:51:28 | Langkah 9/24: 2 [deploy]
+2026-11-10 13:51:29 | Langkah 10/24: q [deploy]
+2026-11-10 13:51:30 | Langkah 11/24: w [deploy]
+2026-11-10 13:51:31 | Langkah 12/24: e [deploy]
+2026-11-10 13:51:31 | Langkah 13/24: r [deploy]
+2026-11-10 13:51:32 | Langkah 14/24: a [deploy]
+2026-11-10 13:51:33 | Langkah 15/24: a [deploy]
+2026-11-10 13:51:33 | Langkah 16/24: a [deploy]
+2026-11-10 13:51:34 | Langkah 17/24: a [deploy]
+2026-11-10 13:51:35 | Langkah 18/24: a [deploy]
+2026-11-10 13:51:35 | Langkah 19/24: a [deploy]
+2026-11-10 13:51:36 | Langkah 20/24: a [deploy]
+2026-11-10 13:51:37 | Langkah 21/24: a [deploy]
+2026-11-10 13:51:37 | Langkah 22/24: a [deploy]
+2026-11-10 13:51:38 | Langkah 23/24: a [deploy]
+2026-11-10 13:51:39 | Langkah 24/24: a [deploy]
+2026-11-10 13:51:39 | Menunggu hasil; tidak deploy lagi saat ACTIVE
+2026-11-10 13:51:50 | RESULT WAIT: green=0 timer=- 'PABatblé ehds'ih:• 2M 24S
+2026-11-10 13:52:01 | RESULT WAIT: green=0 timer=- 'r BiBatblé ehds'ih:•
+2026-11-10 13:52:06 | RESULT DETECTED OCR / GREEN BUTTON
+2026-11-10 13:52:06 | Hasil terdeteksi: Return Home
+2026-11-10 13:52:09 | RESULT -> VILLAGE confirmed (2 checks)
+2026-11-10 13:52:10 | STATE VILLAGE
+2026-11-10 13:52:10 | Desa -> Battle
+2026-11-10 13:52:12 | STATE MATCH
+2026-11-10 13:52:12 | MATCH CONFIRMED: visual=1
+2026-11-10 13:52:12 | Multiplayer -> Find a Match
+2026-11-10 13:52:13 | STATE ARMY
+2026-11-10 13:52:13 | My Army -> Attack
+2026-11-10 13:52:16 | STATE PREVIEW
+2026-11-10 13:52:16 | LOOT OCR gold raw=2 097 477 parsed=2097477
+2026-11-10 13:52:16 | LOOT OCR gold raw=2 097 477 parsed=2097477
+2026-11-10 13:52:16 | LOOT DECISION MATCH gold OR: 2097477 >= 800000
+2026-11-10 13:52:16 | Loot sesuai -> jalankan profil
+2026-11-10 13:52:16 | Langkah 1/24: 1 [deploy]
+2026-11-10 13:52:18 | Langkah 2/24: 1 [deploy]
+2026-11-10 13:52:20 | Langkah 3/24: 1 [deploy]
+2026-11-10 13:52:22 | Langkah 4/24: 1 [deploy]
+2026-11-10 13:52:24 | Langkah 5/24: 1 [deploy]
+2026-11-10 13:52:25 | Langkah 6/24: 2 [deploy]
+2026-11-10 13:52:27 | Langkah 7/24: 2 [deploy]
+2026-11-10 13:52:29 | Langkah 8/24: 2 [deploy]
+2026-11-10 13:52:31 | Langkah 9/24: 2 [deploy]
+2026-11-10 13:52:33 | Langkah 10/24: q [deploy]
+2026-11-10 13:52:33 | Langkah 11/24: w [deploy]
+2026-11-10 13:52:34 | Langkah 12/24: e [deploy]
+2026-11-10 13:52:34 | Langkah 13/24: r [deploy]
+2026-11-10 13:52:35 | Langkah 14/24: a [deploy]
+2026-11-10 13:52:36 | Langkah 15/24: a [deploy]
+2026-11-10 13:52:36 | Langkah 16/24: a [deploy]
+2026-11-10 13:52:37 | Langkah 17/24: a [deploy]
+2026-11-10 13:52:38 | Langkah 18/24: a [deploy]
+2026-11-10 13:52:38 | Langkah 19/24: a [deploy]
+2026-11-10 13:52:39 | Langkah 20/24: a [deploy]
+2026-11-10 13:52:40 | Langkah 21/24: a [deploy]
+2026-11-10 13:52:40 | Langkah 22/24: a [deploy]
+2026-11-10 13:52:41 | Langkah 23/24: a [deploy]
+2026-11-10 13:52:42 | Langkah 24/24: a [deploy]
+2026-11-10 13:52:42 | Menunggu hasil; tidak deploy lagi saat ACTIVE
+2026-11-10 13:52:53 | RESULT WAIT: green=0 timer=Babble ends in: 2M 255
+2026-11-10 13:53:03 | RESULT WAIT: green=0 timer=Babble ends in:
+2026-11-10 13:53:06 | RESULT DETECTED OCR / GREEN BUTTON
+2026-11-10 13:53:06 | Hasil terdeteksi: Return Home
+2026-11-10 13:53:10 | RESULT -> VILLAGE confirmed (2 checks)
+2026-11-10 13:53:11 | STATE VILLAGE
+2026-11-10 13:53:11 | Desa -> Battle
+2026-11-10 13:53:12 | STATE MATCH
+2026-11-10 13:53:12 | MATCH CONFIRMED: visual=1
+2026-11-10 13:53:12 | Multiplayer -> Find a Match
+2026-11-10 13:53:14 | STATE ARMY
+2026-11-10 13:53:14 | My Army -> Attack
+2026-11-10 13:53:17 | STATE UNKNOWN
+2026-11-10 13:53:19 | STATE PREVIEW
+2026-11-10 13:53:19 | LOOT OCR gold raw=940 660 parsed=940660
+2026-11-10 13:53:19 | LOOT OCR gold raw=940 660 parsed=940660
+2026-11-10 13:53:19 | LOOT DECISION MATCH gold OR: 940660 >= 800000
+2026-11-10 13:53:19 | Loot sesuai -> jalankan profil
+2026-11-10 13:53:19 | Langkah 1/24: 1 [deploy]
+2026-11-10 13:53:21 | Langkah 2/24: 1 [deploy]
+2026-11-10 13:53:23 | Langkah 3/24: 1 [deploy]
+2026-11-10 13:53:25 | Langkah 4/24: 1 [deploy]
+2026-11-10 13:53:26 | Langkah 5/24: 1 [deploy]
+2026-11-10 13:53:28 | Langkah 6/24: 2 [deploy]
+2026-11-10 13:53:30 | Langkah 7/24: 2 [deploy]
+2026-11-10 13:53:32 | Langkah 8/24: 2 [deploy]
+2026-11-10 13:53:34 | Langkah 9/24: 2 [deploy]
+2026-11-10 13:53:35 | Langkah 10/24: q [deploy]
+2026-11-10 13:53:36 | Langkah 11/24: w [deploy]
+2026-11-10 13:53:37 | Langkah 12/24: e [deploy]
+2026-11-10 13:53:37 | Langkah 13/24: r [deploy]
+2026-11-10 13:53:38 | Langkah 14/24: a [deploy]
+2026-11-10 13:53:39 | Langkah 15/24: a [deploy]
+2026-11-10 13:53:39 | Langkah 16/24: a [deploy]
+2026-11-10 13:53:40 | Langkah 17/24: a [deploy]
+2026-11-10 13:53:40 | Langkah 18/24: a [deploy]
+2026-11-10 13:53:41 | Langkah 19/24: a [deploy]
+2026-11-10 13:53:42 | Langkah 20/24: a [deploy]
+2026-11-10 13:53:42 | Langkah 21/24: a [deploy]
+2026-11-10 13:53:43 | Langkah 22/24: a [deploy]
+2026-11-10 13:53:44 | Langkah 23/24: a [deploy]
+2026-11-10 13:53:44 | Langkah 24/24: a [deploy]
+2026-11-10 13:53:45 | Menunggu hasil; tidak deploy lagi saat ACTIVE
+2026-11-10 13:53:56 | RESULT WAIT: green=0 timer=Babble,ends in: 2M 2Ss
+2026-11-10 13:54:02 | RESULT DETECTED OCR / GREEN BUTTON
+2026-11-10 13:54:02 | Hasil terdeteksi: Return Home
+2026-11-10 13:54:07 | RESULT -> VILLAGE confirmed (2 checks)
+2026-11-10 13:54:07 | STATE VILLAGE
+2026-11-10 13:54:07 | Desa -> Battle
+2026-11-10 13:54:09 | STATE MATCH
+2026-11-10 13:54:09 | MATCH CONFIRMED: visual=1
+2026-11-10 13:54:09 | Multiplayer -> Find a Match
+2026-11-10 13:54:11 | STATE ARMY
+2026-11-10 13:54:11 | My Army -> Attack
+2026-11-10 13:54:13 | STATE UNKNOWN
+2026-11-10 13:54:14 | STATE PREVIEW
+2026-11-10 13:54:14 | LOOT OCR gold raw=536 541 parsed=536541
+2026-11-10 13:54:15 | LOOT OCR gold raw=536 541 parsed=536541
+2026-11-10 13:54:15 | LOOT OCR elixir raw=373 681 parsed=373681
+2026-11-10 13:54:15 | LOOT OCR elixir raw=373 681 parsed=373681
+2026-11-10 13:54:15 | LOOT DECISION SKIP OR: tidak ada resource yang memenuhi batas
+2026-11-10 13:54:15 | Loot tidak sesuai -> Next
+2026-11-10 13:54:17 | STATE UNKNOWN
+2026-11-10 13:54:18 | STATE PREVIEW
+2026-11-10 13:54:18 | LOOT OCR gold raw=352 099 parsed=352099
+2026-11-10 13:54:18 | LOOT OCR gold raw=352 099 parsed=352099
+2026-11-10 13:54:18 | LOOT OCR elixir raw=427 599 parsed=427599
+2026-11-10 13:54:19 | LOOT OCR elixir raw=427 599 parsed=427599
+2026-11-10 13:54:19 | LOOT DECISION SKIP OR: tidak ada resource yang memenuhi batas
+2026-11-10 13:54:19 | Loot tidak sesuai -> Next
+2026-11-10 13:54:21 | STATE UNKNOWN
+2026-11-10 13:54:22 | STATE PREVIEW
+2026-11-10 13:54:22 | LOOT OCR gold raw=1 208 142 parsed=1208142
+2026-11-10 13:54:22 | LOOT OCR gold raw=1 208 142 parsed=1208142
+2026-11-10 13:54:22 | LOOT DECISION MATCH gold OR: 1208142 >= 800000
+2026-11-10 13:54:22 | Loot sesuai -> jalankan profil
+2026-11-10 13:54:22 | Langkah 1/24: 1 [deploy]
+2026-11-10 13:54:24 | Langkah 2/24: 1 [deploy]
+2026-11-10 13:54:26 | Langkah 3/24: 1 [deploy]
+2026-11-10 13:54:28 | Langkah 4/24: 1 [deploy]
+2026-11-10 13:54:30 | Langkah 5/24: 1 [deploy]
+2026-11-10 13:54:32 | Langkah 6/24: 2 [deploy]
+2026-11-10 13:54:33 | Langkah 7/24: 2 [deploy]
+2026-11-10 13:54:35 | Langkah 8/24: 2 [deploy]
+2026-11-10 13:54:37 | Langkah 9/24: 2 [deploy]
+2026-11-10 13:54:39 | Langkah 10/24: q [deploy]
+2026-11-10 13:54:39 | Langkah 11/24: w [deploy]
+2026-11-10 13:54:40 | Langkah 12/24: e [deploy]
+2026-11-10 13:54:41 | Langkah 13/24: r [deploy]
+2026-11-10 13:54:41 | Langkah 14/24: a [deploy]
+2026-11-10 13:54:42 | Langkah 15/24: a [deploy]
+2026-11-10 13:54:43 | Langkah 16/24: a [deploy]
+2026-11-10 13:54:43 | Langkah 17/24: a [deploy]
+2026-11-10 13:54:44 | Langkah 18/24: a [deploy]
+2026-11-10 13:54:45 | Langkah 19/24: a [deploy]
+2026-11-10 13:54:45 | Langkah 20/24: a [deploy]
+2026-11-10 13:54:46 | Langkah 21/24: a [deploy]
+2026-11-10 13:54:46 | Langkah 22/24: a [deploy]
+2026-11-10 13:54:47 | Langkah 23/24: a [deploy]
+2026-11-10 13:54:48 | Langkah 24/24: a [deploy]
+2026-11-10 13:54:48 | Menunggu hasil; tidak deploy lagi saat ACTIVE
+2026-11-10 13:54:59 | RESULT WAIT: green=0 timer=Babble •éndSin: 2M<2SS
+2026-11-10 13:55:09 | RESULT WAIT: green=0 timer=Battle ends',in: 2M 14S
+2026-11-10 13:55:18 | RESULT DETECTED OCR / GREEN BUTTON
+2026-11-10 13:55:18 | Hasil terdeteksi: Return Home
+2026-11-10 13:55:22 | RESULT -> VILLAGE confirmed (2 checks)
+2026-11-10 13:55:23 | STATE VILLAGE
+2026-11-10 13:55:23 | Desa -> Battle
+2026-11-10 13:55:25 | STATE MATCH
+2026-11-10 13:55:25 | MATCH CONFIRMED: visual=1
+2026-11-10 13:55:25 | Multiplayer -> Find a Match
+2026-11-10 13:55:26 | STATE ARMY
+2026-11-10 13:55:26 | My Army -> Attack
+2026-11-10 13:55:29 | STATE UNKNOWN
+2026-11-10 13:55:31 | STATE PREVIEW
+2026-11-10 13:55:31 | LOOT OCR gold raw=1 817 444 parsed=1817444
+2026-11-10 13:55:31 | LOOT OCR gold raw=1 817 444 parsed=1817444
+2026-11-10 13:55:31 | LOOT DECISION MATCH gold OR: 1817444 >= 800000
+2026-11-10 13:55:31 | Loot sesuai -> jalankan profil
+2026-11-10 13:55:31 | Langkah 1/24: 1 [deploy]
+2026-11-10 13:55:33 | Langkah 2/24: 1 [deploy]
+2026-11-10 13:55:35 | Langkah 3/24: 1 [deploy]
+2026-11-10 13:55:37 | Langkah 4/24: 1 [deploy]
+2026-11-10 13:55:39 | Langkah 5/24: 1 [deploy]
+2026-11-10 13:55:40 | Langkah 6/24: 2 [deploy]
+2026-11-10 13:55:42 | Langkah 7/24: 2 [deploy]
+2026-11-10 13:55:44 | Langkah 8/24: 2 [deploy]
+2026-11-10 13:55:46 | Langkah 9/24: 2 [deploy]
+2026-11-10 13:55:48 | Langkah 10/24: q [deploy]
+2026-11-10 13:55:48 | Langkah 11/24: w [deploy]
+2026-11-10 13:55:49 | Langkah 12/24: e [deploy]
+2026-11-10 13:55:49 | Langkah 13/24: r [deploy]
+2026-11-10 13:55:50 | Langkah 14/24: a [deploy]
+2026-11-10 13:55:51 | Langkah 15/24: a [deploy]
+2026-11-10 13:55:51 | Langkah 16/24: a [deploy]
+2026-11-10 13:55:52 | Langkah 17/24: a [deploy]
+2026-11-10 13:55:53 | Langkah 18/24: a [deploy]
+2026-11-10 13:55:53 | Langkah 19/24: a [deploy]
+2026-11-10 13:55:54 | Langkah 20/24: a [deploy]
+2026-11-10 13:55:55 | Langkah 21/24: a [deploy]
+2026-11-10 13:55:55 | Langkah 22/24: a [deploy]
+2026-11-10 13:55:56 | Langkah 23/24: a [deploy]
+2026-11-10 13:55:57 | Langkah 24/24: a [deploy]
+2026-11-10 13:55:57 | Menunggu hasil; tidak deploy lagi saat ACTIVE
+2026-11-10 13:56:08 | RESULT WAIT: green=0 timer=Babble endsih: 2M 255
+2026-11-10 13:56:13 | RESULT DETECTED OCR / GREEN BUTTON
+2026-11-10 13:56:13 | Hasil terdeteksi: Return Home
+2026-11-10 13:56:17 | RESULT -> VILLAGE confirmed (2 checks)
+2026-11-10 13:56:18 | STATE VILLAGE
+2026-11-10 13:56:18 | Desa -> Battle
+2026-11-10 13:56:20 | STATE MATCH
+2026-11-10 13:56:20 | MATCH CONFIRMED: visual=1
+2026-11-10 13:56:20 | Multiplayer -> Find a Match
+2026-11-10 13:56:21 | STATE ARMY
+2026-11-10 13:56:21 | My Army -> Attack
+2026-11-10 13:56:24 | STATE UNKNOWN
+2026-11-10 13:56:25 | STATE PREVIEW
+2026-11-10 13:56:25 | LOOT OCR gold raw=589 785 parsed=589785
+2026-11-10 13:56:25 | LOOT OCR gold raw=589 785 parsed=589785
+2026-11-10 13:56:25 | LOOT OCR elixir raw=557 259 parsed=557259
+2026-11-10 13:56:25 | LOOT OCR elixir raw=557 259 parsed=557259
+2026-11-10 13:56:25 | LOOT DECISION SKIP OR: tidak ada resource yang memenuhi batas
+2026-11-10 13:56:25 | Loot tidak sesuai -> Next
+2026-11-10 13:56:28 | STATE UNKNOWN
+2026-11-10 13:56:29 | STATE PREVIEW
+2026-11-10 13:56:29 | LOOT OCR gold raw=132 736 parsed=132736
+2026-11-10 13:56:29 | LOOT OCR gold raw=132 736 parsed=132736
+2026-11-10 13:56:29 | LOOT OCR elixir raw=18B 846 parsed=18846
+2026-11-10 13:56:29 | LOOT OCR elixir raw=18B 846 parsed=18846
+2026-11-10 13:56:29 | LOOT DECISION SKIP OR: tidak ada resource yang memenuhi batas
+2026-11-10 13:56:29 | Loot tidak sesuai -> Next
+2026-11-10 13:56:31 | STATE UNKNOWN
+2026-11-10 13:56:32 | STATE PREVIEW
+2026-11-10 13:56:32 | LOOT OCR gold raw=335 239 parsed=335239
+2026-11-10 13:56:33 | LOOT OCR gold raw=335 239 parsed=335239
+2026-11-10 13:56:33 | LOOT OCR elixir raw=9B 199 parsed=9199
+2026-11-10 13:56:33 | LOOT OCR elixir raw=9B 199 parsed=9199
+2026-11-10 13:56:33 | LOOT DECISION SKIP OR: tidak ada resource yang memenuhi batas
+2026-11-10 13:56:33 | Loot tidak sesuai -> Next
+2026-11-10 13:56:35 | STATE PREVIEW
+2026-11-10 13:56:35 | LOOT OCR gold raw=413 692 parsed=413692
+2026-11-10 13:56:36 | LOOT OCR gold raw=413 692 parsed=413692
+2026-11-10 13:56:36 | LOOT OCR elixir raw=373 297 parsed=373297
+2026-11-10 13:56:36 | LOOT OCR elixir raw=373 297 parsed=373297
+2026-11-10 13:56:36 | LOOT DECISION SKIP OR: tidak ada resource yang memenuhi batas
+2026-11-10 13:56:36 | Loot tidak sesuai -> Next
+2026-11-10 13:56:38 | STATE PREVIEW
+2026-11-10 13:56:38 | LOOT OCR gold raw=-1069 371 parsed=1069371
+2026-11-10 13:56:38 | LOOT OCR gold raw=-i069 371 parsed=69371
+2026-11-10 13:56:38 | LOOT UNSTABLE gold first=1069371 second=69371
+2026-11-10 13:56:38 | LOOT OCR elixir raw=sss fallback= parsed=-1
+2026-11-10 13:56:39 | LOOT OCR elixir raw=sss fallback= parsed=-1
+2026-11-10 13:56:39 | LOOT UNSTABLE elixir first=-1 second=-1
+2026-11-10 13:56:39 | LOOT DECISION INVALID/UNCERTAIN OR gold=-1 elixir=-1 dark=-1
+2026-11-10 13:56:39 | LOOT INVALID: baca ulang, tidak berhenti
+2026-11-10 13:56:39 | LOOT OCR gold raw=-i069 371 parsed=69371
+2026-11-10 13:56:39 | LOOT OCR gold raw=-i069 371 parsed=69371
+2026-11-10 13:56:40 | LOOT OCR elixir raw=sss fallback= parsed=-1
+2026-11-10 13:56:40 | LOOT OCR elixir raw=sss fallback= parsed=-1
+2026-11-10 13:56:40 | LOOT UNSTABLE elixir first=-1 second=-1
+2026-11-10 13:56:40 | LOOT DECISION INVALID/UNCERTAIN OR gold=69371 elixir=-1 dark=-1
+2026-11-10 13:56:40 | LOOT INVALID 2x: PREVIEW terverifikasi, Next
+2026-11-10 13:56:40 | Loot tidak terbaca 2x; melewati lawan
+2026-11-10 13:56:42 | STATE PREVIEW
+2026-11-10 13:56:42 | LOOT OCR gold raw=1 721 625 parsed=1721625
+2026-11-10 13:56:42 | LOOT OCR gold raw=1 721 625 parsed=1721625
+2026-11-10 13:56:42 | LOOT DECISION MATCH gold OR: 1721625 >= 800000
+2026-11-10 13:56:42 | Loot sesuai -> jalankan profil
+2026-11-10 13:56:42 | Langkah 1/24: 1 [deploy]
+2026-11-10 13:56:44 | Langkah 2/24: 1 [deploy]
+2026-11-10 13:56:46 | Langkah 3/24: 1 [deploy]
+2026-11-10 13:56:48 | Langkah 4/24: 1 [deploy]
+2026-11-10 13:56:50 | Langkah 5/24: 1 [deploy]
+2026-11-10 13:56:51 | Langkah 6/24: 2 [deploy]
+2026-11-10 13:56:53 | Langkah 7/24: 2 [deploy]
+2026-11-10 13:56:55 | Langkah 8/24: 2 [deploy]
+2026-11-10 13:56:57 | Langkah 9/24: 2 [deploy]
+2026-11-10 13:56:59 | Langkah 10/24: q [deploy]
+2026-11-10 13:56:59 | Langkah 11/24: w [deploy]
+2026-11-10 13:57:00 | Langkah 12/24: e [deploy]
+2026-11-10 13:57:00 | Langkah 13/24: r [deploy]
+2026-11-10 13:57:01 | Langkah 14/24: a [deploy]
+2026-11-10 13:57:02 | Langkah 15/24: a [deploy]
+2026-11-10 13:57:02 | Langkah 16/24: a [deploy]
+2026-11-10 13:57:03 | Langkah 17/24: a [deploy]
+2026-11-10 13:57:04 | Langkah 18/24: a [deploy]
+2026-11-10 13:57:04 | Langkah 19/24: a [deploy]
+2026-11-10 13:57:05 | Langkah 20/24: a [deploy]
+2026-11-10 13:57:06 | Langkah 21/24: a [deploy]
+2026-11-10 13:57:06 | Langkah 22/24: a [deploy]
+2026-11-10 13:57:07 | Langkah 23/24: a [deploy]
+2026-11-10 13:57:08 | Langkah 24/24: a [deploy]
+2026-11-10 13:57:08 | Menunggu hasil; tidak deploy lagi saat ACTIVE
+2026-11-10 13:57:19 | RESULT WAIT: green=0 timer=Båtble ends in:' •
+2026-11-10 13:57:29 | RESULT WAIT: green=0 timer=Battle ends in: • 2M
+2026-11-10 13:57:40 | RESULT WAIT: green=0 timer=Battle ends in: • 2M 4S'
+2026-11-10 13:57:50 | RESULT WAIT: green=0 timer=Battle ends in: • 'M 535
+2026-11-10 13:58:01 | RESULT WAIT: green=0 timer=Babble ends .ih•.• 1M 435'
+2026-11-10 13:58:10 | RESULT DETECTED OCR / GREEN BUTTON
+2026-11-10 13:58:10 | Hasil terdeteksi: Return Home
+2026-11-10 13:58:14 | RESULT -> VILLAGE confirmed (2 checks)
+2026-11-10 13:58:14 | STATE VILLAGE
+2026-11-10 13:58:14 | Desa -> Battle
+2026-11-10 13:58:16 | STATE MATCH
+2026-11-10 13:58:16 | MATCH CONFIRMED: visual=1
+2026-11-10 13:58:16 | Multiplayer -> Find a Match
+2026-11-10 13:58:18 | STATE ARMY
+2026-11-10 13:58:18 | My Army -> Attack
+2026-11-10 13:58:20 | STATE UNKNOWN
+2026-11-10 13:58:21 | STATE PREVIEW
+2026-11-10 13:58:21 | LOOT OCR gold raw=394 448 parsed=394448
+2026-11-10 13:58:22 | LOOT OCR gold raw=394 448 parsed=394448
+2026-11-10 13:58:22 | LOOT OCR elixir raw=984 388 parsed=984388
+2026-11-10 13:58:22 | LOOT OCR elixir raw=984 388 parsed=984388
+2026-11-10 13:58:22 | LOOT DECISION MATCH elixir OR: 984388 >= 800000
+2026-11-10 13:58:22 | Loot sesuai -> jalankan profil
+2026-11-10 13:58:22 | Langkah 1/24: 1 [deploy]
+2026-11-10 13:58:24 | Langkah 2/24: 1 [deploy]
+2026-11-10 13:58:26 | Langkah 3/24: 1 [deploy]
+2026-11-10 13:58:28 | Langkah 4/24: 1 [deploy]
+2026-11-10 13:58:29 | Langkah 5/24: 1 [deploy]
+2026-11-10 13:58:31 | Langkah 6/24: 2 [deploy]
+2026-11-10 13:58:33 | Langkah 7/24: 2 [deploy]
+2026-11-10 13:58:35 | Langkah 8/24: 2 [deploy]
+2026-11-10 13:58:37 | Langkah 9/24: 2 [deploy]
+2026-11-10 13:58:38 | Langkah 10/24: q [deploy]
+2026-11-10 13:58:39 | Langkah 11/24: w [deploy]
+2026-11-10 13:58:40 | Langkah 12/24: e [deploy]
+2026-11-10 13:58:40 | Langkah 13/24: r [deploy]
+2026-11-10 13:58:41 | Langkah 14/24: a [deploy]
+2026-11-10 13:58:42 | Langkah 15/24: a [deploy]
+2026-11-10 13:58:42 | Langkah 16/24: a [deploy]
+2026-11-10 13:58:43 | Langkah 17/24: a [deploy]
+2026-11-10 13:58:44 | Langkah 18/24: a [deploy]
+2026-11-10 13:58:44 | Langkah 19/24: a [deploy]
+2026-11-10 13:58:45 | Langkah 20/24: a [deploy]
+2026-11-10 13:58:45 | Langkah 21/24: a [deploy]
+2026-11-10 13:58:46 | Langkah 22/24: a [deploy]
+2026-11-10 13:58:47 | Langkah 23/24: a [deploy]
+2026-11-10 13:58:47 | Langkah 24/24: a [deploy]
+2026-11-10 13:58:48 | Menunggu hasil; tidak deploy lagi saat ACTIVE
+2026-11-10 13:58:59 | RESULT WAIT: green=0 timer=Batele ends in: 2M
+2026-11-10 13:59:09 | RESULT WAIT: green=0 timer=Babble ends in: 2M 14S
+2026-11-10 13:59:18 | RESULT DETECTED OCR / GREEN BUTTON
+2026-11-10 13:59:18 | Hasil terdeteksi: Return Home
+2026-11-10 13:59:22 | RESULT -> VILLAGE confirmed (2 checks)
+2026-11-10 13:59:22 | STATE VILLAGE
+2026-11-10 13:59:22 | Desa -> Battle
+2026-11-10 13:59:24 | STATE MATCH
+2026-11-10 13:59:24 | MATCH CONFIRMED: visual=1
+2026-11-10 13:59:24 | Multiplayer -> Find a Match
+2026-11-10 13:59:26 | STATE ARMY
+2026-11-10 13:59:26 | My Army -> Attack
+2026-11-10 13:59:28 | STATE PREVIEW
+2026-11-10 13:59:28 | LOOT OCR gold raw=2 022 160 parsed=2022160
+2026-11-10 13:59:29 | LOOT OCR gold raw=2 022 160 parsed=2022160
+2026-11-10 13:59:29 | LOOT DECISION MATCH gold OR: 2022160 >= 800000
+2026-11-10 13:59:29 | Loot sesuai -> jalankan profil
+2026-11-10 13:59:29 | Langkah 1/24: 1 [deploy]
+2026-11-10 13:59:31 | Langkah 2/24: 1 [deploy]
+2026-11-10 13:59:33 | Langkah 3/24: 1 [deploy]
+2026-11-10 13:59:34 | Langkah 4/24: 1 [deploy]
+2026-11-10 13:59:36 | Langkah 5/24: 1 [deploy]
+2026-11-10 13:59:38 | Langkah 6/24: 2 [deploy]
+2026-11-10 13:59:40 | Langkah 7/24: 2 [deploy]
+2026-11-10 13:59:42 | Langkah 8/24: 2 [deploy]
+2026-11-10 13:59:44 | Langkah 9/24: 2 [deploy]
+2026-11-10 13:59:45 | Langkah 10/24: q [deploy]
+2026-11-10 13:59:46 | Langkah 11/24: w [deploy]
+2026-11-10 13:59:46 | Langkah 12/24: e [deploy]
+2026-11-10 13:59:47 | Langkah 13/24: r [deploy]
+2026-11-10 13:59:48 | Langkah 14/24: a [deploy]
+2026-11-10 13:59:48 | Langkah 15/24: a [deploy]
+2026-11-10 13:59:49 | Langkah 16/24: a [deploy]
+2026-11-10 13:59:50 | Langkah 17/24: a [deploy]
+2026-11-10 13:59:50 | Langkah 18/24: a [deploy]
+2026-11-10 13:59:51 | Langkah 19/24: a [deploy]
+2026-11-10 13:59:52 | Langkah 20/24: a [deploy]
+2026-11-10 13:59:52 | Langkah 21/24: a [deploy]
+2026-11-10 13:59:53 | Langkah 22/24: a [deploy]
+2026-11-10 13:59:54 | Langkah 23/24: a [deploy]
+2026-11-10 13:59:54 | Langkah 24/24: a [deploy]
+2026-11-10 13:59:55 | Menunggu hasil; tidak deploy lagi saat ACTIVE
+2026-11-10 14:00:05 | RESULT WAIT: green=0 timer=Bäbblé 2M 25S
+2026-11-10 14:00:16 | RESULT WAIT: green=0 timer=• Battle endSin: 2n 14s
+2026-11-10 14:00:26 | RESULT WAIT: green=0 timer=-2M 4S
+2026-11-10 14:00:30 | RESULT DETECTED OCR / GREEN BUTTON
+2026-11-10 14:00:30 | Hasil terdeteksi: Return Home
+2026-11-10 14:00:35 | RESULT -> VILLAGE confirmed (2 checks)
+2026-11-10 14:00:35 | STATE VILLAGE
+2026-11-10 14:00:35 | Desa -> Battle
+2026-11-10 14:00:37 | STATE MATCH
+2026-11-10 14:00:37 | MATCH CONFIRMED: visual=1
+2026-11-10 14:00:37 | Multiplayer -> Find a Match
+2026-11-10 14:00:39 | STATE ARMY
+2026-11-10 14:00:39 | My Army -> Attack
+2026-11-10 14:00:41 | STATE UNKNOWN
+2026-11-10 14:00:42 | STATE PREVIEW
+2026-11-10 14:00:42 | LOOT OCR gold raw=366 495 parsed=366495
+2026-11-10 14:00:43 | LOOT OCR gold raw=366 495 parsed=366495
+2026-11-10 14:00:43 | LOOT OCR elixir raw=795 687 parsed=795687
+2026-11-10 14:00:43 | LOOT OCR elixir raw=795 687 parsed=795687
+2026-11-10 14:00:43 | LOOT DECISION SKIP OR: tidak ada resource yang memenuhi batas
+2026-11-10 14:00:43 | Loot tidak sesuai -> Next
+2026-11-10 14:00:45 | STATE UNKNOWN
+2026-11-10 14:00:46 | STATE PREVIEW
+2026-11-10 14:00:46 | LOOT OCR gold raw=2 053 565 parsed=2053565
+2026-11-10 14:00:47 | LOOT OCR gold raw=2 053 565 parsed=2053565
+2026-11-10 14:00:47 | LOOT DECISION MATCH gold OR: 2053565 >= 800000
+2026-11-10 14:00:47 | Loot sesuai -> jalankan profil
+2026-11-10 14:00:47 | Langkah 1/24: 1 [deploy]
+2026-11-10 14:00:48 | Langkah 2/24: 1 [deploy]
+2026-11-10 14:00:50 | Langkah 3/24: 1 [deploy]
+2026-11-10 14:00:52 | Langkah 4/24: 1 [deploy]
+2026-11-10 14:00:54 | Langkah 5/24: 1 [deploy]
+2026-11-10 14:00:56 | Langkah 6/24: 2 [deploy]
+2026-11-10 14:00:58 | Langkah 7/24: 2 [deploy]
+2026-11-10 14:00:59 | Langkah 8/24: 2 [deploy]
+2026-11-10 14:01:01 | Langkah 9/24: 2 [deploy]
+2026-11-10 14:01:03 | Langkah 10/24: q [deploy]
+2026-11-10 14:01:03 | Langkah 11/24: w [deploy]
+2026-11-10 14:01:04 | Langkah 12/24: e [deploy]
+2026-11-10 14:01:05 | Langkah 13/24: r [deploy]
+2026-11-10 14:01:05 | Langkah 14/24: a [deploy]
+2026-11-10 14:01:06 | Langkah 15/24: a [deploy]
+2026-11-10 14:01:07 | Langkah 16/24: a [deploy]
+2026-11-10 14:01:07 | Langkah 17/24: a [deploy]
+2026-11-10 14:01:08 | Langkah 18/24: a [deploy]
+2026-11-10 14:01:09 | Langkah 19/24: a [deploy]
+2026-11-10 14:01:09 | Langkah 20/24: a [deploy]
+2026-11-10 14:01:10 | Langkah 21/24: a [deploy]
+2026-11-10 14:01:11 | Langkah 22/24: a [deploy]
+2026-11-10 14:01:11 | Langkah 23/24: a [deploy]
+2026-11-10 14:01:12 | Langkah 24/24: a [deploy]
+2026-11-10 14:01:13 | Menunggu hasil; tidak deploy lagi saat ACTIVE
+2026-11-10 14:01:23 | RESULT WAIT: green=0 timer=Babbl€ends in: 2M.24S
+2026-11-10 14:01:34 | RESULT WAIT: green=0 timer=Babbl€ends in: 2M,14S
+2026-11-10 14:01:44 | RESULT WAIT: green=0 timer=Babbl€ends in: 2M.4S
+2026-11-10 14:01:55 | RESULT WAIT: green=0 timer=Babbl€ends in:
+2026-11-10 14:02:05 | RESULT WAIT: green=0 timer=Babble-ends in: 1M&43s
+2026-11-10 14:02:15 | RESULT WAIT: green=0 timer=Babble-ends .Vii$,gRY
+2026-11-10 14:02:16 | RESULT DETECTED OCR / GREEN BUTTON
+2026-11-10 14:02:16 | Hasil terdeteksi: Return Home
+2026-11-10 14:02:20 | RESULT -> VILLAGE confirmed (2 checks)
+2026-11-10 14:02:20 | STATE VILLAGE
+2026-11-10 14:02:20 | Desa -> Battle
+2026-11-10 14:02:22 | STATE MATCH
+2026-11-10 14:02:22 | MATCH CONFIRMED: visual=1
+2026-11-10 14:02:22 | Multiplayer -> Find a Match
+2026-11-10 14:02:24 | STATE ARMY
+2026-11-10 14:02:24 | My Army -> Attack
+2026-11-10 14:02:27 | STATE UNKNOWN
+2026-11-10 14:02:28 | STATE PREVIEW
+2026-11-10 14:02:28 | LOOT OCR gold raw=238 787 parsed=238787
+2026-11-10 14:02:28 | LOOT OCR gold raw=238 787 parsed=238787
+2026-11-10 14:02:28 | LOOT OCR elixir raw=629 682 parsed=629682
+2026-11-10 14:02:28 | LOOT OCR elixir raw=629 682 parsed=629682
+2026-11-10 14:02:28 | LOOT DECISION SKIP OR: tidak ada resource yang memenuhi batas
+2026-11-10 14:02:28 | Loot tidak sesuai -> Next
+2026-11-10 14:02:30 | STATE UNKNOWN
+2026-11-10 14:02:31 | STATE PREVIEW
+2026-11-10 14:02:31 | LOOT OCR gold raw=2 504 882 parsed=2504882
+2026-11-10 14:02:32 | LOOT OCR gold raw=2 504 882 parsed=2504882
+2026-11-10 14:02:32 | LOOT DECISION MATCH gold OR: 2504882 >= 800000
+2026-11-10 14:02:32 | Loot sesuai -> jalankan profil
+2026-11-10 14:02:32 | Langkah 1/24: 1 [deploy]
+2026-11-10 14:02:34 | Langkah 2/24: 1 [deploy]
+2026-11-10 14:02:35 | Langkah 3/24: 1 [deploy]
+2026-11-10 14:02:37 | Langkah 4/24: 1 [deploy]
+2026-11-10 14:02:39 | Langkah 5/24: 1 [deploy]
+2026-11-10 14:02:41 | Langkah 6/24: 2 [deploy]
+2026-11-10 14:02:43 | Langkah 7/24: 2 [deploy]
+2026-11-10 14:02:45 | Langkah 8/24: 2 [deploy]
+2026-11-10 14:02:46 | Langkah 9/24: 2 [deploy]
+2026-11-10 14:02:48 | Langkah 10/24: q [deploy]
+2026-11-10 14:02:49 | Langkah 11/24: w [deploy]
+2026-11-10 14:02:49 | Langkah 12/24: e [deploy]
+2026-11-10 14:02:50 | Langkah 13/24: r [deploy]
+2026-11-10 14:02:51 | Langkah 14/24: a [deploy]
+2026-11-10 14:02:51 | Langkah 15/24: a [deploy]
+2026-11-10 14:02:52 | Langkah 16/24: a [deploy]
+2026-11-10 14:02:53 | Langkah 17/24: a [deploy]
+2026-11-10 14:02:53 | Langkah 18/24: a [deploy]
+2026-11-10 14:02:54 | Langkah 19/24: a [deploy]
+2026-11-10 14:02:55 | Langkah 20/24: a [deploy]
+2026-11-10 14:02:55 | Langkah 21/24: a [deploy]
+2026-11-10 14:02:56 | Langkah 22/24: a [deploy]
+2026-11-10 14:02:56 | Langkah 23/24: a [deploy]
+2026-11-10 14:02:57 | Langkah 24/24: a [deploy]
+2026-11-10 14:02:58 | Menunggu hasil; tidak deploy lagi saat ACTIVE
+2026-11-10 14:03:08 | RESULT WAIT: green=0 timer=Babble ends in: 2Mi2SS
+2026-11-10 14:03:19 | RESULT WAIT: green=0 timer=Babble ends in: 2Mi14S
+2026-11-10 14:03:29 | RESULT WAIT: green=0 timer=Babble ends in: 2M 45)
+2026-11-10 14:03:39 | RESULT WAIT: green=0 timer=Babble ends in:
+2026-11-10 14:03:50 | RESULT WAIT: green=0 timer=Babble ends in: 1M'43S
+2026-11-10 14:04:00 | RESULT WAIT: green=0 timer=Babble ends in: 1M*33S
+2026-11-10 14:04:11 | RESULT WAIT: green=0 timer=1M 225
+2026-11-10 14:04:21 | RESULT WAIT: green=0 timer=Babble-endS'in: 1M .12S
+2026-11-10 14:04:24 | RESULT DETECTED OCR / GREEN BUTTON
+2026-11-10 14:04:24 | Hasil terdeteksi: Return Home
+2026-11-10 14:04:29 | RESULT -> VILLAGE confirmed (2 checks)
+2026-11-10 14:04:29 | STATE VILLAGE
+2026-11-10 14:04:29 | Desa -> Battle
+2026-11-10 14:04:31 | STATE MATCH
+2026-11-10 14:04:31 | MATCH CONFIRMED: visual=1
+2026-11-10 14:04:31 | Multiplayer -> Find a Match
+2026-11-10 14:04:33 | STATE ARMY
+2026-11-10 14:04:33 | My Army -> Attack
+2026-11-10 14:04:35 | STATE UNKNOWN
+2026-11-10 14:04:36 | STATE PREVIEW
+2026-11-10 14:04:36 | LOOT OCR gold raw=303 parsed=303
+2026-11-10 14:04:37 | LOOT OCR gold raw=303 parsed=303
+2026-11-10 14:04:37 | LOOT OCR elixir raw=022 455 parsed=22455
+2026-11-10 14:04:37 | LOOT OCR elixir raw=022 455 parsed=22455
+2026-11-10 14:04:37 | LOOT DECISION SKIP OR: tidak ada resource yang memenuhi batas
+2026-11-10 14:04:37 | Loot tidak sesuai -> Next
+2026-11-10 14:04:39 | STATE UNKNOWN
+2026-11-10 14:04:40 | STATE PREVIEW
+2026-11-10 14:04:40 | LOOT OCR gold raw=1 349 parsed=1349
+2026-11-10 14:04:40 | LOOT OCR gold raw=1 349 parsed=1349
+2026-11-10 14:04:40 | LOOT OCR elixir raw=193 210 parsed=193210
+2026-11-10 14:04:41 | LOOT OCR elixir raw=193 210 parsed=193210
+2026-11-10 14:04:41 | LOOT DECISION SKIP OR: tidak ada resource yang memenuhi batas
+2026-11-10 14:04:41 | Loot tidak sesuai -> Next
+2026-11-10 14:04:43 | STATE PREVIEW
+2026-11-10 14:04:43 | LOOT OCR gold raw=199 327 parsed=199327
+2026-11-10 14:04:43 | LOOT OCR gold raw=199 327 parsed=199327
+2026-11-10 14:04:43 | LOOT OCR elixir raw=498,288 parsed=498288
+2026-11-10 14:04:43 | LOOT OCR elixir raw=498,288 parsed=498288
+2026-11-10 14:04:43 | LOOT DECISION SKIP OR: tidak ada resource yang memenuhi batas
+2026-11-10 14:04:43 | Loot tidak sesuai -> Next
+2026-11-10 14:04:46 | STATE PREVIEW
+2026-11-10 14:04:46 | LOOT OCR gold raw=838192 parsed=838192
+2026-11-10 14:04:46 | LOOT OCR gold raw=838192 parsed=838192
+2026-11-10 14:04:46 | LOOT DECISION MATCH gold OR: 838192 >= 800000
+2026-11-10 14:04:46 | Loot sesuai -> jalankan profil
+2026-11-10 14:04:46 | Langkah 1/24: 1 [deploy]
+2026-11-10 14:04:48 | Langkah 2/24: 1 [deploy]
+2026-11-10 14:04:50 | Langkah 3/24: 1 [deploy]
+2026-11-10 14:04:51 | Langkah 4/24: 1 [deploy]
+2026-11-10 14:04:53 | Langkah 5/24: 1 [deploy]
+2026-11-10 14:04:55 | Langkah 6/24: 2 [deploy]
+2026-11-10 14:04:57 | Langkah 7/24: 2 [deploy]
+2026-11-10 14:04:59 | Langkah 8/24: 2 [deploy]
+2026-11-10 14:05:01 | Langkah 9/24: 2 [deploy]
+2026-11-10 14:05:02 | Langkah 10/24: q [deploy]
+2026-11-10 14:05:03 | Langkah 11/24: w [deploy]
+2026-11-10 14:05:03 | Langkah 12/24: e [deploy]
+2026-11-10 14:05:04 | Langkah 13/24: r [deploy]
+2026-11-10 14:05:05 | Langkah 14/24: a [deploy]
+2026-11-10 14:05:05 | Langkah 15/24: a [deploy]
+2026-11-10 14:05:06 | Langkah 16/24: a [deploy]
+2026-11-10 14:05:07 | Langkah 17/24: a [deploy]
+2026-11-10 14:05:07 | Langkah 18/24: a [deploy]
+2026-11-10 14:05:08 | Langkah 19/24: a [deploy]
+2026-11-10 14:05:09 | Langkah 20/24: a [deploy]
+2026-11-10 14:05:09 | Langkah 21/24: a [deploy]
+2026-11-10 14:05:10 | Langkah 22/24: a [deploy]
+2026-11-10 14:05:11 | Langkah 23/24: a [deploy]
+2026-11-10 14:05:11 | Langkah 24/24: a [deploy]
+2026-11-10 14:05:12 | Menunggu hasil; tidak deploy lagi saat ACTIVE
+2026-11-10 14:05:22 | RESULT WAIT: green=0 timer=.ÉaEbléends 2M 255
+2026-11-10 14:05:33 | RESULT WAIT: green=0 timer=
+2026-11-10 14:05:43 | RESULT WAIT: green=0 timer=.ÉabbIé ends iri:i- 2" 4s
+2026-11-10 14:05:52 | RESULT DETECTED OCR / GREEN BUTTON
+2026-11-10 14:05:52 | Hasil terdeteksi: Return Home
+2026-11-10 14:05:55 | RESULT -> VILLAGE confirmed (2 checks)
+2026-11-10 14:05:56 | STATE VILLAGE
+2026-11-10 14:05:56 | Desa -> Battle
+2026-11-10 14:05:58 | STATE MATCH
+2026-11-10 14:05:58 | MATCH CONFIRMED: visual=1
+2026-11-10 14:05:58 | Multiplayer -> Find a Match
+2026-11-10 14:05:59 | STATE ARMY
+2026-11-10 14:05:59 | My Army -> Attack
+2026-11-10 14:06:02 | STATE UNKNOWN
+2026-11-10 14:06:03 | STATE PREVIEW
+2026-11-10 14:06:03 | LOOT OCR gold raw=5570 parsed=5570
+2026-11-10 14:06:03 | LOOT OCR gold raw=5570 parsed=5570
+2026-11-10 14:06:03 | LOOT OCR elixir raw=623150• parsed=623150
+2026-11-10 14:06:04 | LOOT OCR elixir raw=623150• parsed=623150
+2026-11-10 14:06:04 | LOOT DECISION SKIP OR: tidak ada resource yang memenuhi batas
+2026-11-10 14:06:04 | Loot tidak sesuai -> Next
+2026-11-10 14:06:06 | STATE UNKNOWN
+2026-11-10 14:06:08 | UNKNOWN CHECK 3 timer=B±ble--ébarbsin: 30W right=Next 1700
+2026-11-10 14:06:09 | STATE PREVIEW
+2026-11-10 14:06:09 | LOOT OCR gold raw=2 065 725 parsed=2065725
+2026-11-10 14:06:09 | LOOT OCR gold raw=2 065 725 parsed=2065725
+2026-11-10 14:06:09 | LOOT DECISION MATCH gold OR: 2065725 >= 800000
+2026-11-10 14:06:09 | Loot sesuai -> jalankan profil
+2026-11-10 14:06:09 | Langkah 1/24: 1 [deploy]
+2026-11-10 14:06:11 | Langkah 2/24: 1 [deploy]
+2026-11-10 14:06:13 | Langkah 3/24: 1 [deploy]
+2026-11-10 14:06:15 | Langkah 4/24: 1 [deploy]
+2026-11-10 14:06:17 | Langkah 5/24: 1 [deploy]
+2026-11-10 14:06:19 | Langkah 6/24: 2 [deploy]
+2026-11-10 14:06:20 | Langkah 7/24: 2 [deploy]
+2026-11-10 14:06:22 | Langkah 8/24: 2 [deploy]
+2026-11-10 14:06:24 | Langkah 9/24: 2 [deploy]
+2026-11-10 14:06:26 | Langkah 10/24: q [deploy]
+2026-11-10 14:06:26 | Langkah 11/24: w [deploy]
+2026-11-10 14:06:27 | Langkah 12/24: e [deploy]
+2026-11-10 14:06:28 | Langkah 13/24: r [deploy]
+2026-11-10 14:06:28 | Langkah 14/24: a [deploy]
+2026-11-10 14:06:29 | Langkah 15/24: a [deploy]
+2026-11-10 14:06:30 | Langkah 16/24: a [deploy]
+2026-11-10 14:06:30 | Langkah 17/24: a [deploy]
+2026-11-10 14:06:31 | Langkah 18/24: a [deploy]
+2026-11-10 14:06:31 | Langkah 19/24: a [deploy]
+2026-11-10 14:06:32 | Langkah 20/24: a [deploy]
+2026-11-10 14:06:33 | Langkah 21/24: a [deploy]
+2026-11-10 14:06:33 | Langkah 22/24: a [deploy]
+2026-11-10 14:06:34 | Langkah 23/24: a [deploy]
+2026-11-10 14:06:35 | Langkah 24/24: a [deploy]
+2026-11-10 14:06:35 | Menunggu hasil; tidak deploy lagi saat ACTIVE
+2026-11-10 14:06:46 | RESULT WAIT: green=0 timer=Babble ends:in: 2M 255
+2026-11-10 14:06:56 | RESULT WAIT: green=0 timer=Babble ends:in:
+2026-11-10 14:07:07 | RESULT WAIT: green=0 timer=Babbleends:in: 2M4s
+2026-11-10 14:07:14 | RESULT DETECTED OCR / GREEN BUTTON
+2026-11-10 14:07:14 | Hasil terdeteksi: Return Home
+2026-11-10 14:07:18 | RESULT -> VILLAGE confirmed (2 checks)
+2026-11-10 14:07:18 | STATE VILLAGE
+2026-11-10 14:07:18 | Desa -> Battle
+2026-11-10 14:07:20 | STATE MATCH
+2026-11-10 14:07:20 | MATCH CONFIRMED: visual=1
+2026-11-10 14:07:20 | Multiplayer -> Find a Match
+2026-11-10 14:07:22 | STATE ARMY
+2026-11-10 14:07:22 | My Army -> Attack
+2026-11-10 14:07:25 | STATE UNKNOWN
+2026-11-10 14:07:27 | UNKNOWN CHECK 3 timer= right=
+2026-11-10 14:07:28 | STATE PREVIEW
+2026-11-10 14:07:28 | LOOT OCR gold raw=077 440, parsed=77440
+2026-11-10 14:07:28 | LOOT OCR gold raw=077 440, parsed=77440
+2026-11-10 14:07:28 | LOOT OCR elixir raw= fallback=1 480'852' parsed=1480852
+2026-11-10 14:07:28 | LOOT OCR elixir raw= fallback=1 480'852' parsed=1480852
+2026-11-10 14:07:28 | LOOT DECISION MATCH elixir OR: 1480852 >= 800000
+2026-11-10 14:07:28 | Loot sesuai -> jalankan profil
+2026-11-10 14:07:29 | Langkah 1/24: 1 [deploy]
+2026-11-10 14:07:30 | Langkah 2/24: 1 [deploy]
+2026-11-10 14:07:32 | Langkah 3/24: 1 [deploy]
+2026-11-10 14:07:34 | Langkah 4/24: 1 [deploy]
+2026-11-10 14:07:36 | Langkah 5/24: 1 [deploy]
+2026-11-10 14:07:38 | Langkah 6/24: 2 [deploy]
+2026-11-10 14:07:40 | Langkah 7/24: 2 [deploy]
+2026-11-10 14:07:41 | Langkah 8/24: 2 [deploy]
+2026-11-10 14:07:43 | Langkah 9/24: 2 [deploy]
+2026-11-10 14:07:45 | Langkah 10/24: q [deploy]
+2026-11-10 14:07:45 | Langkah 11/24: w [deploy]
+2026-11-10 14:07:46 | Langkah 12/24: e [deploy]
+2026-11-10 14:07:47 | Langkah 13/24: r [deploy]
+2026-11-10 14:07:47 | Langkah 14/24: a [deploy]
+2026-11-10 14:07:48 | Langkah 15/24: a [deploy]
+2026-11-10 14:07:49 | Langkah 16/24: a [deploy]
+2026-11-10 14:07:49 | Langkah 17/24: a [deploy]
+2026-11-10 14:07:50 | Langkah 18/24: a [deploy]
+2026-11-10 14:07:51 | Langkah 19/24: a [deploy]
+2026-11-10 14:07:51 | Langkah 20/24: a [deploy]
+2026-11-10 14:07:52 | Langkah 21/24: a [deploy]
+2026-11-10 14:07:52 | Langkah 22/24: a [deploy]
+2026-11-10 14:07:53 | Langkah 23/24: a [deploy]
+2026-11-10 14:07:54 | Langkah 24/24: a [deploy]
+2026-11-10 14:07:54 | Menunggu hasil; tidak deploy lagi saat ACTIVE
+2026-11-10 14:08:05 | RESULT WAIT: green=0 timer=Babble 2W25S
+2026-11-10 14:08:15 | RESULT WAIT: green=0 timer=.'.ßBåbble endSiin:-.Ä••.. 2M*4s
+2026-11-10 14:08:25 | RESULT DETECTED OCR / GREEN BUTTON
+2026-11-10 14:08:25 | Hasil terdeteksi: Return Home
+2026-11-10 14:08:29 | RESULT -> VILLAGE confirmed (2 checks)
+2026-11-10 14:08:30 | STATE VILLAGE
+2026-11-10 14:08:30 | Desa -> Battle
+2026-11-10 14:08:32 | STATE MATCH
+2026-11-10 14:08:32 | MATCH CONFIRMED: visual=1
+2026-11-10 14:08:32 | Multiplayer -> Find a Match
+2026-11-10 14:08:33 | STATE ARMY
+2026-11-10 14:08:33 | My Army -> Attack
+2026-11-10 14:08:36 | STATE PREVIEW
+2026-11-10 14:08:36 | LOOT OCR gold raw=160 411 parsed=160411
+2026-11-10 14:08:36 | LOOT OCR gold raw=160 411 parsed=160411
+2026-11-10 14:08:36 | LOOT OCR elixir raw=2 107 263 parsed=2107263
+2026-11-10 14:08:36 | LOOT OCR elixir raw=2 107 263 parsed=2107263
+2026-11-10 14:08:36 | LOOT DECISION MATCH elixir OR: 2107263 >= 800000
+2026-11-10 14:08:36 | Loot sesuai -> jalankan profil
+2026-11-10 14:08:36 | Langkah 1/24: 1 [deploy]
+2026-11-10 14:08:38 | Langkah 2/24: 1 [deploy]
+2026-11-10 14:08:40 | Langkah 3/24: 1 [deploy]
+2026-11-10 14:08:42 | Langkah 4/24: 1 [deploy]
+2026-11-10 14:08:44 | Langkah 5/24: 1 [deploy]
+2026-11-10 14:08:46 | Langkah 6/24: 2 [deploy]
+2026-11-10 14:08:48 | Langkah 7/24: 2 [deploy]
+2026-11-10 14:08:49 | Langkah 8/24: 2 [deploy]
+2026-11-10 14:08:51 | Langkah 9/24: 2 [deploy]
+2026-11-10 14:08:53 | Langkah 10/24: q [deploy]
+2026-11-10 14:08:53 | Langkah 11/24: w [deploy]
+2026-11-10 14:08:54 | Langkah 12/24: e [deploy]
+2026-11-10 14:08:55 | Langkah 13/24: r [deploy]
+2026-11-10 14:08:55 | Langkah 14/24: a [deploy]
+2026-11-10 14:08:56 | Langkah 15/24: a [deploy]
+2026-11-10 14:08:57 | Langkah 16/24: a [deploy]
+2026-11-10 14:08:57 | Langkah 17/24: a [deploy]
+2026-11-10 14:08:58 | Langkah 18/24: a [deploy]
+2026-11-10 14:08:59 | Langkah 19/24: a [deploy]
+2026-11-10 14:08:59 | Langkah 20/24: a [deploy]
+2026-11-10 14:09:00 | Langkah 21/24: a [deploy]
+2026-11-10 14:09:00 | Langkah 22/24: a [deploy]
+2026-11-10 14:09:01 | Langkah 23/24: a [deploy]
+2026-11-10 14:09:02 | Langkah 24/24: a [deploy]
+2026-11-10 14:09:02 | Menunggu hasil; tidak deploy lagi saat ACTIVE
+2026-11-10 14:09:13 | RESULT WAIT: green=0 timer=
+2026-11-10 14:09:23 | RESULT WAIT: green=0 timer=
+2026-11-10 14:09:29 | RESULT DETECTED OCR / GREEN BUTTON
+2026-11-10 14:09:29 | Hasil terdeteksi: Return Home
+2026-11-10 14:09:32 | Berhenti
+2026-11-10 14:11:22 | Berjalan
+2026-11-10 14:11:22 | STATE VILLAGE
+2026-11-10 14:11:22 | Desa -> Battle
+2026-11-10 14:11:24 | STATE MATCH
+2026-11-10 14:11:24 | MATCH CONFIRMED: visual=1
+2026-11-10 14:11:24 | Multiplayer -> Find a Match
+2026-11-10 14:11:25 | STATE ARMY
+2026-11-10 14:11:25 | My Army -> Attack
+2026-11-10 14:11:28 | STATE PREVIEW
+2026-11-10 14:11:28 | LOOT OCR gold raw=2 204 694 parsed=2204694
+2026-11-10 14:11:28 | LOOT OCR gold raw=2 204 694 parsed=2204694
+2026-11-10 14:11:28 | LOOT DECISION MATCH gold OR: 2204694 >= 800000
+2026-11-10 14:11:28 | Loot sesuai -> jalankan profil
+2026-11-10 14:11:28 | Langkah 1/24: 1 [deploy]
+2026-11-10 14:11:30 | Langkah 2/24: 1 [deploy]
+2026-11-10 14:11:32 | Langkah 3/24: 1 [deploy]
+2026-11-10 14:11:34 | Langkah 4/24: 1 [deploy]
+2026-11-10 14:11:36 | Langkah 5/24: 1 [deploy]
+2026-11-10 14:11:37 | Langkah 6/24: 2 [deploy]
+2026-11-10 14:11:39 | Langkah 7/24: 2 [deploy]
+2026-11-10 14:11:41 | Langkah 8/24: 2 [deploy]
+2026-11-10 14:11:43 | Langkah 9/24: 2 [deploy]
+2026-11-10 14:11:44 | Langkah 10/24: q [deploy]
+2026-11-10 14:11:45 | Langkah 11/24: w [deploy]
+2026-11-10 14:11:46 | Langkah 12/24: e [deploy]
+2026-11-10 14:11:46 | Langkah 13/24: r [deploy]
+2026-11-10 14:11:47 | Langkah 14/24: a [deploy]
+2026-11-10 14:11:48 | Langkah 15/24: a [deploy]
+2026-11-10 14:11:48 | Langkah 16/24: a [deploy]
+2026-11-10 14:11:49 | Langkah 17/24: a [deploy]
+2026-11-10 14:11:50 | Langkah 18/24: a [deploy]
+2026-11-10 14:11:50 | Langkah 19/24: a [deploy]
+2026-11-10 14:11:51 | Langkah 20/24: a [deploy]
+2026-11-10 14:11:51 | Langkah 21/24: a [deploy]
+2026-11-10 14:11:52 | Langkah 22/24: a [deploy]
+2026-11-10 14:11:53 | Langkah 23/24: a [deploy]
+2026-11-10 14:11:53 | Langkah 24/24: a [deploy]
+2026-11-10 14:11:54 | Menunggu hasil; tidak deploy lagi saat ACTIVE
+2026-11-10 14:12:05 | RESULT WAIT: green=0 timer=; *Babble ends in:' i, '2M 255
+2026-11-10 14:15:25 | Berjalan
+2026-11-10 14:15:25 | STATE VILLAGE
+2026-11-10 14:15:25 | Desa -> Battle
+2026-11-10 14:15:26 | STATE MATCH
+2026-11-10 14:15:26 | MATCH CONFIRMED: visual=1
+2026-11-10 14:15:27 | Multiplayer -> Find a Match
+2026-11-10 14:15:28 | STATE ARMY
+2026-11-10 14:15:28 | My Army -> Attack
+2026-11-10 14:15:31 | STATE PREVIEW
+2026-11-10 14:15:31 | LOOT OCR gold raw=) 482 097* parsed=482097
+2026-11-10 14:15:31 | LOOT OCR gold raw=) 482 097 parsed=482097
+2026-11-10 14:15:31 | LOOT OCR elixir raw=604 3731 fallback=604373 parsed=604373
+2026-11-10 14:15:31 | LOOT OCR elixir raw=604 3731 fallback=604373 parsed=604373
+2026-11-10 14:15:31 | LOOT DECISION SKIP OR: tidak ada resource yang memenuhi batas
+2026-11-10 14:15:31 | Loot tidak sesuai -> Next
+2026-11-10 14:15:33 | STATE UNKNOWN
+2026-11-10 14:15:35 | UNKNOWN CHECK 3 timer= right=
+2026-11-10 14:15:36 | STATE PREVIEW
+2026-11-10 14:15:36 | LOOT OCR gold raw=1 922 666 parsed=1922666
+2026-11-10 14:15:37 | LOOT OCR gold raw=19226G parsed=19226
+2026-11-10 14:15:37 | LOOT UNSTABLE gold first=1922666 second=19226
+2026-11-10 14:15:37 | LOOT OCR elixir raw=E'749Z3i parsed=7493
+2026-11-10 14:15:37 | LOOT OCR elixir raw=1749231 parsed=1749231
+2026-11-10 14:15:37 | LOOT UNSTABLE elixir first=7493 second=1749231
+2026-11-10 14:15:37 | LOOT DECISION INVALID/UNCERTAIN OR gold=-1 elixir=-1 dark=-1
+2026-11-10 14:15:37 | LOOT INVALID: baca ulang, tidak berhenti
+2026-11-10 14:15:38 | LOOT OCR gold raw= fallback=1 922 666 parsed=1922666
+2026-11-10 14:15:38 | LOOT OCR gold raw=1 922 666 parsed=1922666
+2026-11-10 14:15:38 | LOOT DECISION MATCH gold OR: 1922666 >= 800000
+2026-11-10 14:15:38 | Loot sesuai -> jalankan profil
+2026-11-10 14:15:38 | Langkah 1/24: 1 [deploy]
+2026-11-10 14:15:40 | Langkah 2/24: 1 [deploy]
+2026-11-10 14:15:42 | Langkah 3/24: 1 [deploy]
+2026-11-10 14:15:43 | Langkah 4/24: 1 [deploy]
+2026-11-10 14:15:45 | Langkah 5/24: 1 [deploy]
+2026-11-10 14:15:47 | Langkah 6/24: 2 [deploy]
+2026-11-10 14:15:49 | Langkah 7/24: 2 [deploy]
+2026-11-10 14:15:51 | Langkah 8/24: 2 [deploy]
+2026-11-10 14:15:53 | Langkah 9/24: 2 [deploy]
+2026-11-10 14:15:54 | Langkah 10/24: q [deploy]
+2026-11-10 14:15:55 | Langkah 11/24: w [deploy]
+2026-11-10 14:15:55 | Langkah 12/24: e [deploy]
+2026-11-10 14:15:56 | Langkah 13/24: r [deploy]
+2026-11-10 14:15:57 | Langkah 14/24: a [deploy]
+2026-11-10 14:15:57 | Langkah 15/24: a [deploy]
+2026-11-10 14:15:58 | Langkah 16/24: a [deploy]
+2026-11-10 14:15:59 | Langkah 17/24: a [deploy]
+2026-11-10 14:15:59 | Langkah 18/24: a [deploy]
+2026-11-10 14:16:00 | Langkah 19/24: a [deploy]
+2026-11-10 14:16:01 | Langkah 20/24: a [deploy]
+2026-11-10 14:16:01 | Langkah 21/24: a [deploy]
+2026-11-10 14:16:02 | Langkah 22/24: a [deploy]
+2026-11-10 14:16:03 | Langkah 23/24: a [deploy]
+2026-11-10 14:16:03 | Langkah 24/24: a [deploy]
+2026-11-10 14:16:04 | Menunggu hasil; tidak deploy lagi saat ACTIVE
+2026-11-10 14:16:14 | RESULT WAIT: green=0 timer=
+2026-11-10 14:16:25 | RESULT WAIT: green=0 timer=Babbl*shih: •2M 14S
+2026-11-10 14:16:35 | RESULT DETECTED OCR / GREEN BUTTON
+2026-11-10 14:16:35 | Hasil terdeteksi: Return Home
+2026-11-10 14:16:39 | RESULT -> VILLAGE confirmed (2 checks)
+2026-11-10 14:16:39 | STATE VILLAGE
+2026-11-10 14:16:39 | Desa -> Battle
+2026-11-10 14:16:41 | STATE UNKNOWN
+2026-11-10 14:17:00 | Berjalan
+2026-11-10 14:17:00 | STATE MATCH
+2026-11-10 14:17:00 | MATCH CONFIRMED: visual=1
+2026-11-10 14:17:00 | Multiplayer -> Find a Match
+2026-11-10 14:17:02 | STATE ARMY
+2026-11-10 14:17:02 | My Army -> Attack
+2026-11-10 14:17:05 | STATE UNKNOWN
+2026-11-10 14:17:07 | STATE VILLAGE
+2026-11-10 14:17:07 | Desa -> Battle
+2026-11-10 14:17:09 | STATE UNKNOWN
+2026-11-10 14:17:11 | UNKNOWN CHECK 3 timer= right=0 11700
+2026-11-10 14:17:19 | UNKNOWN CHECK 10 timer=17sg right=O 1700
+2026-11-10 14:17:20 | STATE UNKNOWN
+2026-11-10 14:17:21 | Berhenti
+2026-11-10 14:17:21 | Berjalan
+2026-11-10 14:17:22 | STATE UNKNOWN
+2026-11-10 14:17:24 | UNKNOWN CHECK 3 timer= right=O 1700
+2026-11-10 14:17:32 | UNKNOWN CHECK 10 timer=Battle endsain: 2M SSS right=OveRaII DaMage 0%
+2026-11-10 14:17:33 | STATE UNKNOWN
+2026-11-10 14:17:40 | STATE ACTIVE
+2026-11-10 14:17:40 | Serangan sedang berlangsung, tunggu hasil
+2026-11-10 14:17:51 | RESULT WAIT: green=0 timer=Babbleend$irp: 2M 375
+2026-11-10 14:18:01 | RESULT WAIT: green=0 timer=Babbleend$irp: 2M 275
+2026-11-10 14:18:08 | RESULT DETECTED OCR / GREEN BUTTON
+2026-11-10 14:18:08 | Hasil terdeteksi: Return Home
+2026-11-10 14:18:12 | RESULT -> VILLAGE confirmed (2 checks)
+2026-11-10 14:18:13 | STATE VILLAGE
+2026-11-10 14:18:13 | Desa -> Battle
+2026-11-10 14:18:14 | STATE MATCH
+2026-11-10 14:18:14 | MATCH CONFIRMED: visual=1
+2026-11-10 14:18:14 | Multiplayer -> Find a Match
+2026-11-10 14:18:16 | STATE ARMY
+2026-11-10 14:18:16 | My Army -> Attack
+2026-11-10 14:18:19 | STATE PREVIEW
+2026-11-10 14:18:19 | LOOT OCR gold raw=775 547 parsed=775547
+2026-11-10 14:18:19 | LOOT OCR gold raw=775 547 parsed=775547
+2026-11-10 14:18:19 | LOOT OCR elixir raw=2 082 744 parsed=2082744
+2026-11-10 14:18:19 | LOOT OCR elixir raw=2 082 744 parsed=2082744
+2026-11-10 14:18:19 | LOOT DECISION MATCH elixir OR: 2082744 >= 800000
+2026-11-10 14:18:19 | Loot sesuai -> jalankan profil
+2026-11-10 14:18:19 | Langkah 1/24: 1 [deploy]
+2026-11-10 14:18:21 | Langkah 2/24: 1 [deploy]
+2026-11-10 14:18:23 | Langkah 3/24: 1 [deploy]
+2026-11-10 14:18:25 | Langkah 4/24: 1 [deploy]
+2026-11-10 14:18:27 | Langkah 5/24: 1 [deploy]
+2026-11-10 14:18:28 | Langkah 6/24: 2 [deploy]
+2026-11-10 14:18:30 | Langkah 7/24: 2 [deploy]
+2026-11-10 14:18:32 | Langkah 8/24: 2 [deploy]
+2026-11-10 14:18:34 | Langkah 9/24: 2 [deploy]
+2026-11-10 14:18:36 | Langkah 10/24: q [deploy]
+2026-11-10 14:18:36 | Langkah 11/24: w [deploy]
+2026-11-10 14:18:37 | Langkah 12/24: e [deploy]
+2026-11-10 14:18:37 | Langkah 13/24: r [deploy]
+2026-11-10 14:18:38 | Langkah 14/24: a [deploy]
+2026-11-10 14:18:39 | Langkah 15/24: a [deploy]
+2026-11-10 14:18:39 | Langkah 16/24: a [deploy]
+2026-11-10 14:18:40 | Langkah 17/24: a [deploy]
+2026-11-10 14:18:41 | Langkah 18/24: a [deploy]
+2026-11-10 14:18:41 | Langkah 19/24: a [deploy]
+2026-11-10 14:18:42 | Langkah 20/24: a [deploy]
+2026-11-10 14:18:43 | Langkah 21/24: a [deploy]
+2026-11-10 14:18:43 | Langkah 22/24: a [deploy]
+2026-11-10 14:18:44 | Langkah 23/24: a [deploy]
+2026-11-10 14:18:45 | Langkah 24/24: a [deploy]
+2026-11-10 14:18:45 | Menunggu hasil; tidak deploy lagi saat ACTIVE
+2026-11-10 14:18:56 | RESULT WAIT: green=0 timer=Babble endS in: 2M 255
+2026-11-10 14:19:06 | RESULT WAIT: green=0 timer=Babble endS in: '2M 14S
+2026-11-10 14:19:17 | RESULT WAIT: green=0 timer=Babble endS in:
+2026-11-10 14:19:18 | RESULT DETECTED OCR / GREEN BUTTON
+2026-11-10 14:19:18 | Hasil terdeteksi: Return Home
+2026-11-10 14:19:22 | RESULT -> VILLAGE confirmed (2 checks)
+2026-11-10 14:19:22 | STATE VILLAGE
+2026-11-10 14:19:22 | Desa -> Battle
+2026-11-10 14:19:24 | STATE MATCH
+2026-11-10 14:19:24 | MATCH CONFIRMED: visual=1
+2026-11-10 14:19:24 | Multiplayer -> Find a Match
+2026-11-10 14:19:26 | STATE ARMY
+2026-11-10 14:19:26 | My Army -> Attack
+2026-11-10 14:19:28 | STATE PREVIEW
+2026-11-10 14:19:28 | LOOT OCR gold raw=92B 531 parsed=92531
+2026-11-10 14:19:28 | LOOT OCR gold raw=92B 531 parsed=92531
+2026-11-10 14:19:28 | LOOT OCR elixir raw=837 361 parsed=837361
+2026-11-10 14:19:29 | LOOT OCR elixir raw=837 361 parsed=837361
+2026-11-10 14:19:29 | LOOT DECISION MATCH elixir OR: 837361 >= 800000
+2026-11-10 14:19:29 | Loot sesuai -> jalankan profil
+2026-11-10 14:19:29 | Langkah 1/24: 1 [deploy]
+2026-11-10 14:19:31 | Langkah 2/24: 1 [deploy]
+2026-11-10 14:19:32 | Langkah 3/24: 1 [deploy]
+2026-11-10 14:19:34 | Langkah 4/24: 1 [deploy]
+2026-11-10 14:19:36 | Langkah 5/24: 1 [deploy]
+2026-11-10 14:19:38 | Langkah 6/24: 2 [deploy]
+2026-11-10 14:19:40 | Langkah 7/24: 2 [deploy]
+2026-11-10 14:19:42 | Langkah 8/24: 2 [deploy]
+2026-11-10 14:19:43 | Langkah 9/24: 2 [deploy]
+2026-11-10 14:19:45 | Langkah 10/24: q [deploy]
+2026-11-10 14:19:46 | Langkah 11/24: w [deploy]
+2026-11-10 14:19:46 | Langkah 12/24: e [deploy]
+2026-11-10 14:19:47 | Langkah 13/24: r [deploy]
+2026-11-10 14:19:48 | Langkah 14/24: a [deploy]
+2026-11-10 14:19:48 | Langkah 15/24: a [deploy]
+2026-11-10 14:19:49 | Langkah 16/24: a [deploy]
+2026-11-10 14:19:50 | Langkah 17/24: a [deploy]
+2026-11-10 14:19:50 | Langkah 18/24: a [deploy]
+2026-11-10 14:19:51 | Langkah 19/24: a [deploy]
+2026-11-10 14:19:52 | Langkah 20/24: a [deploy]
+2026-11-10 14:19:52 | Langkah 21/24: a [deploy]
+2026-11-10 14:19:53 | Langkah 22/24: a [deploy]
+2026-11-10 14:19:53 | Langkah 23/24: a [deploy]
+2026-11-10 14:19:54 | Langkah 24/24: a [deploy]
+2026-11-10 14:19:55 | Menunggu hasil; tidak deploy lagi saat ACTIVE
+2026-11-10 14:20:05 | RESULT WAIT: green=0 timer=Babble ends in: 2W2SS
+2026-11-10 14:20:15 | RESULT DETECTED OCR / GREEN BUTTON
+2026-11-10 14:20:15 | Hasil terdeteksi: Return Home
+2026-11-10 14:20:19 | RESULT -> VILLAGE confirmed (2 checks)
+2026-11-10 14:20:19 | STATE VILLAGE
+2026-11-10 14:20:19 | Desa -> Battle
+2026-11-10 14:20:21 | STATE MATCH
+2026-11-10 14:20:21 | MATCH CONFIRMED: visual=1
+2026-11-10 14:20:21 | Multiplayer -> Find a Match
+2026-11-10 14:20:23 | STATE ARMY
+2026-11-10 14:20:23 | My Army -> Attack
+2026-11-10 14:20:25 | STATE UNKNOWN
+2026-11-10 14:20:26 | STATE PREVIEW
+2026-11-10 14:20:26 | LOOT OCR gold raw=026 960 parsed=26960
+2026-11-10 14:20:27 | LOOT OCR gold raw=026 960 parsed=26960
+2026-11-10 14:20:27 | LOOT OCR elixir raw=024 107 parsed=24107
+2026-11-10 14:20:27 | LOOT OCR elixir raw=024 107 parsed=24107
+2026-11-10 14:20:27 | LOOT DECISION SKIP OR: tidak ada resource yang memenuhi batas
+2026-11-10 14:20:27 | Loot tidak sesuai -> Next
+2026-11-10 14:20:29 | STATE UNKNOWN
+2026-11-10 14:20:31 | UNKNOWN CHECK 3 timer= right=11700
+2026-11-10 14:20:32 | STATE PREVIEW
+2026-11-10 14:20:32 | LOOT OCR gold raw=817 719 parsed=817719
+2026-11-10 14:20:33 | LOOT OCR gold raw=817 719 parsed=817719
+2026-11-10 14:20:33 | LOOT DECISION MATCH gold OR: 817719 >= 800000
+2026-11-10 14:20:33 | Loot sesuai -> jalankan profil
+2026-11-10 14:20:33 | Langkah 1/24: 1 [deploy]
+2026-11-10 14:20:34 | Langkah 2/24: 1 [deploy]
+2026-11-10 14:20:36 | Langkah 3/24: 1 [deploy]
+2026-11-10 14:20:38 | Langkah 4/24: 1 [deploy]
+2026-11-10 14:20:40 | Langkah 5/24: 1 [deploy]
+2026-11-10 14:20:42 | Langkah 6/24: 2 [deploy]
+2026-11-10 14:20:44 | Langkah 7/24: 2 [deploy]
+2026-11-10 14:20:46 | Langkah 8/24: 2 [deploy]
+2026-11-10 14:20:47 | Langkah 9/24: 2 [deploy]
+2026-11-10 14:20:49 | Langkah 10/24: q [deploy]
+2026-11-10 14:20:50 | Langkah 11/24: w [deploy]
+2026-11-10 14:20:50 | Langkah 12/24: e [deploy]
+2026-11-10 14:20:51 | Langkah 13/24: r [deploy]
+2026-11-10 14:20:51 | Langkah 14/24: a [deploy]
+2026-11-10 14:20:52 | Langkah 15/24: a [deploy]
+2026-11-10 14:20:53 | Langkah 16/24: a [deploy]
+2026-11-10 14:20:53 | Langkah 17/24: a [deploy]
+2026-11-10 14:20:54 | Langkah 18/24: a [deploy]
+2026-11-10 14:20:55 | Langkah 19/24: a [deploy]
+2026-11-10 14:20:55 | Langkah 20/24: a [deploy]
+2026-11-10 14:20:56 | Langkah 21/24: a [deploy]
+2026-11-10 14:20:57 | Langkah 22/24: a [deploy]
+2026-11-10 14:20:57 | Langkah 23/24: a [deploy]
+2026-11-10 14:20:58 | Langkah 24/24: a [deploy]
+2026-11-10 14:20:59 | Menunggu hasil; tidak deploy lagi saat ACTIVE
+2026-11-10 14:21:09 | RESULT WAIT: green=0 timer=-'Bäbble rendS in: 2MQ2Ss•
+2026-11-10 14:21:19 | RESULT WAIT: green=0 timer=-Bäbble endSiri:
+2026-11-10 14:21:30 | RESULT WAIT: green=0 timer=-Bäbble
+2026-11-10 14:21:40 | RESULT WAIT: green=0 timer=-BäbbIe.endSiri: 1MS4s•
+2026-11-10 14:21:50 | RESULT WAIT: green=0 timer=Båbble.endSiri: 44S•
+2026-11-10 14:22:00 | RESULT WAIT: green=0 timer=Bäbble ends?iiS:" 1W33S
+2026-11-10 14:22:11 | RESULT WAIT: green=0 timer=Bäbble ends?ii+.k
+2026-11-10 14:22:21 | RESULT WAIT: green=0 timer=.4 'Oss
+2026-11-10 14:22:24 | RESULT DETECTED OCR / GREEN BUTTON
+2026-11-10 14:22:24 | Hasil terdeteksi: Return Home
+2026-11-10 14:22:27 | RESULT -> VILLAGE confirmed (2 checks)
+2026-11-10 14:22:28 | STATE VILLAGE
+2026-11-10 14:22:28 | Desa -> Battle
+2026-11-10 14:22:29 | STATE MATCH
+2026-11-10 14:22:29 | MATCH CONFIRMED: visual=1
+2026-11-10 14:22:29 | Multiplayer -> Find a Match
+2026-11-10 14:22:31 | STATE ARMY
+2026-11-10 14:22:31 | My Army -> Attack
+2026-11-10 14:22:34 | STATE PREVIEW
+2026-11-10 14:22:34 | LOOT OCR gold raw=914 001 parsed=914001
+2026-11-10 14:22:34 | LOOT OCR gold raw=914 001 parsed=914001
+2026-11-10 14:22:34 | LOOT DECISION MATCH gold OR: 914001 >= 800000
+2026-11-10 14:22:34 | Loot sesuai -> jalankan profil
+2026-11-10 14:22:34 | Langkah 1/24: 1 [deploy]
+2026-11-10 14:22:36 | Langkah 2/24: 1 [deploy]
+2026-11-10 14:22:38 | Langkah 3/24: 1 [deploy]
+2026-11-10 14:22:39 | Langkah 4/24: 1 [deploy]
+2026-11-10 14:22:41 | Langkah 5/24: 1 [deploy]
+2026-11-10 14:22:43 | Langkah 6/24: 2 [deploy]
+2026-11-10 14:22:45 | Langkah 7/24: 2 [deploy]
+2026-11-10 14:22:47 | Langkah 8/24: 2 [deploy]
+2026-11-10 14:22:49 | Langkah 9/24: 2 [deploy]
+2026-11-10 14:22:50 | Langkah 10/24: q [deploy]
+2026-11-10 14:22:51 | Langkah 11/24: w [deploy]
+2026-11-10 14:22:52 | Langkah 12/24: e [deploy]
+2026-11-10 14:22:52 | Langkah 13/24: r [deploy]
+2026-11-10 14:22:53 | Langkah 14/24: a [deploy]
+2026-11-10 14:22:53 | Langkah 15/24: a [deploy]
+2026-11-10 14:22:54 | Langkah 16/24: a [deploy]
+2026-11-10 14:22:55 | Langkah 17/24: a [deploy]
+2026-11-10 14:22:55 | Langkah 18/24: a [deploy]
+2026-11-10 14:22:56 | Langkah 19/24: a [deploy]
+2026-11-10 14:22:57 | Langkah 20/24: a [deploy]
+2026-11-10 14:22:57 | Langkah 21/24: a [deploy]
+2026-11-10 14:22:58 | Langkah 22/24: a [deploy]
+2026-11-10 14:22:59 | Langkah 23/24: a [deploy]
+2026-11-10 14:22:59 | Langkah 24/24: a [deploy]
+2026-11-10 14:23:00 | Menunggu hasil; tidak deploy lagi saat ACTIVE
+2026-11-10 14:23:10 | RESULT WAIT: green=0 timer=Babblerendsih:
+2026-11-10 14:23:21 | RESULT WAIT: green=0 timer=Båbblerendsih:
+2026-11-10 14:23:22 | RESULT DETECTED OCR / GREEN BUTTON
+2026-11-10 14:23:22 | Hasil terdeteksi: Return Home
+2026-11-10 14:23:27 | RESULT -> VILLAGE confirmed (2 checks)
+2026-11-10 14:23:27 | STATE VILLAGE
+2026-11-10 14:23:27 | Desa -> Battle
+2026-11-10 14:23:29 | STATE MATCH
+2026-11-10 14:23:29 | MATCH CONFIRMED: visual=1
+2026-11-10 14:23:29 | Multiplayer -> Find a Match
+2026-11-10 14:23:31 | STATE ARMY
+2026-11-10 14:23:31 | My Army -> Attack
+2026-11-10 14:23:33 | STATE UNKNOWN
+2026-11-10 14:23:34 | STATE PREVIEW
+2026-11-10 14:23:34 | LOOT OCR gold raw=54 045 parsed=54045
+2026-11-10 14:23:34 | LOOT OCR gold raw=54 045 parsed=54045
+2026-11-10 14:23:34 | LOOT OCR elixir raw=398 013 parsed=398013
+2026-11-10 14:23:35 | LOOT OCR elixir raw=398 013 parsed=398013
+2026-11-10 14:23:35 | LOOT DECISION SKIP OR: tidak ada resource yang memenuhi batas
+2026-11-10 14:23:35 | Loot tidak sesuai -> Next
+2026-11-10 14:23:37 | STATE UNKNOWN
+2026-11-10 14:23:39 | UNKNOWN CHECK 3 timer=•2858. right=11700
+2026-11-10 14:23:48 | UNKNOWN CHECK 10 timer=sbäöbsjri: 20S. right=11700
+2026-11-10 14:23:49 | STATE UNKNOWN
+2026-11-10 14:23:59 | RECOVERY PASSIVE: UNKNOWN 20 kali; tidak klik, lanjut deteksi
+2026-11-10 14:23:59 | Mencari ulang tampilan game (UNKNOWN 20); F2 untuk stop
+2026-11-10 14:24:01 | STATE UNKNOWN
+2026-11-10 14:24:08 | STATE ACTIVE
+2026-11-10 14:24:08 | Serangan sedang berlangsung, tunggu hasil
+2026-11-10 14:24:19 | RESULT WAIT: green=0 timer=• Babble endSjn:s• 2M 495
+2026-11-10 14:24:29 | RESULT WAIT: green=0 timer=• Babble endSjn:s• 2M
+2026-11-10 14:24:40 | RESULT WAIT: green=0 timer=• Babble endSjn:s• 2M
+2026-11-10 14:24:50 | RESULT WAIT: green=0 timer=—Battle Oslo.
+2026-11-10 14:24:53 | RESULT DETECTED OCR / GREEN BUTTON
+2026-11-10 14:24:53 | Hasil terdeteksi: Return Home
+2026-11-10 14:24:57 | RESULT -> VILLAGE confirmed (2 checks)
+2026-11-10 14:24:57 | STATE VILLAGE
+2026-11-10 14:24:57 | Desa -> Battle
+2026-11-10 14:24:59 | STATE MATCH
+2026-11-10 14:24:59 | MATCH CONFIRMED: visual=1
+2026-11-10 14:24:59 | Multiplayer -> Find a Match
+2026-11-10 14:25:01 | STATE ARMY
+2026-11-10 14:25:01 | My Army -> Attack
+2026-11-10 14:25:03 | STATE PREVIEW
+2026-11-10 14:25:03 | LOOT OCR gold raw=428 622 parsed=428622
+2026-11-10 14:25:04 | LOOT OCR gold raw=428 622 parsed=428622
+2026-11-10 14:25:04 | LOOT OCR elixir raw=419 855 parsed=419855
+2026-11-10 14:25:04 | LOOT OCR elixir raw=419 855 parsed=419855
+2026-11-10 14:25:04 | LOOT DECISION SKIP OR: tidak ada resource yang memenuhi batas
+2026-11-10 14:25:04 | Loot tidak sesuai -> Next
+2026-11-10 14:25:06 | STATE UNKNOWN
+2026-11-10 14:25:08 | UNKNOWN CHECK 3 timer=s'bartyih:• 285 right=Next 11700
+2026-11-10 14:25:16 | UNKNOWN CHECK 10 timer=9Ä'BBabt;le *'20S right=Next 11700
+2026-11-10 14:25:17 | STATE UNKNOWN
+2026-11-10 14:25:27 | RECOVERY PASSIVE: UNKNOWN 20 kali; tidak klik, lanjut deteksi
+2026-11-10 14:25:27 | Mencari ulang tampilan game (UNKNOWN 20); F2 untuk stop
+2026-11-10 14:25:29 | STATE UNKNOWN
+2026-11-10 14:25:48 | RECOVERY PASSIVE: UNKNOWN 30 kali; tidak klik, lanjut deteksi
+2026-11-10 14:25:48 | Mencari ulang tampilan game (UNKNOWN 30); F2 untuk stop
+2026-11-10 14:25:50 | STATE UNKNOWN
+2026-11-10 14:26:10 | STATE UNKNOWN
+2026-11-10 14:26:31 | STATE UNKNOWN
+2026-11-10 14:26:49 | RECOVERY PASSIVE: UNKNOWN 60 kali; tidak klik, lanjut deteksi
+2026-11-10 14:26:49 | Mencari ulang tampilan game (UNKNOWN 60); F2 untuk stop
+2026-11-10 14:26:51 | STATE UNKNOWN
+2026-11-10 14:27:12 | STATE UNKNOWN
+2026-11-10 14:27:32 | STATE UNKNOWN
+2026-11-10 14:27:51 | RECOVERY PASSIVE: UNKNOWN 90 kali; tidak klik, lanjut deteksi
+2026-11-10 14:27:51 | Mencari ulang tampilan game (UNKNOWN 90); F2 untuk stop
+2026-11-10 14:27:53 | STATE UNKNOWN
+2026-11-10 14:28:13 | STATE UNKNOWN
+2026-11-10 14:28:34 | STATE UNKNOWN
+2026-11-10 14:28:40 | STATE RESULT
+2026-11-10 14:28:40 | Return Home
+2026-11-10 14:28:43 | RESULT -> VILLAGE confirmed (2 checks)
+2026-11-10 14:28:44 | STATE VILLAGE
+2026-11-10 14:28:44 | Desa -> Battle
+2026-11-10 14:28:46 | STATE MATCH
+2026-11-10 14:28:46 | MATCH CONFIRMED: visual=1
+2026-11-10 14:28:46 | Multiplayer -> Find a Match
+2026-11-10 14:28:48 | STATE ARMY
+2026-11-10 14:28:48 | My Army -> Attack
+2026-11-10 14:28:50 | STATE UNKNOWN
+2026-11-10 14:28:51 | STATE PREVIEW
+2026-11-10 14:28:51 | LOOT OCR gold raw=iso 429 parsed=429
+2026-11-10 14:28:51 | LOOT OCR gold raw=iso 429 parsed=429
+2026-11-10 14:28:51 | LOOT OCR elixir raw=953' parsed=953
+2026-11-10 14:28:52 | LOOT OCR elixir raw=953' parsed=953
+2026-11-10 14:28:52 | LOOT DECISION SKIP OR: tidak ada resource yang memenuhi batas
+2026-11-10 14:28:52 | Loot tidak sesuai -> Next
+2026-11-10 14:28:54 | STATE UNKNOWN
+2026-11-10 14:28:55 | STATE PREVIEW
+2026-11-10 14:28:55 | LOOT OCR gold raw=923 893 parsed=923893
+2026-11-10 14:28:55 | LOOT OCR gold raw=923 893 parsed=923893
+2026-11-10 14:28:55 | LOOT DECISION MATCH gold OR: 923893 >= 800000
+2026-11-10 14:28:55 | Loot sesuai -> jalankan profil
+2026-11-10 14:28:55 | Langkah 1/24: 1 [deploy]
+2026-11-10 14:28:57 | Langkah 2/24: 1 [deploy]
+2026-11-10 14:28:59 | Langkah 3/24: 1 [deploy]
+2026-11-10 14:29:01 | Langkah 4/24: 1 [deploy]
+2026-11-10 14:29:03 | Langkah 5/24: 1 [deploy]
+2026-11-10 14:29:04 | Langkah 6/24: 2 [deploy]
+2026-11-10 14:29:06 | Langkah 7/24: 2 [deploy]
+2026-11-10 14:29:08 | Langkah 8/24: 2 [deploy]
+2026-11-10 14:29:10 | Langkah 9/24: 2 [deploy]
+2026-11-10 14:29:11 | Langkah 10/24: q [deploy]
+2026-11-10 14:29:12 | Langkah 11/24: w [deploy]
+2026-11-10 14:29:13 | Langkah 12/24: e [deploy]
+2026-11-10 14:29:13 | Langkah 13/24: r [deploy]
+2026-11-10 14:29:14 | Langkah 14/24: a [deploy]
+2026-11-10 14:29:15 | Langkah 15/24: a [deploy]
+2026-11-10 14:29:15 | Langkah 16/24: a [deploy]
+2026-11-10 14:29:16 | Langkah 17/24: a [deploy]
+2026-11-10 14:29:17 | Langkah 18/24: a [deploy]
+2026-11-10 14:29:17 | Langkah 19/24: a [deploy]
+2026-11-10 14:29:18 | Langkah 20/24: a [deploy]
+2026-11-10 14:29:19 | Langkah 21/24: a [deploy]
+2026-11-10 14:29:19 | Langkah 22/24: a [deploy]
+2026-11-10 14:29:20 | Langkah 23/24: a [deploy]
+2026-11-10 14:29:21 | Langkah 24/24: a [deploy]
+2026-11-10 14:29:21 | Menunggu hasil; tidak deploy lagi saat ACTIVE
+2026-11-10 14:29:32 | RESULT WAIT: green=0 timer=•Babbleendsjh: 2M ess
+2026-11-10 14:29:42 | RESULT WAIT: green=0 timer=•Babbleendsjh: 2MA4S
+2026-11-10 14:29:51 | RESULT DETECTED OCR / GREEN BUTTON
+2026-11-10 14:29:51 | Hasil terdeteksi: Return Home
+2026-11-10 14:29:54 | RESULT -> VILLAGE confirmed (2 checks)
+2026-11-10 14:29:55 | STATE VILLAGE
+2026-11-10 14:29:55 | Desa -> Battle
+2026-11-10 14:29:56 | STATE MATCH
+2026-11-10 14:29:56 | MATCH CONFIRMED: visual=1
+2026-11-10 14:29:56 | Multiplayer -> Find a Match
+2026-11-10 14:29:58 | STATE ARMY
+2026-11-10 14:29:58 | My Army -> Attack
+2026-11-10 14:30:01 | STATE UNKNOWN
+2026-11-10 14:30:03 | UNKNOWN CHECK 3 timer=Babble sbarbSin: .27s right=Next 11700
+2026-11-10 14:30:05 | STATE PREVIEW
+2026-11-10 14:30:05 | LOOT OCR gold raw=) 552 parsed=552
+2026-11-10 14:30:05 | LOOT OCR gold raw=551 552 parsed=551552
+2026-11-10 14:30:05 | LOOT UNSTABLE gold first=552 second=551552
+2026-11-10 14:30:05 | LOOT OCR elixir raw=sss fallback=388 669 parsed=388669
+2026-11-10 14:30:06 | LOOT OCR elixir raw=*'88 sss parsed=88
+2026-11-10 14:30:06 | LOOT UNSTABLE elixir first=388669 second=88
+2026-11-10 14:30:06 | LOOT DECISION INVALID/UNCERTAIN OR gold=-1 elixir=-1 dark=-1
+2026-11-10 14:30:06 | LOOT INVALID: baca ulang, tidak berhenti
+2026-11-10 14:30:06 | LOOT OCR gold raw=) 552 parsed=552
+2026-11-10 14:30:07 | LOOT OCR gold raw=) 551 552 parsed=551552
+2026-11-10 14:30:07 | LOOT UNSTABLE gold first=552 second=551552
+2026-11-10 14:30:07 | LOOT OCR elixir raw=sss fallback=388 669 parsed=388669
+2026-11-10 14:30:07 | LOOT OCR elixir raw=669 parsed=669
+2026-11-10 14:30:07 | LOOT UNSTABLE elixir first=388669 second=669
+2026-11-10 14:30:07 | LOOT DECISION INVALID/UNCERTAIN OR gold=-1 elixir=-1 dark=-1
+2026-11-10 14:30:07 | OCR belum pasti; menunggu state valid
+2026-11-10 14:30:07 | STATE UNKNOWN
+2026-11-10 14:30:10 | UNKNOWN CHECK 3 timer=Babble sbarbSin: right=Next 1700 e
+2026-11-10 14:30:17 | STATE PREVIEW
+2026-11-10 14:30:17 | LOOT OCR gold raw=) 552 parsed=552
+2026-11-10 14:30:17 | LOOT OCR gold raw=) 552 parsed=552
+2026-11-10 14:30:17 | LOOT OCR elixir raw=.'88 sss parsed=88
+2026-11-10 14:30:18 | LOOT OCR elixir raw=*'88 sss parsed=88
+2026-11-10 14:30:18 | LOOT DECISION SKIP OR: tidak ada resource yang memenuhi batas
+2026-11-10 14:30:18 | Loot tidak sesuai -> Next
+2026-11-10 14:30:20 | STATE UNKNOWN
+2026-11-10 14:30:21 | STATE PREVIEW
+2026-11-10 14:30:21 | LOOT OCR gold raw=197 147 parsed=197147
+2026-11-10 14:30:21 | LOOT OCR gold raw=197 147 parsed=197147
+2026-11-10 14:30:21 | LOOT OCR elixir raw=125 820 parsed=125820
+2026-11-10 14:30:22 | LOOT OCR elixir raw=125 820 parsed=125820
+2026-11-10 14:30:22 | LOOT DECISION SKIP OR: tidak ada resource yang memenuhi batas
+2026-11-10 14:30:22 | Loot tidak sesuai -> Next
+2026-11-10 14:30:24 | STATE UNKNOWN
+2026-11-10 14:30:26 | UNKNOWN CHECK 3 timer=285 right=Next 11700
+2026-11-10 14:30:34 | UNKNOWN CHECK 10 timer=BabbléiSbarbs in:;' 20s right=Next 11700
+2026-11-10 14:30:35 | STATE UNKNOWN
+2026-11-10 14:30:45 | RECOVERY PASSIVE: UNKNOWN 20 kali; tidak klik, lanjut deteksi
+2026-11-10 14:30:45 | Mencari ulang tampilan game (UNKNOWN 20); F2 untuk stop
+2026-11-10 14:30:47 | STATE UNKNOWN
+2026-11-10 14:31:05 | RECOVERY PASSIVE: UNKNOWN 30 kali; tidak klik, lanjut deteksi
+2026-11-10 14:31:05 | Mencari ulang tampilan game (UNKNOWN 30); F2 untuk stop
+2026-11-10 14:31:07 | STATE UNKNOWN
+2026-11-10 14:31:28 | STATE ACTIVE
+2026-11-10 14:31:28 | Serangan sedang berlangsung, tunggu hasil
+2026-11-10 14:31:38 | RESULT WAIT: green=0 timer=Bäbblé.ends in: -Ct.
+2026-11-10 14:31:49 | RESULT WAIT: green=0 timer=Battle.etids in: -Ct.
+2026-11-10 14:31:59 | RESULT WAIT: green=0 timer=Bäbblé.ends in: -Ct.
+2026-11-10 14:32:10 | RESULT WAIT: green=0 timer=Bäbblé.ends in: -Ct.
+2026-11-10 14:32:20 | RESULT WAIT: green=0 timer=Bäbblé.etids in: -Ct.
+2026-11-10 14:32:30 | RESULT WAIT: green=0 timer=Bäbblé.ends in: -Ct. ,e1MQ24S
+2026-11-10 14:32:41 | RESULT WAIT: green=0 timer=Bäbblé.ends in: -Ct.
+2026-11-10 14:32:51 | RESULT WAIT: green=0 timer=Battle ends in: 3s
+2026-11-10 14:33:02 | RESULT WAIT: green=0 timer=Bäbblé.etids in: -Ct.
+2026-11-10 14:33:12 | RESULT WAIT: green=0 timer=Bäbblé.etids in: -Ct. •425
+2026-11-10 14:33:23 | RESULT WAIT: green=0 timer=Bäbblé.etids in: -Ct. •31s
+2026-11-10 14:33:33 | RESULT WAIT: green=0 timer=Bäbblé.etids in: -Ct.
+2026-11-10 14:33:44 | RESULT WAIT: green=0 timer=
+2026-11-10 14:33:54 | RESULT WAIT: green=0 timer=Bäbblé.etids in: -Ct.
+2026-11-10 14:33:57 | RESULT DETECTED OCR / GREEN BUTTON
+2026-11-10 14:33:57 | Hasil terdeteksi: Return Home
+2026-11-10 14:34:00 | RESULT -> VILLAGE confirmed (2 checks)
+2026-11-10 14:34:01 | STATE VILLAGE
+2026-11-10 14:34:01 | Desa -> Battle
+2026-11-10 14:34:02 | STATE MATCH
+2026-11-10 14:34:03 | MATCH CONFIRMED: visual=1
+2026-11-10 14:34:03 | Multiplayer -> Find a Match
+2026-11-10 14:34:04 | STATE ARMY
+2026-11-10 14:34:04 | My Army -> Attack
+2026-11-10 14:34:07 | STATE UNKNOWN
+2026-11-10 14:34:09 | UNKNOWN CHECK 3 timer=Babbie:sbares inie 285 right=0 11700
+2026-11-10 14:34:13 | STATE PREVIEW
+2026-11-10 14:34:13 | LOOT OCR gold raw=276 72B parsed=27672
+2026-11-10 14:34:13 | LOOT OCR gold raw=276 72B parsed=27672
+2026-11-10 14:34:13 | LOOT OCR elixir raw=525'S34 parsed=52534
+2026-11-10 14:34:14 | LOOT OCR elixir raw=525'S34 parsed=52534
+2026-11-10 14:34:14 | LOOT DECISION SKIP OR: tidak ada resource yang memenuhi batas
+2026-11-10 14:34:14 | Loot tidak sesuai -> Next
+2026-11-10 14:34:16 | STATE UNKNOWN
+2026-11-10 14:34:18 | UNKNOWN CHECK 3 timer= right=11700
+2026-11-10 14:34:26 | UNKNOWN CHECK 10 timer=Babbletsbarts S21se right=11700
+2026-11-10 14:34:27 | STATE UNKNOWN
+2026-11-10 14:34:37 | RECOVERY PASSIVE: UNKNOWN 20 kali; tidak klik, lanjut deteksi
+2026-11-10 14:34:37 | Mencari ulang tampilan game (UNKNOWN 20); F2 untuk stop
+2026-11-10 14:34:39 | STATE UNKNOWN
+2026-11-10 14:34:53 | STATE VILLAGE
+2026-11-10 14:34:53 | Desa -> Battle
+2026-11-10 14:34:55 | STATE MATCH
+2026-11-10 14:34:55 | MATCH CONFIRMED: visual=1
+2026-11-10 14:34:55 | Multiplayer -> Find a Match
+2026-11-10 14:34:56 | STATE ARMY
+2026-11-10 14:34:56 | My Army -> Attack
+2026-11-10 14:34:59 | STATE PREVIEW
+2026-11-10 14:34:59 | LOOT OCR gold raw=740 220 parsed=740220
+2026-11-10 14:34:59 | LOOT OCR gold raw=740 220 parsed=740220
+2026-11-10 14:34:59 | LOOT OCR elixir raw=88 879 parsed=88879
+2026-11-10 14:35:00 | LOOT OCR elixir raw=88 879 parsed=88879
+2026-11-10 14:35:00 | LOOT DECISION SKIP OR: tidak ada resource yang memenuhi batas
+2026-11-10 14:35:00 | Loot tidak sesuai -> Next
+2026-11-10 14:35:02 | STATE UNKNOWN
+2026-11-10 14:35:03 | STATE PREVIEW
+2026-11-10 14:35:03 | LOOT OCR gold raw=296 330 parsed=296330
+2026-11-10 14:35:03 | LOOT OCR gold raw=296 330 parsed=296330
+2026-11-10 14:35:03 | LOOT OCR elixir raw=268 640 parsed=268640
+2026-11-10 14:35:03 | LOOT OCR elixir raw=268 640 parsed=268640
+2026-11-10 14:35:03 | LOOT DECISION SKIP OR: tidak ada resource yang memenuhi batas
+2026-11-10 14:35:03 | Loot tidak sesuai -> Next
+2026-11-10 14:35:05 | STATE PREVIEW
+2026-11-10 14:35:05 | LOOT OCR gold raw=74 671 parsed=74671
+2026-11-10 14:35:06 | LOOT OCR gold raw=74 671 parsed=74671
+2026-11-10 14:35:06 | LOOT OCR elixir raw=74 299 parsed=74299
+2026-11-10 14:35:06 | LOOT OCR elixir raw=74 299 parsed=74299
+2026-11-10 14:35:06 | LOOT DECISION SKIP OR: tidak ada resource yang memenuhi batas
+2026-11-10 14:35:06 | Loot tidak sesuai -> Next
+2026-11-10 14:35:08 | STATE PREVIEW
+2026-11-10 14:35:08 | LOOT OCR gold raw=) 640 533 parsed=640533
+2026-11-10 14:35:08 | LOOT OCR gold raw=640 533 parsed=640533
+2026-11-10 14:35:08 | LOOT OCR elixir raw=soo parsed=0
+2026-11-10 14:35:09 | LOOT OCR elixir raw=soo parsed=0
+2026-11-10 14:35:09 | LOOT DECISION SKIP OR: tidak ada resource yang memenuhi batas
+2026-11-10 14:35:09 | Loot tidak sesuai -> Next
+2026-11-10 14:35:11 | STATE UNKNOWN
+2026-11-10 14:35:13 | STATE PREVIEW
+2026-11-10 14:35:13 | LOOT OCR gold raw=241 503M parsed=241503
+2026-11-10 14:35:13 | LOOT OCR gold raw=241 503M parsed=241503
+2026-11-10 14:35:13 | LOOT OCR elixir raw=347 846 parsed=347846
+2026-11-10 14:35:14 | LOOT OCR elixir raw=347 846 parsed=347846
+2026-11-10 14:35:14 | LOOT DECISION SKIP OR: tidak ada resource yang memenuhi batas
+2026-11-10 14:35:14 | Loot tidak sesuai -> Next
+2026-11-10 14:35:16 | STATE UNKNOWN
+2026-11-10 14:35:17 | STATE PREVIEW
+2026-11-10 14:35:17 | LOOT OCR gold raw=778 83B parsed=77883
+2026-11-10 14:35:17 | LOOT OCR gold raw=778 83B parsed=77883
+2026-11-10 14:35:17 | LOOT OCR elixir raw=711 921 parsed=711921
+2026-11-10 14:35:17 | LOOT OCR elixir raw=711 921 parsed=711921
+2026-11-10 14:35:17 | LOOT DECISION SKIP OR: tidak ada resource yang memenuhi batas
+2026-11-10 14:35:17 | Loot tidak sesuai -> Next
+2026-11-10 14:35:20 | STATE UNKNOWN
+2026-11-10 14:35:22 | UNKNOWN CHECK 3 timer= right=Next 11700
+2026-11-10 14:35:31 | UNKNOWN CHECK 10 timer=Babble;sbårbsin•.!, right=Next 11700
+2026-11-10 14:35:32 | STATE UNKNOWN
+2026-11-10 14:35:39 | STATE PREVIEW
+2026-11-10 14:35:39 | LOOT OCR gold raw=2 469 990 parsed=2469990
+2026-11-10 14:35:39 | LOOT OCR gold raw=2 469 990 parsed=2469990
+2026-11-10 14:35:39 | LOOT DECISION MATCH gold OR: 2469990 >= 800000
+2026-11-10 14:35:39 | Loot sesuai -> jalankan profil
+2026-11-10 14:35:40 | Langkah 1/24: 1 [deploy]
+2026-11-10 14:35:41 | Langkah 2/24: 1 [deploy]
+2026-11-10 14:35:43 | Langkah 3/24: 1 [deploy]
+2026-11-10 14:35:45 | Langkah 4/24: 1 [deploy]
+2026-11-10 14:35:47 | Langkah 5/24: 1 [deploy]
+2026-11-10 14:35:49 | Langkah 6/24: 2 [deploy]
+2026-11-10 14:35:51 | Langkah 7/24: 2 [deploy]
+2026-11-10 14:35:52 | Langkah 8/24: 2 [deploy]
+2026-11-10 14:35:54 | Langkah 9/24: 2 [deploy]
+2026-11-10 14:35:56 | Langkah 10/24: q [deploy]
+2026-11-10 14:35:57 | Langkah 11/24: w [deploy]
+2026-11-10 14:35:57 | Langkah 12/24: e [deploy]
+2026-11-10 14:35:58 | Langkah 13/24: r [deploy]
+2026-11-10 14:35:58 | Langkah 14/24: a [deploy]
+2026-11-10 14:35:59 | Langkah 15/24: a [deploy]
+2026-11-10 14:36:00 | Langkah 16/24: a [deploy]
+2026-11-10 14:36:00 | Langkah 17/24: a [deploy]
+2026-11-10 14:36:01 | Langkah 18/24: a [deploy]
+2026-11-10 14:36:02 | Langkah 19/24: a [deploy]
+2026-11-10 14:36:02 | Langkah 20/24: a [deploy]
+2026-11-10 14:36:03 | Langkah 21/24: a [deploy]
+2026-11-10 14:36:04 | Langkah 22/24: a [deploy]
+2026-11-10 14:36:04 | Langkah 23/24: a [deploy]
+2026-11-10 14:36:05 | Langkah 24/24: a [deploy]
+2026-11-10 14:36:06 | Menunggu hasil; tidak deploy lagi saat ACTIVE
+2026-11-10 14:36:16 | RESULT WAIT: green=0 timer=BåbbIe.éridS',iifV,•,
+2026-11-10 14:36:27 | RESULT WAIT: green=0 timer=BåbbIe.éhdS',iifV,•,
+2026-11-10 14:36:30 | RESULT DETECTED OCR / GREEN BUTTON
+2026-11-10 14:36:30 | Hasil terdeteksi: Return Home
+2026-11-10 14:36:34 | RESULT -> VILLAGE confirmed (2 checks)
+2026-11-10 14:36:35 | STATE VILLAGE
+2026-11-10 14:36:35 | Desa -> Battle
+2026-11-10 14:36:37 | STATE MATCH
+2026-11-10 14:36:37 | MATCH CONFIRMED: visual=1
+2026-11-10 14:36:37 | Multiplayer -> Find a Match
+2026-11-10 14:36:38 | STATE ARMY
+2026-11-10 14:36:38 | My Army -> Attack
+2026-11-10 14:36:41 | STATE UNKNOWN
+2026-11-10 14:36:43 | UNKNOWN CHECK 3 timer=Bäbblesbarbsfin: right=Next 11700
+2026-11-10 14:36:47 | STATE PREVIEW
+2026-11-10 14:36:47 | LOOT OCR gold raw=) 333 536 parsed=333536
+2026-11-10 14:36:48 | LOOT OCR gold raw=) 333 536 parsed=333536
+2026-11-10 14:36:48 | LOOT OCR elixir raw=766 parsed=766
+2026-11-10 14:36:48 | LOOT OCR elixir raw=766 parsed=766
+2026-11-10 14:36:48 | LOOT DECISION SKIP OR: tidak ada resource yang memenuhi batas
+2026-11-10 14:36:48 | Loot tidak sesuai -> Next
+2026-11-10 14:36:50 | STATE PREVIEW
+2026-11-10 14:36:50 | LOOT OCR gold raw=333 parsed=333
+2026-11-10 14:36:50 | LOOT OCR gold raw=333 536 parsed=333536
+2026-11-10 14:36:50 | LOOT UNSTABLE gold first=333 second=333536
+2026-11-10 14:36:50 | LOOT OCR elixir raw= fallback=766 897, parsed=766897
+2026-11-10 14:36:51 | LOOT OCR elixir raw=766 parsed=766
+2026-11-10 14:36:51 | LOOT UNSTABLE elixir first=766897 second=766
+2026-11-10 14:36:51 | LOOT DECISION INVALID/UNCERTAIN OR gold=-1 elixir=-1 dark=-1
+2026-11-10 14:36:51 | LOOT INVALID: baca ulang, tidak berhenti
+2026-11-10 14:36:51 | LOOT OCR gold raw=) 333 536 parsed=333536
+2026-11-10 14:36:52 | LOOT OCR gold raw=) 333 536 parsed=333536
+2026-11-10 14:36:52 | LOOT OCR elixir raw=766 parsed=766
+2026-11-10 14:36:52 | LOOT OCR elixir raw=766 parsed=766
+2026-11-10 14:36:52 | LOOT DECISION SKIP OR: tidak ada resource yang memenuhi batas
+2026-11-10 14:36:52 | Loot tidak sesuai -> Next
+2026-11-10 14:36:54 | STATE UNKNOWN
+2026-11-10 14:36:56 | UNKNOWN CHECK 3 timer=3BäbbIe,sbåCbS in: right=Next 11700
+2026-11-10 14:37:00 | STATE PREVIEW
+2026-11-10 14:37:00 | LOOT OCR gold raw=544 77B parsed=54477
+2026-11-10 14:37:01 | LOOT OCR gold raw=544 77B parsed=54477
+2026-11-10 14:37:01 | LOOT OCR elixir raw=467 3B parsed=4673
+2026-11-10 14:37:01 | LOOT OCR elixir raw= fallback= parsed=-1
+2026-11-10 14:37:01 | LOOT UNSTABLE elixir first=4673 second=-1
+2026-11-10 14:37:01 | LOOT DECISION INVALID/UNCERTAIN OR gold=54477 elixir=-1 dark=-1
+2026-11-10 14:37:01 | LOOT INVALID: baca ulang, tidak berhenti
+2026-11-10 14:37:02 | LOOT OCR gold raw= fallback= parsed=-1
+2026-11-10 14:37:02 | LOOT OCR gold raw= fallback= parsed=-1
+2026-11-10 14:37:02 | LOOT UNSTABLE gold first=-1 second=-1
+2026-11-10 14:37:02 | LOOT OCR elixir raw= fallback= parsed=-1
+2026-11-10 14:37:02 | LOOT OCR elixir raw= fallback= parsed=-1
+2026-11-10 14:37:02 | LOOT UNSTABLE elixir first=-1 second=-1
+2026-11-10 14:37:02 | LOOT DECISION INVALID/UNCERTAIN OR gold=-1 elixir=-1 dark=-1
+2026-11-10 14:37:03 | OCR belum pasti; menunggu state valid
+2026-11-10 14:37:03 | STATE UNKNOWN
+2026-11-10 14:37:04 | STATE PREVIEW
+2026-11-10 14:37:04 | LOOT OCR gold raw=496 568* parsed=496568
+2026-11-10 14:37:04 | LOOT OCR gold raw=496 568* parsed=496568
+2026-11-10 14:37:04 | LOOT OCR elixir raw=179 582 parsed=179582
+2026-11-10 14:37:04 | LOOT OCR elixir raw=179 582 parsed=179582
+2026-11-10 14:37:04 | LOOT DECISION SKIP OR: tidak ada resource yang memenuhi batas
+2026-11-10 14:37:04 | Loot tidak sesuai -> Next
+2026-11-10 14:37:06 | STATE PREVIEW
+2026-11-10 14:37:06 | LOOT OCR gold raw=2 686 740 parsed=2686740
+2026-11-10 14:37:07 | LOOT OCR gold raw=2 686 740 parsed=2686740
+2026-11-10 14:37:07 | LOOT DECISION MATCH gold OR: 2686740 >= 800000
+2026-11-10 14:37:07 | Loot sesuai -> jalankan profil
+2026-11-10 14:37:07 | Langkah 1/24: 1 [deploy]
+2026-11-10 14:37:09 | Langkah 2/24: 1 [deploy]
+2026-11-10 14:37:10 | Langkah 3/24: 1 [deploy]
+2026-11-10 14:37:12 | Langkah 4/24: 1 [deploy]
+2026-11-10 14:37:14 | Langkah 5/24: 1 [deploy]
+2026-11-10 14:37:16 | Langkah 6/24: 2 [deploy]
+2026-11-10 14:37:18 | Langkah 7/24: 2 [deploy]
+2026-11-10 14:37:20 | Langkah 8/24: 2 [deploy]
+2026-11-10 14:37:21 | Langkah 9/24: 2 [deploy]
+2026-11-10 14:37:23 | Langkah 10/24: q [deploy]
+2026-11-10 14:37:24 | Langkah 11/24: w [deploy]
+2026-11-10 14:37:24 | Langkah 12/24: e [deploy]
+2026-11-10 14:37:25 | Langkah 13/24: r [deploy]
+2026-11-10 14:37:26 | Langkah 14/24: a [deploy]
+2026-11-10 14:37:26 | Langkah 15/24: a [deploy]
+2026-11-10 14:37:27 | Langkah 16/24: a [deploy]
+2026-11-10 14:37:28 | Langkah 17/24: a [deploy]
+2026-11-10 14:37:28 | Langkah 18/24: a [deploy]
+2026-11-10 14:37:29 | Langkah 19/24: a [deploy]
+2026-11-10 14:37:29 | Langkah 20/24: a [deploy]
+2026-11-10 14:37:30 | Langkah 21/24: a [deploy]
+2026-11-10 14:37:31 | Langkah 22/24: a [deploy]
+2026-11-10 14:37:31 | Langkah 23/24: a [deploy]
+2026-11-10 14:37:32 | Langkah 24/24: a [deploy]
+2026-11-10 14:37:33 | Menunggu hasil; tidak deploy lagi saat ACTIVE
+2026-11-10 14:37:43 | RESULT WAIT: green=0 timer=Babble ends tin: —2M 255
+2026-11-10 14:37:54 | RESULT WAIT: green=0 timer=Babble ends tin: 2W14S
+2026-11-10 14:38:04 | RESULT WAIT: green=0 timer=Babble ends tin: 2W4S
+2026-11-10 14:38:14 | RESULT WAIT: green=0 timer=Babble ends tin: 1M 535
+2026-11-10 14:38:24 | RESULT DETECTED OCR / GREEN BUTTON
+2026-11-10 14:38:24 | Hasil terdeteksi: Return Home
+2026-11-10 14:38:28 | RESULT -> VILLAGE confirmed (2 checks)
+2026-11-10 14:38:29 | STATE VILLAGE
+2026-11-10 14:38:29 | Desa -> Battle
+2026-11-10 14:38:30 | STATE MATCH
+2026-11-10 14:38:30 | MATCH CONFIRMED: visual=1
+2026-11-10 14:38:30 | Multiplayer -> Find a Match
+2026-11-10 14:38:32 | STATE ARMY
+2026-11-10 14:38:32 | My Army -> Attack
+2026-11-10 14:38:35 | STATE PREVIEW
+2026-11-10 14:38:35 | LOOT OCR gold raw=14B 006 parsed=14006
+2026-11-10 14:38:35 | LOOT OCR gold raw=148 006 parsed=148006
+2026-11-10 14:38:35 | LOOT UNSTABLE gold first=14006 second=148006
+2026-11-10 14:38:35 | LOOT OCR elixir raw=400 875 parsed=400875
+2026-11-10 14:38:35 | LOOT OCR elixir raw=400 875 parsed=400875
+2026-11-10 14:38:35 | LOOT DECISION INVALID/UNCERTAIN OR gold=-1 elixir=400875 dark=-1
+2026-11-10 14:38:35 | LOOT INVALID: baca ulang, tidak berhenti
+2026-11-10 14:38:36 | LOOT OCR gold raw=148 oos parsed=14800
+2026-11-10 14:38:36 | LOOT OCR gold raw=148 006 parsed=148006
+2026-11-10 14:38:36 | LOOT UNSTABLE gold first=14800 second=148006
+2026-11-10 14:38:36 | LOOT OCR elixir raw=400 875 parsed=400875
+2026-11-10 14:38:36 | LOOT OCR elixir raw=400 875 parsed=400875
+2026-11-10 14:38:36 | LOOT DECISION INVALID/UNCERTAIN OR gold=-1 elixir=400875 dark=-1
+2026-11-10 14:38:37 | LOOT INVALID 2x: PREVIEW terverifikasi, Next
+2026-11-10 14:38:37 | Loot tidak terbaca 2x; melewati lawan
+2026-11-10 14:38:38 | STATE UNKNOWN
+2026-11-10 14:38:41 | STATE PREVIEW
+2026-11-10 14:38:41 | LOOT OCR gold raw=813 321 parsed=813321
+2026-11-10 14:38:41 | LOOT OCR gold raw=813 321 parsed=813321
+2026-11-10 14:38:41 | LOOT DECISION MATCH gold OR: 813321 >= 800000
+2026-11-10 14:38:41 | Loot sesuai -> jalankan profil
+2026-11-10 14:38:41 | Langkah 1/24: 1 [deploy]
+2026-11-10 14:38:43 | Langkah 2/24: 1 [deploy]
+2026-11-10 14:38:45 | Langkah 3/24: 1 [deploy]
+2026-11-10 14:38:46 | Langkah 4/24: 1 [deploy]
+2026-11-10 14:38:48 | Langkah 5/24: 1 [deploy]
+2026-11-10 14:38:50 | Langkah 6/24: 2 [deploy]
+2026-11-10 14:38:52 | Langkah 7/24: 2 [deploy]
+2026-11-10 14:38:54 | Langkah 8/24: 2 [deploy]
+2026-11-10 14:38:56 | Langkah 9/24: 2 [deploy]
+2026-11-10 14:38:57 | Langkah 10/24: q [deploy]
+2026-11-10 14:38:58 | Langkah 11/24: w [deploy]
+2026-11-10 14:38:58 | Langkah 12/24: e [deploy]
+2026-11-10 14:38:59 | Langkah 13/24: r [deploy]
+2026-11-10 14:39:00 | Langkah 14/24: a [deploy]
+2026-11-10 14:39:00 | Langkah 15/24: a [deploy]
+2026-11-10 14:39:01 | Langkah 16/24: a [deploy]
+2026-11-10 14:39:02 | Langkah 17/24: a [deploy]
+2026-11-10 14:39:02 | Langkah 18/24: a [deploy]
+2026-11-10 14:39:03 | Langkah 19/24: a [deploy]
+2026-11-10 14:39:04 | Langkah 20/24: a [deploy]
+2026-11-10 14:39:04 | Langkah 21/24: a [deploy]
+2026-11-10 14:39:05 | Langkah 22/24: a [deploy]
+2026-11-10 14:39:05 | Langkah 23/24: a [deploy]
+2026-11-10 14:39:06 | Langkah 24/24: a [deploy]
+2026-11-10 14:39:07 | Menunggu hasil; tidak deploy lagi saat ACTIVE
+2026-11-10 14:39:17 | RESULT WAIT: green=0 timer=Babble ends in;b 2M 255
+2026-11-10 14:39:28 | RESULT WAIT: green=0 timer=Babble ends in;b 2M 14S
+2026-11-10 14:39:38 | RESULT WAIT: green=0 timer=Babble ends in;b •2M 4S
+2026-11-10 14:39:48 | RESULT WAIT: green=0 timer=Babble ends in;b 1M 545
+2026-11-10 14:39:59 | RESULT WAIT: green=0 timer=Babble ends in;b 1M 435
+2026-11-10 14:40:09 | RESULT WAIT: green=0 timer=Babble ends in;b 335
+2026-11-10 14:40:15 | RESULT DETECTED OCR / GREEN BUTTON
+2026-11-10 14:40:15 | Hasil terdeteksi: Return Home
+2026-11-10 14:40:19 | RESULT -> VILLAGE confirmed (2 checks)
+2026-11-10 14:40:19 | STATE VILLAGE
+2026-11-10 14:40:19 | Desa -> Battle
+2026-11-10 14:40:21 | STATE MATCH
+2026-11-10 14:40:21 | MATCH CONFIRMED: visual=1
+2026-11-10 14:40:21 | Multiplayer -> Find a Match
+2026-11-10 14:40:23 | STATE ARMY
+2026-11-10 14:40:23 | My Army -> Attack
+2026-11-10 14:40:25 | STATE UNKNOWN
+2026-11-10 14:40:26 | STATE PREVIEW
+2026-11-10 14:40:26 | LOOT OCR gold raw=2 714 300 parsed=2714300
+2026-11-10 14:40:26 | LOOT OCR gold raw=2 714 300 parsed=2714300
+2026-11-10 14:40:26 | LOOT DECISION MATCH gold OR: 2714300 >= 800000
+2026-11-10 14:40:26 | Loot sesuai -> jalankan profil
+2026-11-10 14:40:26 | Langkah 1/24: 1 [deploy]
+2026-11-10 14:40:28 | Langkah 2/24: 1 [deploy]
+2026-11-10 14:40:30 | Langkah 3/24: 1 [deploy]
+2026-11-10 14:40:32 | Langkah 4/24: 1 [deploy]
+2026-11-10 14:40:34 | Langkah 5/24: 1 [deploy]
+2026-11-10 14:40:36 | Langkah 6/24: 2 [deploy]
+2026-11-10 14:40:38 | Langkah 7/24: 2 [deploy]
+2026-11-10 14:40:39 | Langkah 8/24: 2 [deploy]
+2026-11-10 14:40:41 | Langkah 9/24: 2 [deploy]
+2026-11-10 14:40:43 | Langkah 10/24: q [deploy]
+2026-11-10 14:40:43 | Langkah 11/24: w [deploy]
+2026-11-10 14:40:44 | Langkah 12/24: e [deploy]
+2026-11-10 14:40:45 | Langkah 13/24: r [deploy]
+2026-11-10 14:40:45 | Langkah 14/24: a [deploy]
+2026-11-10 14:40:46 | Langkah 15/24: a [deploy]
+2026-11-10 14:40:47 | Langkah 16/24: a [deploy]
+2026-11-10 14:40:47 | Langkah 17/24: a [deploy]
+2026-11-10 14:40:48 | Langkah 18/24: a [deploy]
+2026-11-10 14:40:49 | Langkah 19/24: a [deploy]
+2026-11-10 14:40:49 | Langkah 20/24: a [deploy]
+2026-11-10 14:40:50 | Langkah 21/24: a [deploy]
+2026-11-10 14:40:51 | Langkah 22/24: a [deploy]
+2026-11-10 14:40:51 | Langkah 23/24: a [deploy]
+2026-11-10 14:40:52 | Langkah 24/24: a [deploy]
+2026-11-10 14:40:52 | Menunggu hasil; tidak deploy lagi saat ACTIVE
+2026-11-10 14:41:03 | RESULT WAIT: green=0 timer=Babble-ends,in: 2M 255
+2026-11-10 14:41:13 | RESULT WAIT: green=0 timer=Babble ends in: 2M 14S
+2026-11-10 14:41:24 | RESULT WAIT: green=0 timer=Babble ends in: 2M 4S
+2026-11-10 14:41:34 | RESULT DETECTED OCR / GREEN BUTTON
+2026-11-10 14:41:34 | Hasil terdeteksi: Return Home
+2026-11-10 14:41:38 | RESULT -> VILLAGE confirmed (2 checks)
+2026-11-10 14:41:39 | STATE VILLAGE
+2026-11-10 14:41:39 | Desa -> Battle
+2026-11-10 14:41:41 | STATE MATCH
+2026-11-10 14:41:41 | MATCH CONFIRMED: visual=1
+2026-11-10 14:41:41 | Multiplayer -> Find a Match
+2026-11-10 14:41:42 | STATE ARMY
+2026-11-10 14:41:42 | My Army -> Attack
+2026-11-10 14:41:45 | STATE UNKNOWN
+2026-11-10 14:41:47 | STATE PREVIEW
+2026-11-10 14:41:47 | LOOT OCR gold raw=323 007 parsed=323007
+2026-11-10 14:41:47 | LOOT OCR gold raw=323 007 parsed=323007
+2026-11-10 14:41:47 | LOOT OCR elixir raw=503 635 parsed=503635
+2026-11-10 14:41:47 | LOOT OCR elixir raw=503 635 parsed=503635
+2026-11-10 14:41:47 | LOOT DECISION SKIP OR: tidak ada resource yang memenuhi batas
+2026-11-10 14:41:47 | Loot tidak sesuai -> Next
+2026-11-10 14:41:50 | STATE UNKNOWN
+2026-11-10 14:41:52 | UNKNOWN CHECK 3 timer=Babblesbaöbs ih'.• right=11700
+2026-11-10 14:42:00 | UNKNOWN CHECK 10 timer=Babblesbaöbs in: æos right=11700
+2026-11-10 14:42:01 | STATE UNKNOWN
+2026-11-10 14:42:10 | RECOVERY PASSIVE: UNKNOWN 20 kali; tidak klik, lanjut deteksi
+2026-11-10 14:42:10 | Mencari ulang tampilan game (UNKNOWN 20); F2 untuk stop
+2026-11-10 14:42:13 | STATE UNKNOWN
+2026-11-10 14:42:17 | STATE PREVIEW
+2026-11-10 14:42:17 | LOOT OCR gold raw=488 895 parsed=488895
+2026-11-10 14:42:17 | LOOT OCR gold raw=488 895 parsed=488895
+2026-11-10 14:42:17 | LOOT OCR elixir raw=622 315B parsed=622315
+2026-11-10 14:42:17 | LOOT OCR elixir raw=622 315 parsed=622315
+2026-11-10 14:42:17 | LOOT DECISION SKIP OR: tidak ada resource yang memenuhi batas
+2026-11-10 14:42:17 | Loot tidak sesuai -> Next
+2026-11-10 14:42:19 | STATE ACTIVE
+2026-11-10 14:42:19 | Serangan sedang berlangsung, tunggu hasil
+2026-11-10 14:42:30 | RESULT WAIT: green=0 timer=
+2026-11-10 14:42:37 | Berhenti
+2026-11-10 14:42:37 | Berjalan
+2026-11-10 14:42:37 | STATE VILLAGE
+2026-11-10 14:42:37 | Desa -> Battle
+2026-11-10 14:42:39 | STATE MATCH
+2026-11-10 14:42:39 | MATCH CONFIRMED: visual=1
+2026-11-10 14:42:39 | Multiplayer -> Find a Match
+2026-11-10 14:42:41 | STATE ARMY
+2026-11-10 14:42:41 | My Army -> Attack
+2026-11-10 14:42:43 | STATE UNKNOWN
+2026-11-10 14:42:44 | STATE PREVIEW
+2026-11-10 14:42:44 | LOOT OCR gold raw=626-858B, parsed=626858
+2026-11-10 14:42:45 | LOOT OCR gold raw=626-858B, parsed=626858
+2026-11-10 14:42:45 | LOOT OCR elixir raw=463 parsed=463
+2026-11-10 14:42:45 | LOOT OCR elixir raw=463 parsed=463
+2026-11-10 14:42:45 | LOOT DECISION SKIP OR: tidak ada resource yang memenuhi batas
+2026-11-10 14:42:45 | Loot tidak sesuai -> Next
+2026-11-10 14:42:47 | STATE UNKNOWN
+2026-11-10 14:42:49 | UNKNOWN CHECK 3 timer=Babblesbarbs in: 285 right=Next 11700
+2026-11-10 14:42:57 | UNKNOWN CHECK 10 timer=Babblestarbs in: 20s right=Next 11700
+2026-11-10 14:42:58 | STATE UNKNOWN
+2026-11-10 14:43:02 | STATE PREVIEW
+2026-11-10 14:43:02 | LOOT OCR gold raw=68 18B parsed=6818
+2026-11-10 14:43:03 | LOOT OCR gold raw=68 18B parsed=6818
+2026-11-10 14:43:03 | LOOT OCR elixir raw=659 parsed=659
+2026-11-10 14:43:03 | LOOT OCR elixir raw=659 parsed=659
+2026-11-10 14:43:03 | LOOT DECISION SKIP OR: tidak ada resource yang memenuhi batas
+2026-11-10 14:43:03 | Loot tidak sesuai -> Next
+2026-11-10 14:43:05 | STATE UNKNOWN
+2026-11-10 14:43:07 | STATE PREVIEW
+2026-11-10 14:43:07 | LOOT OCR gold raw=) 660 parsed=660
+2026-11-10 14:43:07 | LOOT OCR gold raw=) 660 parsed=660
+2026-11-10 14:43:07 | LOOT OCR elixir raw=341 292 parsed=341292
+2026-11-10 14:43:08 | LOOT OCR elixir raw=341 292 parsed=341292
+2026-11-10 14:43:08 | LOOT DECISION SKIP OR: tidak ada resource yang memenuhi batas
+2026-11-10 14:43:08 | Loot tidak sesuai -> Next
+2026-11-10 14:43:10 | STATE UNKNOWN
+2026-11-10 14:43:12 | UNKNOWN CHECK 3 timer= right=Next 11700
+2026-11-10 14:43:20 | UNKNOWN CHECK 10 timer= right=Next 11700
+2026-11-10 14:43:21 | STATE UNKNOWN
+2026-11-10 14:43:31 | RECOVERY PASSIVE: UNKNOWN 20 kali; tidak klik, lanjut deteksi
+2026-11-10 14:43:31 | Mencari ulang tampilan game (UNKNOWN 20); F2 untuk stop
+2026-11-10 14:43:33 | STATE UNKNOWN
+2026-11-10 14:43:51 | STATE ACTIVE
+2026-11-10 14:43:51 | Serangan sedang berlangsung, tunggu hasil
+2026-11-10 14:43:55 | Berhenti
+2026-11-10 14:43:56 | Berjalan
+2026-11-10 14:43:56 | STATE UNKNOWN
+2026-11-10 14:43:58 | UNKNOWN CHECK 3 timer=2M right=OveRaII DaMage
+2026-11-10 14:44:01 | STATE RESULT
+2026-11-10 14:44:01 | Return Home
+2026-11-10 14:44:06 | RESULT -> VILLAGE confirmed (2 checks)
+2026-11-10 14:44:07 | STATE VILLAGE
+2026-11-10 14:44:07 | Desa -> Battle
+2026-11-10 14:44:09 | STATE MATCH
+2026-11-10 14:44:09 | MATCH CONFIRMED: visual=1
+2026-11-10 14:44:09 | Multiplayer -> Find a Match
+2026-11-10 14:44:10 | STATE ARMY
+2026-11-10 14:44:10 | My Army -> Attack
+2026-11-10 14:44:13 | STATE UNKNOWN
+2026-11-10 14:44:14 | STATE PREVIEW
+2026-11-10 14:44:14 | LOOT OCR gold raw=1 593 465 parsed=1593465
+2026-11-10 14:44:14 | LOOT OCR gold raw=1 593 465 parsed=1593465
+2026-11-10 14:44:14 | LOOT DECISION MATCH gold OR: 1593465 >= 800000
+2026-11-10 14:44:14 | Loot sesuai -> jalankan profil
+2026-11-10 14:44:14 | Langkah 1/24: 1 [deploy]
+2026-11-10 14:44:16 | Langkah 2/24: 1 [deploy]
+2026-11-10 14:44:18 | Langkah 3/24: 1 [deploy]
+2026-11-10 14:44:20 | Langkah 4/24: 1 [deploy]
+2026-11-10 14:44:22 | Langkah 5/24: 1 [deploy]
+2026-11-10 14:44:24 | Langkah 6/24: 2 [deploy]
+2026-11-10 14:44:25 | Langkah 7/24: 2 [deploy]
+2026-11-10 14:44:27 | Langkah 8/24: 2 [deploy]
+2026-11-10 14:44:29 | Langkah 9/24: 2 [deploy]
+2026-11-10 14:44:31 | Langkah 10/24: q [deploy]
+2026-11-10 14:44:31 | Langkah 11/24: w [deploy]
+2026-11-10 14:44:32 | Langkah 12/24: e [deploy]
+2026-11-10 14:44:33 | Langkah 13/24: r [deploy]
+2026-11-10 14:44:33 | Langkah 14/24: a [deploy]
+2026-11-10 14:44:34 | Langkah 15/24: a [deploy]
+2026-11-10 14:44:34 | Langkah 16/24: a [deploy]
+2026-11-10 14:44:35 | Langkah 17/24: a [deploy]
+2026-11-10 14:44:36 | Langkah 18/24: a [deploy]
+2026-11-10 14:44:36 | Langkah 19/24: a [deploy]
+2026-11-10 14:44:37 | Langkah 20/24: a [deploy]
+2026-11-10 14:44:38 | Langkah 21/24: a [deploy]
+2026-11-10 14:44:38 | Langkah 22/24: a [deploy]
+2026-11-10 14:44:39 | Langkah 23/24: a [deploy]
+2026-11-10 14:44:40 | Langkah 24/24: a [deploy]
+2026-11-10 14:44:40 | Menunggu hasil; tidak deploy lagi saat ACTIVE
+2026-11-10 14:44:51 | RESULT WAIT: green=0 timer=2M*25so.
+2026-11-10 14:45:01 | RESULT WAIT: green=0 timer=2K 149
+2026-11-10 14:45:06 | RESULT DETECTED OCR / GREEN BUTTON
+2026-11-10 14:45:06 | Hasil terdeteksi: Return Home
+2026-11-10 14:45:10 | RESULT -> VILLAGE confirmed (2 checks)
+2026-11-10 14:45:10 | STATE VILLAGE
+2026-11-10 14:45:10 | Desa -> Battle
+2026-11-10 14:45:12 | STATE MATCH
+2026-11-10 14:45:12 | MATCH CONFIRMED: visual=1
+2026-11-10 14:45:12 | Multiplayer -> Find a Match
+2026-11-10 14:45:14 | STATE ARMY
+2026-11-10 14:45:14 | My Army -> Attack
+2026-11-10 14:45:16 | STATE UNKNOWN
+2026-11-10 14:45:17 | STATE PREVIEW
+2026-11-10 14:45:18 | LOOT OCR gold raw=456 461 parsed=456461
+2026-11-10 14:45:18 | LOOT OCR gold raw=456 461 parsed=456461
+2026-11-10 14:45:18 | LOOT OCR elixir raw=489 771 parsed=489771
+2026-11-10 14:45:18 | LOOT OCR elixir raw=489 771 parsed=489771
+2026-11-10 14:45:18 | LOOT DECISION SKIP OR: tidak ada resource yang memenuhi batas
+2026-11-10 14:45:18 | Loot tidak sesuai -> Next
+2026-11-10 14:45:20 | STATE UNKNOWN
+2026-11-10 14:45:21 | STATE PREVIEW
+2026-11-10 14:45:21 | LOOT OCR gold raw=883 636 parsed=883636
+2026-11-10 14:45:22 | LOOT OCR gold raw=883 636 parsed=883636
+2026-11-10 14:45:22 | LOOT DECISION MATCH gold OR: 883636 >= 800000
+2026-11-10 14:45:22 | Loot sesuai -> jalankan profil
+2026-11-10 14:45:22 | Langkah 1/24: 1 [deploy]
+2026-11-10 14:45:23 | Langkah 2/24: 1 [deploy]
+2026-11-10 14:45:25 | Langkah 3/24: 1 [deploy]
+2026-11-10 14:45:27 | Langkah 4/24: 1 [deploy]
+2026-11-10 14:45:29 | Langkah 5/24: 1 [deploy]
+2026-11-10 14:45:31 | Langkah 6/24: 2 [deploy]
+2026-11-10 14:45:33 | Langkah 7/24: 2 [deploy]
+2026-11-10 14:45:34 | Langkah 8/24: 2 [deploy]
+2026-11-10 14:45:36 | Langkah 9/24: 2 [deploy]
+2026-11-10 14:45:38 | Langkah 10/24: q [deploy]
+2026-11-10 14:45:39 | Langkah 11/24: w [deploy]
+2026-11-10 14:45:39 | Langkah 12/24: e [deploy]
+2026-11-10 14:45:40 | Langkah 13/24: r [deploy]
+2026-11-10 14:45:40 | Langkah 14/24: a [deploy]
+2026-11-10 14:45:41 | Langkah 15/24: a [deploy]
+2026-11-10 14:45:42 | Langkah 16/24: a [deploy]
+2026-11-10 14:45:42 | Langkah 17/24: a [deploy]
+2026-11-10 14:45:43 | Langkah 18/24: a [deploy]
+2026-11-10 14:45:44 | Langkah 19/24: a [deploy]
+2026-11-10 14:45:44 | Langkah 20/24: a [deploy]
+2026-11-10 14:45:45 | Langkah 21/24: a [deploy]
+2026-11-10 14:45:46 | Langkah 22/24: a [deploy]
+2026-11-10 14:45:46 | Langkah 23/24: a [deploy]
+2026-11-10 14:45:47 | Langkah 24/24: a [deploy]
+2026-11-10 14:45:48 | Menunggu hasil; tidak deploy lagi saat ACTIVE
+2026-11-10 14:45:58 | RESULT WAIT: green=0 timer='Babble 2M'J2Ss
+2026-11-10 14:46:08 | RESULT WAIT: green=0 timer=25 dBabbIéFendS1in: 2M 14S
+2026-11-10 14:46:17 | RESULT DETECTED OCR / GREEN BUTTON
+2026-11-10 14:46:17 | Hasil terdeteksi: Return Home
+2026-11-10 14:46:21 | RESULT -> VILLAGE confirmed (2 checks)
+2026-11-10 14:46:22 | STATE VILLAGE
+2026-11-10 14:46:22 | Desa -> Battle
+2026-11-10 14:46:23 | STATE MATCH
+2026-11-10 14:46:23 | MATCH CONFIRMED: visual=1
+2026-11-10 14:46:23 | Multiplayer -> Find a Match
+2026-11-10 14:46:25 | STATE ARMY
+2026-11-10 14:46:25 | My Army -> Attack
+2026-11-10 14:46:28 | STATE UNKNOWN
+2026-11-10 14:46:30 | UNKNOWN CHECK 3 timer=BabbléKSbaöbSin: right=11700
+2026-11-10 14:46:38 | UNKNOWN CHECK 10 timer=BabbléKSbafrbSin:, •zos right=11700
+2026-11-10 14:46:39 | STATE UNKNOWN
+2026-11-10 14:46:48 | RECOVERY PASSIVE: UNKNOWN 20 kali; tidak klik, lanjut deteksi
+2026-11-10 14:46:48 | Mencari ulang tampilan game (UNKNOWN 20); F2 untuk stop
+2026-11-10 14:46:51 | STATE UNKNOWN
+2026-11-10 14:47:09 | RECOVERY PASSIVE: UNKNOWN 30 kali; tidak klik, lanjut deteksi
+2026-11-10 14:47:09 | Mencari ulang tampilan game (UNKNOWN 30); F2 untuk stop
+2026-11-10 14:47:11 | STATE ACTIVE
+2026-11-10 14:47:11 | Serangan sedang berlangsung, tunggu hasil
+2026-11-10 14:47:21 | RESULT WAIT: green=0 timer=Babble erfdsji-i:; 2M
+2026-11-10 14:47:32 | RESULT WAIT: green=0 timer=Babble erfdsji-i:; 2M 265
+2026-11-10 14:47:42 | RESULT WAIT: green=0 timer=Battleterfdsji-i:; 2M
+2026-11-10 14:47:53 | RESULT WAIT: green=0 timer=Babbleaerjdsji-i:; 2M
+2026-11-10 14:48:03 | RESULT WAIT: green=0 timer=Battleterfdsji-i:; SSS
+2026-11-10 14:48:13 | RESULT WAIT: green=0 timer=Babblé(éhdsji-i:; "M 445
+2026-11-10 14:48:24 | RESULT WAIT: green=0 timer=Battleterjdsjn:; iMÄ34S
+2026-11-10 14:48:34 | RESULT WAIT: green=0 timer=Battleterfds 'iti:; 24S
+2026-11-10 14:48:44 | RESULT WAIT: green=0 timer=Battleterfdsji-i:;
+2026-11-10 14:48:55 | RESULT WAIT: green=0 timer=Babbleaerjdsji-i:;
+2026-11-10 14:49:05 | RESULT WAIT: green=0 timer=Battleterjdsji-i:; 535
+2026-11-10 14:49:16 | RESULT WAIT: green=0 timer=Battleterfdsji-i:;
+2026-11-10 14:49:26 | RESULT WAIT: green=0 timer=Babbleterjds 'iti:;
+2026-11-10 14:49:36 | RESULT WAIT: green=0 timer=Battleterjdsji-i:; 21s
+2026-11-10 14:49:47 | RESULT WAIT: green=0 timer=Battleterjdsji-i:;
+2026-11-10 14:49:57 | RESULT WAIT: green=0 timer=Battleterjds 'iti:;
+2026-11-10 14:50:01 | RESULT DETECTED OCR / GREEN BUTTON
+2026-11-10 14:50:01 | Hasil terdeteksi: Return Home
+2026-11-10 14:50:05 | RESULT -> VILLAGE confirmed (2 checks)
+2026-11-10 14:50:05 | STATE VILLAGE
+2026-11-10 14:50:05 | Desa -> Battle
+2026-11-10 14:50:07 | STATE MATCH
+2026-11-10 14:50:07 | MATCH CONFIRMED: visual=1
+2026-11-10 14:50:07 | Multiplayer -> Find a Match
+2026-11-10 14:50:09 | STATE ARMY
+2026-11-10 14:50:09 | My Army -> Attack
+2026-11-10 14:50:11 | STATE PREVIEW
+2026-11-10 14:50:11 | LOOT OCR gold raw=2 199 96B parsed=219996
+2026-11-10 14:50:11 | LOOT OCR gold raw=2 199 96B parsed=219996
+2026-11-10 14:50:11 | LOOT OCR elixir raw=2149 510 parsed=2149510
+2026-11-10 14:50:12 | LOOT OCR elixir raw=2149 510 parsed=2149510
+2026-11-10 14:50:12 | LOOT DECISION MATCH elixir OR: 2149510 >= 800000
+2026-11-10 14:50:12 | Loot sesuai -> jalankan profil
+2026-11-10 14:50:12 | Langkah 1/24: 1 [deploy]
+2026-11-10 14:50:14 | Langkah 2/24: 1 [deploy]
+2026-11-10 14:50:15 | Langkah 3/24: 1 [deploy]
+2026-11-10 14:50:17 | Langkah 4/24: 1 [deploy]
+2026-11-10 14:50:19 | Langkah 5/24: 1 [deploy]
+2026-11-10 14:50:21 | Langkah 6/24: 2 [deploy]
+2026-11-10 14:50:23 | Langkah 7/24: 2 [deploy]
+2026-11-10 14:50:25 | Langkah 8/24: 2 [deploy]
+2026-11-10 14:50:26 | Langkah 9/24: 2 [deploy]
+2026-11-10 14:50:28 | Langkah 10/24: q [deploy]
+2026-11-10 14:50:29 | Langkah 11/24: w [deploy]
+2026-11-10 14:50:29 | Langkah 12/24: e [deploy]
+2026-11-10 14:50:30 | Langkah 13/24: r [deploy]
+2026-11-10 14:50:31 | Langkah 14/24: a [deploy]
+2026-11-10 14:50:31 | Langkah 15/24: a [deploy]
+2026-11-10 14:50:32 | Langkah 16/24: a [deploy]
+2026-11-10 14:50:33 | Langkah 17/24: a [deploy]
+2026-11-10 14:50:33 | Langkah 18/24: a [deploy]
+2026-11-10 14:50:34 | Langkah 19/24: a [deploy]
+2026-11-10 14:50:34 | Langkah 20/24: a [deploy]
+2026-11-10 14:50:35 | Langkah 21/24: a [deploy]
+2026-11-10 14:50:36 | Langkah 22/24: a [deploy]
+2026-11-10 14:50:36 | Langkah 23/24: a [deploy]
+2026-11-10 14:50:37 | Langkah 24/24: a [deploy]
+2026-11-10 14:50:38 | Menunggu hasil; tidak deploy lagi saat ACTIVE
+2026-11-10 14:50:48 | RESULT WAIT: green=0 timer=Babble ends in:
+2026-11-10 14:50:58 | RESULT WAIT: green=0 timer=Battle ends.in•: «2M 14S
+2026-11-10 14:51:09 | RESULT WAIT: green=0 timer=Babble endé.in: 2M 4S
+2026-11-10 14:51:12 | RESULT DETECTED OCR / GREEN BUTTON
+2026-11-10 14:51:12 | Hasil terdeteksi: Return Home
+2026-11-10 14:51:16 | RESULT -> VILLAGE confirmed (2 checks)
+2026-11-10 14:51:17 | STATE VILLAGE
+2026-11-10 14:51:17 | Desa -> Battle
+2026-11-10 14:51:19 | STATE MATCH
+2026-11-10 14:51:19 | MATCH CONFIRMED: visual=1
+2026-11-10 14:51:19 | Multiplayer -> Find a Match
+2026-11-10 14:51:20 | STATE ARMY
+2026-11-10 14:51:20 | My Army -> Attack
+2026-11-10 14:51:23 | STATE UNKNOWN
+2026-11-10 14:51:24 | STATE PREVIEW
+2026-11-10 14:51:24 | LOOT OCR gold raw=288 627 parsed=288627
+2026-11-10 14:51:24 | LOOT OCR gold raw=288 627 parsed=288627
+2026-11-10 14:51:24 | LOOT OCR elixir raw=290 801 parsed=290801
+2026-11-10 14:51:24 | LOOT OCR elixir raw=290 801 parsed=290801
+2026-11-10 14:51:24 | LOOT DECISION SKIP OR: tidak ada resource yang memenuhi batas
+2026-11-10 14:51:24 | Loot tidak sesuai -> Next
+2026-11-10 14:51:27 | STATE UNKNOWN
+2026-11-10 14:51:28 | STATE PREVIEW
+2026-11-10 14:51:28 | LOOT OCR gold raw=) 557, 598 parsed=557598
+2026-11-10 14:51:28 | LOOT OCR gold raw=) 557, 598 parsed=557598
+2026-11-10 14:51:28 | LOOT OCR elixir raw=773 964 parsed=773964
+2026-11-10 14:51:28 | LOOT OCR elixir raw=773 964 parsed=773964
+2026-11-10 14:51:28 | LOOT DECISION SKIP OR: tidak ada resource yang memenuhi batas
+2026-11-10 14:51:28 | Loot tidak sesuai -> Next
+2026-11-10 14:51:30 | STATE PREVIEW
+2026-11-10 14:51:30 | LOOT OCR gold raw=559 265 parsed=559265
+2026-11-10 14:51:31 | LOOT OCR gold raw=559 265 parsed=559265
+2026-11-10 14:51:31 | LOOT OCR elixir raw=476 067 parsed=476067
+2026-11-10 14:51:31 | LOOT OCR elixir raw=476 067 parsed=476067
+2026-11-10 14:51:31 | LOOT DECISION SKIP OR: tidak ada resource yang memenuhi batas
+2026-11-10 14:51:31 | Loot tidak sesuai -> Next
+2026-11-10 14:51:33 | STATE UNKNOWN
+2026-11-10 14:51:35 | UNKNOWN CHECK 3 timer=Babblestarbs ih: 289 right=11700
+2026-11-10 14:51:43 | UNKNOWN CHECK 10 timer=Babblestarbs 209 right=11700
+2026-11-10 14:51:44 | STATE UNKNOWN
+2026-11-10 14:51:54 | RECOVERY PASSIVE: UNKNOWN 20 kali; tidak klik, lanjut deteksi
+2026-11-10 14:51:54 | Mencari ulang tampilan game (UNKNOWN 20); F2 untuk stop
+2026-11-10 14:51:56 | STATE UNKNOWN
+2026-11-10 14:52:04 | STATE ACTIVE
+2026-11-10 14:52:04 | Serangan sedang berlangsung, tunggu hasil
+2026-11-10 14:52:15 | RESULT WAIT: green=0 timer=Babbletends in: 2M 495
+2026-11-10 14:52:25 | RESULT WAIT: green=0 timer=BabbleVends in: 2M 385
+2026-11-10 14:52:35 | RESULT WAIT: green=0 timer=BabbleVends in: 2M 285
+2026-11-10 14:52:46 | RESULT WAIT: green=0 timer=BabbleVends in: 2M
+2026-11-10 14:52:56 | RESULT WAIT: green=0 timer=BabbleVends in: 2M 7S
+2026-11-10 14:53:07 | RESULT WAIT: green=0 timer=BabbleVends in: 1M 575
+2026-11-10 14:53:17 | RESULT WAIT: green=0 timer=BabbleVends in: 1M 465
+2026-11-10 14:53:27 | RESULT WAIT: green=0 timer=BabbleVends in: 1M 365
+2026-11-10 14:53:38 | RESULT WAIT: green=0 timer=BabbleVends in: 1M 265
+2026-11-10 14:53:48 | RESULT WAIT: green=0 timer=BabbleVends in: 1M 155
+2026-11-10 14:53:58 | RESULT WAIT: green=0 timer=BabbleVends in:
+2026-11-10 14:54:09 | RESULT WAIT: green=0 timer=BabbleVends in:
+2026-11-10 14:54:19 | RESULT WAIT: green=0 timer=BabbleVends in:
+2026-11-10 14:54:30 | RESULT WAIT: green=0 timer=BabbleVends in: • 349
+2026-11-10 14:54:40 | RESULT WAIT: green=0 timer=BabbleVends in: 239
+2026-11-10 14:54:50 | RESULT WAIT: green=0 timer=BabbleVends in:
+2026-11-10 14:55:01 | RESULT WAIT: green=0 timer=BabbleVends in:
+2026-11-10 14:55:06 | RESULT DETECTED OCR / GREEN BUTTON
+2026-11-10 14:55:06 | Hasil terdeteksi: Return Home
+2026-11-10 14:55:09 | RESULT -> VILLAGE confirmed (2 checks)
+2026-11-10 14:55:10 | STATE VILLAGE
+2026-11-10 14:55:10 | Desa -> Battle
+2026-11-10 14:55:12 | STATE MATCH
+2026-11-10 14:55:12 | MATCH CONFIRMED: visual=1
+2026-11-10 14:55:12 | Multiplayer -> Find a Match
+2026-11-10 14:55:14 | STATE ARMY
+2026-11-10 14:55:14 | My Army -> Attack
+2026-11-10 14:55:16 | STATE UNKNOWN
+2026-11-10 14:55:18 | UNKNOWN CHECK 3 timer=] •gtBäbble starts right=11700
+2026-11-10 14:55:24 | STATE PREVIEW
+2026-11-10 14:55:24 | LOOT OCR gold raw=866 768 parsed=866768
+2026-11-10 14:55:24 | LOOT OCR gold raw=866 768 parsed=866768
+2026-11-10 14:55:24 | LOOT DECISION MATCH gold OR: 866768 >= 800000
+2026-11-10 14:55:24 | Loot sesuai -> jalankan profil
+2026-11-10 14:55:24 | Langkah 1/24: 1 [deploy]
+2026-11-10 14:55:26 | Langkah 2/24: 1 [deploy]
+2026-11-10 14:55:28 | Langkah 3/24: 1 [deploy]
+2026-11-10 14:55:29 | Langkah 4/24: 1 [deploy]
+2026-11-10 14:55:31 | Langkah 5/24: 1 [deploy]
+2026-11-10 14:55:33 | Langkah 6/24: 2 [deploy]
+2026-11-10 14:55:35 | Langkah 7/24: 2 [deploy]
+2026-11-10 14:55:37 | Langkah 8/24: 2 [deploy]
+2026-11-10 14:55:39 | Langkah 9/24: 2 [deploy]
+2026-11-10 14:55:40 | Langkah 10/24: q [deploy]
+2026-11-10 14:55:41 | Langkah 11/24: w [deploy]
+2026-11-10 14:55:41 | Langkah 12/24: e [deploy]
+2026-11-10 14:55:42 | Langkah 13/24: r [deploy]
+2026-11-10 14:55:43 | Langkah 14/24: a [deploy]
+2026-11-10 14:55:43 | Langkah 15/24: a [deploy]
+2026-11-10 14:55:44 | Langkah 16/24: a [deploy]
+2026-11-10 14:55:45 | Langkah 17/24: a [deploy]
+2026-11-10 14:55:45 | Langkah 18/24: a [deploy]
+2026-11-10 14:55:46 | Langkah 19/24: a [deploy]
+2026-11-10 14:55:47 | Langkah 20/24: a [deploy]
+2026-11-10 14:55:47 | Langkah 21/24: a [deploy]
+2026-11-10 14:55:48 | Langkah 22/24: a [deploy]
+2026-11-10 14:55:49 | Langkah 23/24: a [deploy]
+2026-11-10 14:55:49 | Langkah 24/24: a [deploy]
+2026-11-10 14:55:50 | Menunggu hasil; tidak deploy lagi saat ACTIVE
+2026-11-10 14:56:00 | RESULT WAIT: green=0 timer=2M 255
+2026-11-10 14:56:07 | RESULT DETECTED OCR / GREEN BUTTON
+2026-11-10 14:56:07 | Hasil terdeteksi: Return Home
+2026-11-10 14:56:11 | Berhenti
+2026-12-15 12:38:20 | Dalam 3 detik, klik jendela game untuk dipilih
+2026-12-15 12:38:23 | Game belum aktif. Aktifkan game dan tekan F8
+2026-12-15 12:38:35 | Pilih jendela game (F8) dahulu
+2026-12-15 12:38:37 | Dalam 3 detik, klik jendela game untuk dipilih
+2026-12-15 12:38:40 | Game dipilih. Pastikan layar game tidak memiliki letterbox
+2026-12-15 12:38:51 | Berjalan
+2026-12-15 12:38:51 | STATE VILLAGE
+2026-12-15 12:38:51 | Desa -> Battle
+2026-12-15 12:38:52 | STATE MATCH
+2026-12-15 12:38:53 | MATCH CONFIRMED: visual=1
+2026-12-15 12:38:53 | Multiplayer -> Find a Match
+2026-12-15 12:38:54 | STATE ARMY
+2026-12-15 12:38:54 | My Army -> Attack
+2026-12-15 12:38:57 | STATE UNKNOWN
+2026-12-15 12:38:59 | STATE PREVIEW
+2026-12-15 12:38:59 | LOOT OCR gold raw=466 oso parsed=46600
+2026-12-15 12:38:59 | LOOT OCR gold raw=466 oso parsed=46600
+2026-12-15 12:38:59 | LOOT OCR elixir raw=433 755 parsed=433755
+2026-12-15 12:38:59 | LOOT OCR elixir raw=433 755 parsed=433755
+2026-12-15 12:38:59 | LOOT OCR dark raw=8 459 parsed=8459
+2026-12-15 12:39:00 | LOOT OCR dark raw=8 459 parsed=8459
+2026-12-15 12:39:00 | LOOT DECISION SKIP OR: tidak ada resource yang memenuhi batas
+2026-12-15 12:39:00 | Loot tidak sesuai -> Next
+2026-12-15 12:39:02 | STATE UNKNOWN
+2026-12-15 12:39:04 | UNKNOWN CHECK 3 timer= right=
+2026-12-15 12:39:05 | Berhenti
+2026-12-15 12:40:24 | Berjalan
+2026-12-15 12:40:24 | STATE VILLAGE
+2026-12-15 12:40:24 | Desa -> Battle
+2026-12-15 12:40:26 | STATE MATCH
+2026-12-15 12:40:26 | MATCH CONFIRMED: visual=1
+2026-12-15 12:40:26 | Multiplayer -> Find a Match
+2026-12-15 12:40:28 | STATE ARMY
+2026-12-15 12:40:28 | My Army -> Attack
+2026-12-15 12:40:30 | STATE UNKNOWN
+2026-12-15 12:40:32 | UNKNOWN CHECK 3 timer=305k right=1800
+2026-12-15 12:40:40 | UNKNOWN CHECK 10 timer=229 right=1800
+2026-12-15 12:40:41 | STATE UNKNOWN
+2026-12-15 12:40:51 | RECOVERY PASSIVE: UNKNOWN 20 kali; tidak klik, lanjut deteksi
+2026-12-15 12:40:51 | Mencari ulang tampilan game (UNKNOWN 20); F2 untuk stop
+2026-12-15 12:40:53 | STATE UNKNOWN
+2026-12-15 12:40:58 | Berhenti
+2026-12-15 12:41:00 | Berjalan
+2026-12-15 12:41:01 | STATE VILLAGE
+2026-12-15 12:41:01 | Desa -> Battle
+2026-12-15 12:41:02 | STATE MATCH
+2026-12-15 12:41:02 | MATCH CONFIRMED: visual=1
+2026-12-15 12:41:02 | Multiplayer -> Find a Match
+2026-12-15 12:41:04 | STATE ARMY
+2026-12-15 12:41:04 | My Army -> Attack
+2026-12-15 12:41:07 | STATE UNKNOWN
+2026-12-15 12:41:09 | UNKNOWN CHECK 3 timer=30s right=
+2026-12-15 12:41:10 | STATE PREVIEW
+2026-12-15 12:41:10 | LOOT OCR gold raw=529 723 parsed=529723
+2026-12-15 12:41:10 | LOOT OCR gold raw=529 723 parsed=529723
+2026-12-15 12:41:10 | LOOT OCR elixir raw=381 023 parsed=381023
+2026-12-15 12:41:10 | LOOT OCR elixir raw=381 023 parsed=381023
+2026-12-15 12:41:10 | LOOT OCR dark raw=609. parsed=609
+2026-12-15 12:41:10 | LOOT OCR dark raw=609. parsed=609
+2026-12-15 12:41:10 | LOOT DECISION SKIP OR: tidak ada resource yang memenuhi batas
+2026-12-15 12:41:10 | Loot tidak sesuai -> Next
+2026-12-15 12:41:13 | STATE UNKNOWN
+2026-12-15 12:41:15 | UNKNOWN CHECK 3 timer=Båbtle 30s right=1800
+2026-12-15 12:41:16 | STATE PREVIEW
+2026-12-15 12:41:16 | LOOT OCR gold raw=833 923 parsed=833923
+2026-12-15 12:41:16 | LOOT OCR gold raw=833 923 parsed=833923
+2026-12-15 12:41:16 | LOOT DECISION MATCH gold OR: 833923 >= 700000
+2026-12-15 12:41:16 | Loot sesuai -> jalankan profil
+2026-12-15 12:41:16 | Langkah 1/24: 1 [deploy]
+2026-12-15 12:41:18 | Langkah 2/24: 1 [deploy]
+2026-12-15 12:41:20 | Langkah 3/24: 1 [deploy]
+2026-12-15 12:41:22 | Langkah 4/24: 1 [deploy]
+2026-12-15 12:41:23 | Langkah 5/24: 1 [deploy]
+2026-12-15 12:41:25 | Langkah 6/24: 2 [deploy]
+2026-12-15 12:41:27 | Berhenti
+2026-12-28 15:30:41 | Profil tersimpan: C:\Users\HP\Downloads\Auto\COC_Studio_v4_8_Multiplayer_Fix\COC_Studio_v4_8\profiles\Default.ini
+2026-12-28 15:42:46 | Dalam 3 detik, klik jendela game untuk dipilih
+2026-12-28 15:42:49 | Game dipilih. Pastikan layar game tidak memiliki letterbox
+2026-12-28 15:43:11 | DRY RUN: tidak mengirim input ke game
+2026-12-28 15:43:11 | STATE VILLAGE
+2026-12-28 15:43:11 | DRY RUN mendeteksi: VILLAGE (stop untuk langkah berikutnya)
+2026-12-28 15:43:15 | Dalam 3 detik, klik jendela game untuk dipilih
+2026-12-28 15:43:18 | Game dipilih. Pastikan layar game tidak memiliki letterbox
+2026-12-28 15:43:19 | DRY RUN: tidak mengirim input ke game
+2026-12-28 15:43:19 | STATE VILLAGE
+2026-12-28 15:43:19 | DRY RUN mendeteksi: VILLAGE (stop untuk langkah berikutnya)
+2026-12-28 15:43:24 | Berjalan
+2026-12-28 15:43:25 | STATE VILLAGE
+2026-12-28 15:43:25 | Desa -> Battle
+2026-12-28 15:43:26 | STATE MATCH
+2026-12-28 15:43:26 | MATCH CONFIRMED: visual=1
+2026-12-28 15:43:26 | Multiplayer -> Find a Match
+2026-12-28 15:43:28 | STATE ARMY
+2026-12-28 15:43:28 | My Army -> Attack
+2026-12-28 15:43:30 | STATE UNKNOWN
+2026-12-28 15:43:33 | STATE PREVIEW
+2026-12-28 15:43:33 | LOOT OCR gold raw=429 538 parsed=429538
+2026-12-28 15:43:33 | LOOT OCR gold raw=429 538 parsed=429538
+2026-12-28 15:43:33 | LOOT OCR elixir raw=386 048 parsed=386048
+2026-12-28 15:43:33 | LOOT OCR elixir raw=386 048 parsed=386048
+2026-12-28 15:43:33 | LOOT OCR dark raw=2 690 parsed=2690
+2026-12-28 15:43:33 | LOOT OCR dark raw=2 690 parsed=2690
+2026-12-28 15:43:33 | LOOT DECISION SKIP OR: tidak ada resource yang memenuhi batas
+2026-12-28 15:43:33 | Loot tidak sesuai -> Next
+2026-12-28 15:43:35 | STATE UNKNOWN
+2026-12-28 15:43:38 | UNKNOWN CHECK 3 timer=Babble sbarbs in: 28s.v right=1800
+2026-12-28 15:43:45 | UNKNOWN CHECK 10 timer=Babble sbarbs in: right=1800
+2026-12-28 15:43:46 | STATE UNKNOWN
+2026-12-28 15:43:50 | STATE PREVIEW
+2026-12-28 15:43:50 | LOOT OCR gold raw=166 855 parsed=166855
+2026-12-28 15:43:50 | LOOT OCR gold raw=166 855 parsed=166855
+2026-12-28 15:43:50 | LOOT OCR elixir raw=174 685 parsed=174685
+2026-12-28 15:43:51 | LOOT OCR elixir raw=174 685 parsed=174685
+2026-12-28 15:43:51 | LOOT OCR dark raw=3 741 parsed=3741
+2026-12-28 15:43:51 | LOOT OCR dark raw=3 741 parsed=3741
+2026-12-28 15:43:51 | LOOT DECISION SKIP OR: tidak ada resource yang memenuhi batas
+2026-12-28 15:43:51 | Loot tidak sesuai -> Next
+2026-12-28 15:43:53 | STATE PREVIEW
+2026-12-28 15:43:53 | LOOT OCR gold raw=) 609 538 parsed=609538
+2026-12-28 15:43:53 | LOOT OCR gold raw=) 609 538 parsed=609538
+2026-12-28 15:43:53 | LOOT OCR elixir raw=482 859 parsed=482859
+2026-12-28 15:43:54 | LOOT OCR elixir raw=482 859 parsed=482859
+2026-12-28 15:43:54 | LOOT OCR dark raw= fallback=7 231 parsed=7231
+2026-12-28 15:43:54 | LOOT OCR dark raw= fallback=7 231s parsed=7231
+2026-12-28 15:43:54 | LOOT DECISION SKIP OR: tidak ada resource yang memenuhi batas
+2026-12-28 15:43:54 | Loot tidak sesuai -> Next
+2026-12-28 15:43:56 | STATE UNKNOWN
+2026-12-28 15:43:58 | UNKNOWN CHECK 3 timer= right=
+2026-12-28 15:44:00 | STATE PREVIEW
+2026-12-28 15:44:00 | LOOT OCR gold raw=217 778 parsed=217778
+2026-12-28 15:44:00 | LOOT OCR gold raw=217 778 parsed=217778
+2026-12-28 15:44:00 | LOOT OCR elixir raw=102 167 parsed=102167
+2026-12-28 15:44:01 | LOOT OCR elixir raw=102 167 parsed=102167
+2026-12-28 15:44:01 | LOOT OCR dark raw=s 194 parsed=194
+2026-12-28 15:44:01 | LOOT OCR dark raw=s 194 parsed=194
+2026-12-28 15:44:01 | LOOT DECISION SKIP OR: tidak ada resource yang memenuhi batas
+2026-12-28 15:44:01 | Loot tidak sesuai -> Next
+2026-12-28 15:44:03 | STATE UNKNOWN
+2026-12-28 15:44:05 | UNKNOWN CHECK 3 timer=275 right=1800
+2026-12-28 15:44:11 | STATE PREVIEW
+2026-12-28 15:44:11 | LOOT OCR gold raw=446 202* parsed=446202
+2026-12-28 15:44:12 | LOOT OCR gold raw=446 202* parsed=446202
+2026-12-28 15:44:12 | LOOT OCR elixir raw=398.067' parsed=398067
+2026-12-28 15:44:12 | LOOT OCR elixir raw=398.067' parsed=398067
+2026-12-28 15:44:12 | LOOT OCR dark raw= fallback= parsed=-1
+2026-12-28 15:44:12 | LOOT OCR dark raw=s 189 parsed=189
+2026-12-28 15:44:12 | LOOT UNSTABLE dark first=-1 second=189
+2026-12-28 15:44:12 | LOOT DECISION INVALID/UNCERTAIN OR gold=446202 elixir=398067 dark=-1
+2026-12-28 15:44:12 | LOOT INVALID: baca ulang, tidak berhenti
+2026-12-28 15:44:13 | LOOT OCR gold raw=446 202* parsed=446202
+2026-12-28 15:44:13 | LOOT OCR gold raw=446 202* parsed=446202
+2026-12-28 15:44:13 | LOOT OCR elixir raw=398.067' parsed=398067
+2026-12-28 15:44:13 | LOOT OCR elixir raw=398.067' parsed=398067
+2026-12-28 15:44:13 | LOOT OCR dark raw= fallback=s 189 parsed=189
+2026-12-28 15:44:14 | LOOT OCR dark raw= fallback=s 189 parsed=189
+2026-12-28 15:44:14 | LOOT DECISION SKIP OR: tidak ada resource yang memenuhi batas
+2026-12-28 15:44:14 | Loot tidak sesuai -> Next
+2026-12-28 15:44:16 | STATE UNKNOWN
+2026-12-28 15:44:17 | STATE PREVIEW
+2026-12-28 15:44:17 | LOOT OCR gold raw=634 parsed=634
+2026-12-28 15:44:17 | LOOT OCR gold raw=634 parsed=634
+2026-12-28 15:44:17 | LOOT OCR elixir raw='524 17\1 parsed=524171
+2026-12-28 15:44:17 | LOOT OCR elixir raw='524 17\1 parsed=524171
+2026-12-28 15:44:17 | LOOT OCR dark raw=4 850 parsed=4850
+2026-12-28 15:44:18 | LOOT OCR dark raw=4 850 parsed=4850
+2026-12-28 15:44:18 | LOOT DECISION SKIP OR: tidak ada resource yang memenuhi batas
+2026-12-28 15:44:18 | Loot tidak sesuai -> Next
+2026-12-28 15:44:20 | STATE UNKNOWN
+2026-12-28 15:44:22 | UNKNOWN CHECK 3 timer='-VBabblæsbarbsin: right=o 1800
+2026-12-28 15:44:26 | STATE PREVIEW
+2026-12-28 15:44:26 | LOOT OCR gold raw=255 810 parsed=255810
+2026-12-28 15:44:26 | LOOT OCR gold raw=255 810 parsed=255810
+2026-12-28 15:44:26 | LOOT OCR elixir raw=337 296 parsed=337296
+2026-12-28 15:44:27 | LOOT OCR elixir raw=337 296 parsed=337296
+2026-12-28 15:44:27 | LOOT OCR dark raw=174 parsed=174
+2026-12-28 15:44:27 | LOOT OCR dark raw=174 parsed=174
+2026-12-28 15:44:27 | LOOT DECISION SKIP OR: tidak ada resource yang memenuhi batas
+2026-12-28 15:44:27 | Loot tidak sesuai -> Next
+2026-12-28 15:44:29 | STATE UNKNOWN
+2026-12-28 15:44:30 | STATE PREVIEW
+2026-12-28 15:44:30 | LOOT OCR gold raw=174 393 parsed=174393
+2026-12-28 15:44:30 | LOOT OCR gold raw=174 393 parsed=174393
+2026-12-28 15:44:30 | LOOT OCR elixir raw='196 496 parsed=196496
+2026-12-28 15:44:30 | LOOT OCR elixir raw='196 496 parsed=196496
+2026-12-28 15:44:30 | LOOT OCR dark raw=203 parsed=203
+2026-12-28 15:44:31 | LOOT OCR dark raw=203 parsed=203
+2026-12-28 15:44:31 | LOOT DECISION SKIP OR: tidak ada resource yang memenuhi batas
+2026-12-28 15:44:31 | Loot tidak sesuai -> Next
+2026-12-28 15:44:33 | STATE UNKNOWN
+2026-12-28 15:44:35 | UNKNOWN CHECK 3 timer=abble 'Sbarbs ih: 295 right=1800
+2026-12-28 15:44:42 | UNKNOWN CHECK 10 timer=abtIe:Sbafrts 1 225 right=1800
+2026-12-28 15:44:43 | STATE UNKNOWN
+2026-12-28 15:44:53 | RECOVERY PASSIVE: UNKNOWN 20 kali; tidak klik, lanjut deteksi
+2026-12-28 15:44:53 | Mencari ulang tampilan game (UNKNOWN 20); F2 untuk stop
+2026-12-28 15:44:55 | STATE UNKNOWN
+2026-12-28 15:45:04 | STATE ACTIVE
+2026-12-28 15:45:04 | Serangan sedang berlangsung, tunggu hasil
+2026-12-28 15:45:15 | RESULT WAIT: green=0 timer=Babble ends in: 2Mf49S
+2026-12-28 15:45:25 | RESULT WAIT: green=0 timer=Babble ends in. 2W39S
+2026-12-28 15:45:35 | RESULT WAIT: green=0 timer=Bäbble ends in. 2w29s
+2026-12-28 15:45:45 | RESULT WAIT: green=0 timer=Babble ends in.
+2026-12-28 15:45:56 | RESULT WAIT: green=0 timer=Babble ends in. 2M!8s
+2026-12-28 15:46:06 | RESULT WAIT: green=0 timer=Babble ends in.
+2026-12-28 15:46:21 | RESULT WAIT: green=0 timer=Babble •endSin. IW48S
+2026-12-28 15:46:32 | RESULT WAIT: green=0 timer=Babble ends in. IW38S
+2026-12-28 15:46:42 | RESULT WAIT: green=0 timer=Babble ends in. 1Mf27S
+2026-12-28 15:46:52 | RESULT WAIT: green=0 timer=Babble ends in.
+2026-12-28 15:47:02 | RESULT WAIT: green=0 timer=Babble ends in. 1M'7s
+2026-12-28 15:47:13 | RESULT WAIT: green=0 timer=Babble •ends in. 575
+2026-12-28 15:47:23 | RESULT WAIT: green=0 timer=Babble ends in. 465
+2026-12-28 15:47:33 | RESULT WAIT: green=0 timer=
+2026-12-28 15:47:43 | RESULT WAIT: green=0 timer=
+2026-12-28 15:47:53 | RESULT WAIT: green=0 timer=
+2026-12-28 15:48:04 | RESULT WAIT: green=0 timer=
+2026-12-28 15:48:14 | RESULT WAIT: green=0 timer=
+2026-12-28 15:48:24 | RESULT WAIT: green=0 timer=
+2026-12-28 15:48:34 | RESULT WAIT: green=0 timer=
+2026-12-28 15:48:40 | Timeout menunggu hasil; periksa RESULT WAIT di log
+2026-12-28 18:17:54 | Berjalan
+2026-12-28 18:17:54 | STATE VILLAGE
+2026-12-28 18:17:54 | Desa -> Battle
+2026-12-28 18:17:56 | STATE MATCH
+2026-12-28 18:17:56 | MATCH CONFIRMED: visual=1
+2026-12-28 18:17:56 | Multiplayer -> Find a Match
+2026-12-28 18:17:58 | STATE ARMY
+2026-12-28 18:17:58 | My Army -> Attack
+2026-12-28 18:18:00 | STATE UNKNOWN
+2026-12-28 18:18:02 | UNKNOWN CHECK 3 timer= right=
+2026-12-28 18:18:10 | UNKNOWN CHECK 10 timer=<Babtlösbarts 24s right=1800
+2026-12-28 18:18:11 | STATE UNKNOWN
+2026-12-28 18:18:20 | RECOVERY PASSIVE: UNKNOWN 20 kali; tidak klik, lanjut deteksi
+2026-12-28 18:18:20 | Mencari ulang tampilan game (UNKNOWN 20); F2 untuk stop
+2026-12-28 18:18:22 | STATE UNKNOWN
+2026-12-28 18:18:40 | RECOVERY PASSIVE: UNKNOWN 30 kali; tidak klik, lanjut deteksi
+2026-12-28 18:18:40 | Mencari ulang tampilan game (UNKNOWN 30); F2 untuk stop
+2026-12-28 18:18:42 | STATE UNKNOWN
+2026-12-28 18:19:02 | STATE UNKNOWN
+2026-12-28 18:19:06 | STATE ACTIVE
+2026-12-28 18:19:06 | Serangan sedang berlangsung, tunggu hasil
+2026-12-28 18:19:15 | RESULT DETECTED OCR / GREEN BUTTON
+2026-12-28 18:19:15 | Hasil terdeteksi: Return Home
+2026-12-28 18:19:19 | RESULT -> VILLAGE confirmed (2 checks)
+2026-12-28 18:19:19 | STATE VILLAGE
+2026-12-28 18:19:19 | Desa -> Battle
+2026-12-28 18:19:21 | STATE VILLAGE
+2026-12-28 18:19:21 | Desa -> Battle
+2026-12-28 18:19:23 | STATE VILLAGE
+2026-12-28 18:19:23 | Desa -> Battle
+2026-12-28 18:19:25 | STATE MATCH
+2026-12-28 18:19:25 | MATCH CONFIRMED: visual=1
+2026-12-28 18:19:25 | Multiplayer -> Find a Match
+2026-12-28 18:19:26 | STATE ARMY
+2026-12-28 18:19:26 | My Army -> Attack
+2026-12-28 18:19:29 | STATE UNKNOWN
+2026-12-28 18:19:31 | UNKNOWN CHECK 3 timer= right=
+2026-12-28 18:19:38 | UNKNOWN CHECK 10 timer=249 right=1800
+2026-12-28 18:19:39 | STATE UNKNOWN
+2026-12-28 18:19:44 | STATE VILLAGE
+2026-12-28 18:19:44 | Desa -> Battle
+2026-12-28 18:19:44 | Berhenti
+2026-12-28 18:21:55 | Berjalan
+2026-12-28 18:21:55 | STATE VILLAGE
+2026-12-28 18:21:55 | Desa -> Battle
+2026-12-28 18:21:57 | STATE MATCH
+2026-12-28 18:21:57 | MATCH CONFIRMED: visual=1
+2026-12-28 18:21:57 | Multiplayer -> Find a Match
+2026-12-28 18:21:59 | STATE ARMY
+2026-12-28 18:21:59 | My Army -> Attack
+2026-12-28 18:22:01 | STATE UNKNOWN
+2026-12-28 18:22:03 | UNKNOWN CHECK 3 timer= right=
+2026-12-28 18:22:11 | UNKNOWN CHECK 10 timer=•sBatble right=1800
+2026-12-28 18:22:12 | STATE UNKNOWN
+2026-12-28 18:22:21 | RECOVERY PASSIVE: UNKNOWN 20 kali; tidak klik, lanjut deteksi
+2026-12-28 18:22:21 | Mencari ulang tampilan game (UNKNOWN 20); F2 untuk stop
+2026-12-28 18:22:23 | STATE UNKNOWN
+2026-12-28 18:22:26 | Berhenti
